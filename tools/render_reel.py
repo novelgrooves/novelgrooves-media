@@ -67,7 +67,7 @@ def shot_clip(s, i, tmp, hook_lines):
         draw.append(f"drawbox=x=60:y={H-300}:w={W-120}:h=110:color=black@0.55:t=fill")
         draw.append(f"drawtext=fontfile={FONT_MED}:text='{esc('Now playing')}':fontsize=30:"
                     f"fontcolor=white@0.75:x=95:y={H-288}")
-        draw.append(f"drawtext=fontfile={FONT_BOLD}:text='{esc(s['label'])}':fontsize=40:"
+        draw.append(f"drawtext=fontfile={FONT_BOLD}:text='{esc(s['label'])}':fontsize={s.get('label_size', 40 if len(s['label']) <= 42 else int(40 * 42 / len(s['label'])))}:"
                     f"fontcolor=white:x=95:y={H-245}")
     vf = vf + "," + ",".join(draw) + ",format=yuv420p"
     af = "afade=t=in:st=0:d=0.05"
