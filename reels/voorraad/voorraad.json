@@ -1,0 +1,645 @@
+{
+ "uitleg": "Voorraad meme-reels voor 1 jan t/m 1 feb 2027 (geen ChatGPT). status: todo -> klaar (gerenderd, metadata ingevuld) -> gepost. Zie claude/reel-voorraad.md in het project.",
+ "items": [
+  {
+   "nr": 1,
+   "status": "todo",
+   "window": "1 jan",
+   "hook": "New Year's Eve hype vs. January 1st",
+   "a": "Vesper Skyline - Festival Sunrise (laatste drop)",
+   "b": "Lullwick - Deep Sleep Waves (0-14 s, 4 dB harder)",
+   "scene": "Group of friends in their late twenties with glitter party horns and sparklers cheering in a living room at midnight / the next morning everyone asleep on the sofa in party hats among confetti, one clearly adult grandpa contentedly holding a small speaker",
+   "related": "Neon Night Drive"
+  },
+  {
+   "nr": 2,
+   "status": "todo",
+   "window": "2-6 jan",
+   "hook": "first gym session of the year vs. 4 minutes later",
+   "a": "Cardinal Lowend - Redline",
+   "b": "Lullwick - Rain For Sleeping (4 dB harder)",
+   "scene": "Man early thirties in plain new gym clothes glaring at the squat rack / lying flat asleep on a yoga mat under a towel",
+   "related": "Running Music 174 BPM"
+  },
+  {
+   "nr": 3,
+   "status": "todo",
+   "window": "2-10 jan",
+   "hook": "dry January, day 3, then my aunt opens the bubbles",
+   "a": "Third Flame - track uit The Hard Road (somberste)",
+   "b": "The Royal Avenue Bigband - track uit Wedding Swing (vrolijke intro)",
+   "scene": "Woman late twenties at a family party solemnly holding a glass of water / her aunt in a sequin dress twirls her around while pouring bubbly",
+   "related": "Wedding Swing"
+  },
+  {
+   "nr": 4,
+   "status": "todo",
+   "window": "4-8 jan",
+   "hook": "first day back at the office after the holidays",
+   "a": "Sadie Harlow - The Clock Out Song (stemming checken)",
+   "b": "The Punchliners - Desk Dance Party",
+   "scene": "Woman early thirties staring blankly at an overflowing inbox by a rainy office window / the whole office dancing on chairs and she joins in",
+   "related": "Funny Christmas Songs"
+  },
+  {
+   "nr": 5,
+   "status": "todo",
+   "window": "2-10 jan",
+   "hook": "packing away the Christmas tree, then my toddler finds the snowflakes",
+   "a": "Aron Veer - September Song",
+   "b": "Pippin & Plum - Little Snowflake",
+   "scene": "Man mid thirties sadly boxing up Christmas ornaments / his toddler throws paper snowflakes and he dances with her",
+   "related": "Windows Down"
+  },
+  {
+   "nr": 6,
+   "status": "todo",
+   "window": "jan",
+   "hook": "acting tough at the bus stop, then my niece's speaker connects",
+   "a": "Nachtspraak - track uit Duistere Sprookjes (niet Sneeuwwitje)",
+   "b": "Flonkie - track uit Liedjes Voor Elke Dag (vrolijke intro)",
+   "scene": "Man early thirties in black puffer jacket brooding at a snowy bus stop / his little niece with a pink speaker makes him do the dance moves",
+   "related": "Een Jaar In Nederland"
+  },
+  {
+   "nr": 7,
+   "status": "todo",
+   "window": "jan",
+   "hook": "heard a noise downstairs at 3am",
+   "a": "Kael Hope - track uit Don't Close Your Eyes (score)",
+   "b": "Owen Hartley - Heartbeat Avenue",
+   "scene": "Woman early thirties creeping down dark stairs with a phone flashlight and a rolling pin / finds her husband dancing in the kitchen flipping pancakes",
+   "related": "Cinematic Moments"
+  },
+  {
+   "nr": 8,
+   "status": "todo",
+   "window": "jan",
+   "hook": "acting tough in the barber chair, then the barber starts harmonizing",
+   "a": "Pip Squad - track uit Rat King",
+   "b": "Cole Brothers - track uit Barbershop Sundays",
+   "scene": "Young man mid twenties with sunglasses scowling in a vintage barber chair / the barbers sing close harmony around him with combs as microphones, he smiles",
+   "related": "Barbershop Sundays"
+  },
+  {
+   "nr": 9,
+   "status": "todo",
+   "window": "jan",
+   "hook": "main character night drive, then the baby wakes up in the back",
+   "a": "Vesper Skyline - Northern Lights",
+   "b": "Mira Collins - track uit Lullabies For Little Ones",
+   "scene": "Man late twenties driving moodily through a snowy neon city at night / he sings a lullaby to the baby in the car seat in the rear-view mirror",
+   "related": "Neon Night Drive"
+  },
+  {
+   "nr": 10,
+   "status": "todo",
+   "window": "jan",
+   "hook": "crying over my ex, then the group chat finds out",
+   "a": "Keela James - You Stayed",
+   "b": "The Punchliners - Group Chat Drama",
+   "scene": "Woman late twenties crying on the sofa with ice cream / three friends burst in with pizza and phones, dancing",
+   "related": "Late Night R&B"
+  },
+  {
+   "nr": 11,
+   "status": "todo",
+   "window": "jan",
+   "hook": "6am winter run, then my neighbor starts her morning worship",
+   "a": "Cardinal Lowend - track uit Eye of the Storm",
+   "b": "Promise Worship - track uit Every Morning",
+   "scene": "Man early thirties running grimly through a dark snowy street / passes his neighbor on her porch singing with arms raised, he joins",
+   "related": "Morning Worship"
+  },
+  {
+   "nr": 12,
+   "status": "todo",
+   "window": "jan",
+   "hook": "turning 30 in January, everyone's broke, then dad shows up",
+   "a": "Ty Montrose - Never Walk Alone (stemming checken)",
+   "b": "Jules & The Groove - Birthday Groove",
+   "scene": "Man turning thirty alone at a kitchen table with one cupcake and a candle / his dad bursts in with a speaker and a party hat, dancing",
+   "related": "Soul and Funk Evening"
+  },
+  {
+   "nr": 13,
+   "status": "todo",
+   "window": "4-8 jan",
+   "hook": "last day of the holidays vs. the first school run",
+   "a": "Third Flame - ander track uit The Hard Road",
+   "b": "Owen Hartley - First Day Back",
+   "scene": "Dad mid thirties in a band shirt slumped on the sofa with a game controller / at the school gate with two kids in backpacks, cheering",
+   "related": "Day In My Life"
+  },
+  {
+   "nr": 14,
+   "status": "todo",
+   "window": "18 jan",
+   "hook": "Blue Monday at the gym, then the worship guys take the aux",
+   "a": "River & Ash - Little Things (stemming checken)",
+   "b": "Chi Rho Syndicate - track uit Gym Worship",
+   "scene": "Man mid thirties sitting slumped on a gym bench in grey January light / three gym guys in matching hoodies lift with joy and he spots them, smiling",
+   "related": "Gym Worship"
+  },
+  {
+   "nr": 15,
+   "status": "todo",
+   "window": "jan",
+   "hook": "grey January in Holland, then my uncle puts on his holiday playlist",
+   "a": "Lars Vermeulen - Jij Bent Mijn Thuis (stemming checken)",
+   "b": "Papi Priem - Tropisch Weer",
+   "scene": "Man early thirties staring at rain from a Dutch living room window / his uncle in a Hawaiian shirt and sunglasses dances in with a fan and a blow-up palm tree",
+   "related": "Zomer In Nederland"
+  },
+  {
+   "nr": 16,
+   "status": "todo",
+   "window": "jan",
+   "hook": "checking the attic at midnight",
+   "a": "Kael Hope - track uit Ominous (score)",
+   "b": "Pippin & Plum - Splish Splash Pool Day",
+   "scene": "Man late thirties climbing into a dark attic with a flashlight / finds his kids' inflatable pool and a dancing toy duck playing music, he laughs",
+   "related": "Cinematic Moments"
+  },
+  {
+   "nr": 17,
+   "status": "todo",
+   "window": "1-10 jan",
+   "hook": "listing everything that went wrong last year, then my roommate starts her new-me routine",
+   "a": "SRHZ - The Shorter List (stemming checken)",
+   "b": "Owen Hartley - Fresh Start",
+   "scene": "Woman late twenties writing a long gloomy list in a notebook / her roommate in workout gear with sticky notes of goals drags her up to dance",
+   "related": "Day In My Life"
+  },
+  {
+   "nr": 18,
+   "status": "todo",
+   "window": "jan",
+   "hook": "rock legend at karaoke, then my grandparents take the mic",
+   "a": "The Velvet Regents - track uit Brand New Game",
+   "b": "The Royal Avenue Bigband - track uit Summer Nights On Royal Avenue",
+   "scene": "Man early thirties with long hair belting at a karaoke bar / his grandparents take over the mic and swing dance",
+   "related": "Wedding Swing"
+  },
+  {
+   "nr": 19,
+   "status": "todo",
+   "window": "jan",
+   "hook": "dramatic moving day, then my baby niece falls asleep on me",
+   "a": "Paul Port - Moving On",
+   "b": "Kael Hope - track uit Baby Sleep Piano",
+   "scene": "Man early thirties sitting gloomily between moving boxes / his baby niece asleep on his chest, he freezes, afraid to move",
+   "related": "Baby Sleep Music"
+  },
+  {
+   "nr": 20,
+   "status": "todo",
+   "window": "20 jan-1 feb",
+   "hook": "leg day in January, then my girlfriends drag me to Galentine's",
+   "a": "Cardinal Lowend - track uit Without an Apology",
+   "b": "Mira Collins - Galentine's",
+   "scene": "Woman late twenties grimly deadlifting / in a pink-decorated living room with friends toasting and dancing",
+   "related": "Love Songs for Valentine's Day"
+  },
+  {
+   "nr": 21,
+   "status": "todo",
+   "window": "jan",
+   "hook": "January blues, then dad shows me his summer vacation plans",
+   "a": "Aron Veer - track uit Own My Path (somberste)",
+   "b": "Jesse Larkfield - Front Porch Summer",
+   "scene": "Woman late twenties wrapped in a blanket staring at snow / her dad in a sun hat with a brochure and a ukulele",
+   "related": "Windows Down"
+  },
+  {
+   "nr": 22,
+   "status": "todo",
+   "window": "4-10 jan",
+   "hook": "acting cool on the first school run after the break, then the kids pick the music",
+   "a": "Nachtspraak - Zomer In De Stad (stemming checken)",
+   "b": "De Avonturenband - track uit Naar School",
+   "scene": "Dad early thirties in a black hoodie and sunglasses driving / two kids in the back singing, he gives in and sings along",
+   "related": "Een Jaar In Nederland"
+  },
+  {
+   "nr": 23,
+   "status": "todo",
+   "window": "jan",
+   "hook": "power outage in January, then grandma starts singing",
+   "a": "Third Flame - derde track uit The Hard Road",
+   "b": "Promise Worship - Let The Light In (track)",
+   "scene": "Family in a dark living room lit by phone screens, teenager grumpy / grandma lights candles and sings, everyone joins",
+   "related": "Morning Worship"
+  },
+  {
+   "nr": 24,
+   "status": "todo",
+   "window": "jan",
+   "hook": "boss woman energy at work, then my husband shows up with flowers",
+   "a": "Keela James - track uit Boss Woman",
+   "b": "Owen Hartley - Happy Anniversary",
+   "scene": "Woman mid thirties in a sharp suit commanding a meeting / her husband enters with flowers and a speaker, she hides her face laughing",
+   "related": "Day In My Life"
+  },
+  {
+   "nr": 25,
+   "status": "todo",
+   "window": "jan",
+   "hook": "acting like a pro on my first day snowboarding",
+   "a": "Pip Squad - track uit BLOODLINE ANTHEM",
+   "b": "The Punchliners - Rookie of the Year",
+   "scene": "Man late twenties in snowboard gear posing confidently at the top of a slope / sitting in the snow tangled in the board, laughing",
+   "related": "Funny Christmas Songs"
+  },
+  {
+   "nr": 26,
+   "status": "todo",
+   "window": "jan",
+   "hook": "neon night out, then dad is still up with his guitar",
+   "a": "Vesper Skyline - Run The Night",
+   "b": "Cole Brothers - Lemon Tree Porch",
+   "scene": "Woman late twenties coming home from a night out in neon makeup / dad in a cardigan strumming a guitar in the kitchen, she sings along",
+   "related": "Barbershop Sundays"
+  },
+  {
+   "nr": 27,
+   "status": "todo",
+   "window": "jan",
+   "hook": "trying to watch a horror movie, then the baby monitor plays a lullaby",
+   "a": "Kael Hope - ander track uit Don't Close Your Eyes",
+   "b": "Mira Collins - ander track uit Lullabies For Little Ones",
+   "scene": "Couple early thirties clutching each other during a horror movie / the baby monitor glows and they sway together softly",
+   "related": "Cinematic Moments"
+  },
+  {
+   "nr": 28,
+   "status": "todo",
+   "window": "jan",
+   "hook": "emotional solo road trip, then I pick up my church friends",
+   "a": "Mira Collins - track uit Get Away",
+   "b": "Promise Worship - track uit Room Enough",
+   "scene": "Woman late twenties driving alone on a misty highway / car full of friends singing with arms out the window",
+   "related": "Room Enough"
+  },
+  {
+   "nr": 29,
+   "status": "todo",
+   "window": "jan",
+   "hook": "late-night gaming rage, then my brother's worship rap comes on",
+   "a": "Cardinal Lowend - Heatwave",
+   "b": "Chi Rho Syndicate - Light In The Dark",
+   "scene": "Man mid twenties raging at a gaming setup at night / his brother in a hoodie rapping into a hairbrush, he joins",
+   "related": "Gym Worship"
+  },
+  {
+   "nr": 30,
+   "status": "todo",
+   "window": "jan",
+   "hook": "acting tough in the cold, then my mom picks me up",
+   "a": "Nachtspraak - Koude Straten",
+   "b": "Hemelblad - Elke Ochtend Nieuw",
+   "scene": "Young man mid twenties in black puffer by a snowy wall / in his mom's car, she sings with one hand raised, he hides his face",
+   "related": "Morning Worship"
+  },
+  {
+   "nr": 31,
+   "status": "todo",
+   "window": "jan",
+   "hook": "scraping ice off my car at 7am, then the neighbor kids get a snow day",
+   "a": "Paul Port - Leaves On The Windshield",
+   "b": "Owen Hartley - Snow Day",
+   "scene": "Man early thirties scraping a frozen windshield in the dark / the neighbor kids pelt him with snowballs, he joins the snowball fight",
+   "related": "Day In My Life"
+  },
+  {
+   "nr": 32,
+   "status": "todo",
+   "window": "jan",
+   "hook": "metalhead dad on Sunday morning, then mom puts on her pancake playlist",
+   "a": "Third Flame - vierde track uit The Hard Road",
+   "b": "Jules & The Groove - Sunday Strut",
+   "scene": "Dad in band shirt headbanging with coffee / mom dancing with a spatula, kids join, he joins",
+   "related": "Soul and Funk Evening"
+  },
+  {
+   "nr": 33,
+   "status": "todo",
+   "window": "jan",
+   "hook": "storm warning, power's out, then my roommate starts the vacation playlist",
+   "a": "Kael Hope - ander track uit Ominous",
+   "b": "Ezra Sol - track uit Island Time",
+   "scene": "Two roommates in a dark apartment while a storm rages / one in a straw hat with a flashlight disco, the other gives in",
+   "related": "Cinematic Moments"
+  },
+  {
+   "nr": 34,
+   "status": "todo",
+   "window": "jan",
+   "hook": "midnight garage workout, then my daughter's dance practice starts",
+   "a": "Cardinal Lowend - Saviour",
+   "b": "Owen Hartley - ander track uit Day In My Life",
+   "scene": "Dad mid thirties in a dark garage doing pull-ups / his little daughter in a tutu teaching him a dance",
+   "related": "Day In My Life"
+  },
+  {
+   "nr": 35,
+   "status": "todo",
+   "window": "jan",
+   "hook": "too cool for my mom's birthday, then the slideshow starts",
+   "a": "Pip Squad - Main Character",
+   "b": "Mira Collins - Thank You, Mom",
+   "scene": "Young man mid twenties in sunglasses at a family party / tearing up at a slideshow, hugging his mom",
+   "related": "Family Album"
+  },
+  {
+   "nr": 36,
+   "status": "todo",
+   "window": "jan",
+   "hook": "rock star on the way to church, then mom changes the station",
+   "a": "The Velvet Regents - ander track uit Brand New Game",
+   "b": "Promise Worship - Still You Remain",
+   "scene": "Man late twenties air-guitaring in the passenger seat / mom driving, singing, he folds his hands",
+   "related": "Morning Worship"
+  },
+  {
+   "nr": 37,
+   "status": "todo",
+   "window": "jan",
+   "hook": "acting tough at my cousin's wedding, then the dance starts",
+   "a": "Nachtspraak - Eerste Zomernacht (stemming checken)",
+   "b": "Papi Priem - Bruiloftsdans",
+   "scene": "Young man in black suit and sunglasses against the wall at a wedding / dragged onto the dance floor by aunts",
+   "related": "Zomer In Nederland"
+  },
+  {
+   "nr": 38,
+   "status": "todo",
+   "window": "jan",
+   "hook": "candlelit bath, then my husband's barbershop group rehearses next door",
+   "a": "Keela James - track uit Late Night R&B (niet Candle Talk)",
+   "b": "Cole Brothers - ander track uit Barbershop Sundays",
+   "scene": "Woman early thirties relaxing in a candlelit bath / four men in matching vests singing in the doorway",
+   "related": "Late Night R&B"
+  },
+  {
+   "nr": 39,
+   "status": "todo",
+   "window": "jan",
+   "hook": "6am pep talk in the mirror, then I lie down for one second",
+   "a": "Aron Veer - ander track uit Own My Path",
+   "b": "Lullwick - Rain For Sleeping",
+   "scene": "Man early thirties pointing at himself in the mirror in a dark bathroom / asleep on the bathroom floor on a towel",
+   "related": "Thunderstorm Sleep"
+  },
+  {
+   "nr": 40,
+   "status": "todo",
+   "window": "jan",
+   "hook": "angry gamer at 2am, then the baby wakes up",
+   "a": "Third Flame - vijfde track uit The Hard Road",
+   "b": "Mira Collins - derde track uit Lullabies For Little Ones",
+   "scene": "Dad late twenties shouting at a screen with headset / rocking the baby while humming, still wearing the headset",
+   "related": "Road Trip Rock"
+  },
+  {
+   "nr": 41,
+   "status": "todo",
+   "window": "jan",
+   "hook": "stuck inside in January, then the neighbors start a block party in the snow",
+   "a": "SRHZ - track uit I'll Look It Up (stemming checken)",
+   "b": "Jules & The Groove - track uit Block Party",
+   "scene": "Woman late twenties staring out a frosted window / dancing in the snowy street with neighbors and a grill",
+   "related": "Soul and Funk Evening"
+  },
+  {
+   "nr": 42,
+   "status": "todo",
+   "window": "jan",
+   "hook": "late bus home, then I walk into my grandparents' anniversary party",
+   "a": "Cardinal Lowend - ander track uit Night Bus (niet Night Bus zelf)",
+   "b": "Cole Brothers - track uit Autumn In The Neighborhood",
+   "scene": "Man early thirties in black coat on a dark bus / in a cozy living room, grandparents slow dancing, he is pulled in",
+   "related": "Barbershop Sundays"
+  },
+  {
+   "nr": 43,
+   "status": "todo",
+   "window": "jan",
+   "hook": "main character laps at the indoor pool, then toddler swim class arrives",
+   "a": "Vesper Skyline - Afterglow",
+   "b": "Pippin & Plum - Splish Splash Pool Day",
+   "scene": "Woman late twenties swimming serious laps alone / surrounded by toddlers with floaties and parents, she laughs",
+   "related": "Neon Night Drive"
+  },
+  {
+   "nr": 44,
+   "status": "todo",
+   "window": "2-15 jan",
+   "hook": "checking my bank account after the holidays, then my sister sends her budget song",
+   "a": "Aron Veer - Depression",
+   "b": "Owen Hartley - Fresh Start",
+   "scene": "Man early thirties staring at his phone in horror on the sofa / his sister with a calculator and sticky notes dancing",
+   "related": "Windows Down"
+  },
+  {
+   "nr": 45,
+   "status": "todo",
+   "window": "2-15 jan",
+   "hook": "acting cold at the January office drinks, then HR puts on swing",
+   "a": "Pip Squad - track uit Solstice EP",
+   "b": "The Royal Avenue Bigband - ander track uit Swinging New Year",
+   "scene": "Man late twenties in a hoodie leaning against the office bar / HR lady swing-dances with him",
+   "related": "New Year's Eve Jazz"
+  },
+  {
+   "nr": 46,
+   "status": "todo",
+   "window": "jan",
+   "hook": "deep thoughts at the school gate, then the kids jump in the car",
+   "a": "Nachtspraak - Herfstlicht",
+   "b": "De Avonturenband - track uit Op School",
+   "scene": "Dad early thirties staring out the windshield in the rain / kids in raincoats bounce in singing",
+   "related": "Een Jaar In Nederland"
+  },
+  {
+   "nr": 47,
+   "status": "todo",
+   "window": "jan",
+   "hook": "ghost hunting in an old barn, then the farmer turns on the radio",
+   "a": "Kael Hope - derde track uit Ominous",
+   "b": "Jesse Larkfield - Dirt Road Sunday",
+   "scene": "Two adult ghost hunters with flashlights in a dark barn / the farmer in overalls dances with them",
+   "related": "Cinematic Moments"
+  },
+  {
+   "nr": 48,
+   "status": "todo",
+   "window": "jan",
+   "hook": "acting like a mafia boss at my sister's wedding, then the first dance",
+   "a": "Cardinal Lowend - track uit The Don",
+   "b": "Mira Collins - track uit Wedding Songs",
+   "scene": "Man in dark suit and sunglasses at a wedding table / crying during the first dance, holding a tissue",
+   "related": "Wedding Songs"
+  },
+  {
+   "nr": 49,
+   "status": "todo",
+   "window": "jan",
+   "hook": "lonely night drive, then the hitchhiker is a worship leader",
+   "a": "Hollis Reed - track uit Back Roads (stemming en _01 checken; anders Ty Montrose - Never Walk Alone)",
+   "b": "Promise Worship - Unstoppable Joy",
+   "scene": "Man late thirties driving a pickup on a dark road / a cheerful hitchhiker with a guitar singing, he joins",
+   "related": "Morning Worship"
+  },
+  {
+   "nr": 50,
+   "status": "todo",
+   "window": "jan",
+   "hook": "6am drum practice, then the mom vlogger next door starts her routine",
+   "a": "Third Flame - zesde track uit The Hard Road",
+   "b": "Owen Hartley - derde track uit Day In My Life",
+   "scene": "Man late twenties drumming intensely in a garage / the neighbor mom with a ring light dances with him",
+   "related": "Day In My Life"
+  },
+  {
+   "nr": 51,
+   "status": "todo",
+   "window": "jan",
+   "hook": "boss woman all week vs. my Sunday",
+   "a": "Keela James - ander track uit Boss Woman",
+   "b": "Kael Hope - track uit Spa & Massage (4 dB harder)",
+   "scene": "Woman mid thirties in a power suit on the phone in a glass office / asleep with cucumber slices on her eyes in a bathrobe",
+   "related": "Spa Music"
+  },
+  {
+   "nr": 52,
+   "status": "todo",
+   "window": "jan",
+   "hook": "storm chasing in my car, then I fall asleep in the parking lot",
+   "a": "Cardinal Lowend - Enough",
+   "b": "Lullwick - track uit Thunderstorm Sleep",
+   "scene": "Man early thirties gripping the wheel in a storm / asleep with mouth open in the reclined seat",
+   "related": "Thunderstorm Sleep"
+  },
+  {
+   "nr": 53,
+   "status": "todo",
+   "window": "jan",
+   "hook": "staring at the January rain, then my best friend shows me our summer trip",
+   "a": "Aron Veer - track uit Honeycomb (stemming checken)",
+   "b": "Owen Hartley - Summer Like We Planned",
+   "scene": "Woman late twenties at a rainy window / her friend with sunglasses and a beach ball, both dancing",
+   "related": "Day In My Life"
+  },
+  {
+   "nr": 54,
+   "status": "todo",
+   "window": "jan",
+   "hook": "acting mysterious in class, then my little brother takes the aux",
+   "a": "Nachtspraak - ander track uit Duistere Sprookjes",
+   "b": "Cringe Club - track uit Hopelijk Kun Je Deze Vijf Nummers Uitzitten",
+   "scene": "Young man in his twenties at a study desk with hood up (student, clearly adult) / his little brother dancing chaotically with a speaker",
+   "related": "Een Jaar In Nederland"
+  },
+  {
+   "nr": 55,
+   "status": "todo",
+   "window": "20 jan-1 feb",
+   "hook": "mysterious costume party entrance vs. 2 minutes later",
+   "a": "Vesper Skyline - Neon Equinox",
+   "b": "The Punchliners - Costume Fail",
+   "scene": "Woman late twenties in a dramatic dark cape and mask entering a party / cape torn, mask crooked, laughing",
+   "related": "Funny Christmas Songs"
+  },
+  {
+   "nr": 56,
+   "status": "todo",
+   "window": "jan",
+   "hook": "acting hard at my cousin's party, then the amapiano starts",
+   "a": "Pip Squad - ander track uit Rat King",
+   "b": "Zuko Mavi - Sunday In Soweto",
+   "scene": "Man mid twenties leaning cool at a backyard party / dancing with aunties",
+   "related": "Amapiano Sunset"
+  },
+  {
+   "nr": 57,
+   "status": "todo",
+   "window": "jan",
+   "hook": "heartbroken at the wedding reception, then grandpa asks me to dance",
+   "a": "Sadie Harlow - Thaw",
+   "b": "The Royal Avenue Bigband - ander track uit Wedding Swing",
+   "scene": "Woman late twenties alone at a reception table with mascara tears / grandpa twirls her on the dance floor",
+   "related": "Wedding Swing"
+  },
+  {
+   "nr": 58,
+   "status": "todo",
+   "window": "jan",
+   "hook": "angry January commute, then the taxi driver's playlist",
+   "a": "Cardinal Lowend - El Camino",
+   "b": "Ayo Lumen - track uit Afro Love (taal checken)",
+   "scene": "Man early thirties scowling in a taxi in grey traffic / the driver and he dancing in their seats",
+   "related": "Amapiano Sunset"
+  },
+  {
+   "nr": 59,
+   "status": "todo",
+   "window": "jan",
+   "hook": "angry snow shoveling, then my neighbor brings coffee and sings",
+   "a": "Third Flame - zevende track uit The Hard Road (of herhaling)",
+   "b": "Promise Worship - ander track uit Room Enough",
+   "scene": "Man late thirties shoveling snow furiously / neighbor with two coffee mugs singing, he leans on the shovel smiling",
+   "related": "Room Enough"
+  },
+  {
+   "nr": 60,
+   "status": "todo",
+   "window": "jan",
+   "hook": "Sunday self-pity in bed, then mom opens the curtains",
+   "a": "Keela James - ander track uit Late Night R&B",
+   "b": "Owen Hartley - ander track uit Day In My Life",
+   "scene": "Woman late twenties buried in blankets in a dark room / mom throws open the curtains with a speaker, sunlight",
+   "related": "Day In My Life"
+  },
+  {
+   "nr": 61,
+   "status": "todo",
+   "window": "jan",
+   "hook": "something's moving in the snow at 10pm",
+   "a": "Kael Hope - derde track uit Don't Close Your Eyes",
+   "b": "Owen Hartley - Snow Day",
+   "scene": "Man early thirties peering anxiously out a dark window at shadows / it's the neighbor kids sledding, he grabs his sled",
+   "related": "Cinematic Moments"
+  },
+  {
+   "nr": 62,
+   "status": "todo",
+   "window": "jan",
+   "hook": "acting tough at my nephew's birthday party, then the birthday song",
+   "a": "Nachtspraak - Zomer In De Stad (of ander Nachtspraak-track)",
+   "b": "Flonkie - track uit Hoera, Jarig! (andere naam dan Emma)",
+   "scene": "Man early thirties in black hoodie against the wall at a kids' party / wearing a paper crown, singing with the kids",
+   "related": "Een Jaar In Nederland"
+  },
+  {
+   "nr": 63,
+   "status": "todo",
+   "window": "jan",
+   "hook": "rock band breakup, then my self-care Sunday",
+   "a": "The Velvet Regents - derde track uit Brand New Game",
+   "b": "Keela James - Self Love Sunday",
+   "scene": "Man late twenties with guitar case leaving a rehearsal room angrily / in a face mask and bathrobe with tea, dancing",
+   "related": "Late Night R&B"
+  },
+  {
+   "nr": 64,
+   "status": "todo",
+   "window": "jan",
+   "hook": "marathon training in January, then the group chat cancels",
+   "a": "Cardinal Lowend - track uit Running Pace 174",
+   "b": "The Punchliners - Group Chat Drama",
+   "scene": "Woman early thirties running through icy rain / on the sofa in pajamas with pizza, reading her phone, relieved",
+   "related": "Running Music 174 BPM"
+  }
+ ]
+}
