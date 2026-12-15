@@ -367,61 +367,196 @@
   {
    "format": "songverhaal",
    "window": "jan",
-   "hook": "POV: you still send postcards to someone who never writes back",
+   "hook": "POV: you find the postcards from before the mortgage and the kids",
    "songs": [
-    "Paul Port - Postcards (refrein)"
+    "Paul Port - Postcards (slotrefrein 107,5-130,5 s)"
    ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man late twenties writing a postcard at a café table / 2) dropping it into a red street mailbox in the rain / 3) at home pinning a copy to a wall full of postcards",
+   "scene": "Photorealistic, vertical 9:16, phone-video stills, same clearly adult man (38) in navy sweater: 1) in a dusty attic opening a shoebox of old travel postcards / 2) cross-legged reading one, smiling with wet eyes / 3) at the kitchen table at night laughing over them with his wife (37)",
    "related": "Windows Down",
    "nr": 9,
-   "status": "todo",
-   "a": "Paul Port - Postcards (refrein)",
-   "b": ""
+   "status": "klaar",
+   "a": "Paul Port - Postcards (slotrefrein 107,5-130,5 s)",
+   "b": "",
+   "file": "reels/voorraad/09-postcards-attic.mp4",
+   "label_a": "Paul Port - Postcards",
+   "cut_a": [
+    107.5,
+    130.5
+   ],
+   "caption": "A shoebox in the attic, every card bent at the corners. Turns out the best trip was the one that brought you home.\n\nPaul Port - Postcards\n\n#postcards #nostalgia #songstory #acousticpop #newmusic #novelgrooves",
+   "tiktok_title": "we used to sleep in train stations",
+   "yt_title": "POV: you find the postcards from before the mortgage and the kids",
+   "yt_tags": [
+    "postcards",
+    "nostalgia",
+    "old memories",
+    "attic",
+    "couple",
+    "acoustic pop",
+    "song story",
+    "paul port",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Paul Port"
+   ],
+   "made": "2026-12-15",
+   "yt_category": "MUSIC",
+   "note_hook": "hook aangepast: het nummer gaat over een gedeeld leven, niet over iemand die nooit terugschrijft"
   },
   {
    "nr": 10,
-   "status": "todo",
+   "status": "klaar",
    "window": "4-8 jan",
    "hook": "first day back at the office after the holidays",
-   "a": "Sadie Harlow - The Clock Out Song (stemming checken)",
-   "b": "The Punchliners - Desk Dance Party",
+   "a": "Sadie Harlow - The Clock Out Song (slotrefrein 154,5-168,5 s)",
+   "b": "The Punchliners - Desk Dance Party (0-16,5 s, 4 dB harder)",
    "scene": "Woman early thirties staring blankly at an overflowing inbox by a rainy office window / the whole office dancing on chairs and she joins in",
    "related": "Funny Christmas Songs",
    "format": "meme",
    "songs": [
-    "Sadie Harlow - The Clock Out Song (stemming checken)",
-    "The Punchliners - Desk Dance Party"
-   ]
+    "Sadie Harlow - The Clock Out Song (slotrefrein 154,5-168,5 s)",
+    "The Punchliners - Desk Dance Party (0-16,5 s, 4 dB harder)"
+   ],
+   "file": "reels/voorraad/10-first-day-back-office.mp4",
+   "label_a": "Sadie Harlow - The Clock Out Song",
+   "label_b": "The Punchliners - Desk Dance Party",
+   "cut_a": [
+    154.5,
+    168.5
+   ],
+   "cut_b": [
+    0.0,
+    16.5
+   ],
+   "bpm_b": 86,
+   "caption": "Day one back. Inbox at 412, spirit at zero. Then someone found the speaker.\n\nSadie Harlow - The Clock Out Song\nThe Punchliners - Desk Dance Party\n\n#backtowork #officelife #january #relatable #officehumor #novelgrooves",
+   "tiktok_title": "the inbox can wait",
+   "yt_title": "first day back at the office after the holidays",
+   "yt_tags": [
+    "back to work",
+    "first day back",
+    "office",
+    "office humor",
+    "january",
+    "after the holidays",
+    "funny",
+    "relatable",
+    "alt country",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Sadie Harlow",
+    "The Punchliners"
+   ],
+   "made": "2026-12-15",
+   "yt_category": "COMEDY"
   },
   {
    "format": "artiest",
    "window": "jan",
    "hook": "meet Third Flame: a garage band that never learned to play quiet",
    "songs": [
-    "Third Flame - track uit The Hard Road (refrein)"
+    "Third Flame - Washed Away (The Hard Road, slotrefrein 117-140,75 s)"
    ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Third Flame, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) the band portrait in a cramped garage full of amps / 2) on a tiny stage mid-jump, sweat and lights",
+   "scene": "Photorealistic, vertical 9:16, phone-video stills, fictional four-piece Third Flame (men 28-35: shaved-head tattooed singer, rapper in backwards cap and flannel, long-haired guitarist, bearded drummer): 1) band portrait in a cramped garage full of amps / 2) on a tiny club stage, singer mid-jump, red lights",
    "related": "Road Trip Rock",
    "nr": 11,
-   "status": "todo",
-   "a": "Third Flame - track uit The Hard Road (refrein)",
-   "b": ""
+   "status": "klaar",
+   "a": "Third Flame - Washed Away (The Hard Road, slotrefrein 117-140,75 s)",
+   "b": "",
+   "file": "reels/voorraad/11-third-flame-garage.mp4",
+   "label_a": "Third Flame - Washed Away",
+   "cut_a": [
+    117.0,
+    140.75
+   ],
+   "caption": "Four guys, one garage, zero volume control. Third Flame is a band of characters created by Lars Curfs; the visuals were made with AI.\n\nThird Flame - Washed Away\n\n#rock #garageband #numetal #livemusic #newmusic #novelgrooves",
+   "tiktok_title": "the neighbours have stopped complaining",
+   "yt_title": "meet Third Flame: a garage band that never learned to play quiet",
+   "yt_tags": [
+    "third flame",
+    "rock",
+    "garage band",
+    "nu metal",
+    "alternative rock",
+    "live music",
+    "band",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Third Flame"
+   ],
+   "made": "2026-12-15",
+   "yt_category": "MUSIC"
   },
   {
    "format": "drie-stemmingen",
    "window": "jan",
    "hook": "same winter walk, three moods. which one are you?",
    "songs": [
-    "Third Flame - track uit The Hard Road (niet dezelfde als elders)",
-    "Mira Collins - track uit Get Away",
-    "Ty Montrose - Sunshine Money"
+    "Third Flame - Rock 'n' Roll Can Never Die (The Hard Road, refrein 111-119,5 s)",
+    "Mira Collins - End Of Summer (slotrefrein 160-168,5 s)",
+    "Ty Montrose - Sunshine Money (slotrefrein 129-137,5 s)"
    ],
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man early thirties on the same snowy park path: 1) stomping angrily / 2) wistful by a frozen pond / 3) strutting with sunglasses",
    "related": "Big Heart Small Town",
    "nr": 12,
-   "status": "todo",
-   "a": "Third Flame - track uit The Hard Road (niet dezelfde als elders)",
-   "b": ""
+   "status": "klaar",
+   "a": "Third Flame - Rock 'n' Roll Can Never Die (The Hard Road, refrein 111-119,5 s)",
+   "b": "",
+   "file": "reels/voorraad/12-winter-walk-three-moods.mp4",
+   "label_a": "Third Flame - Rock 'n' Roll Can Never Die",
+   "labels": [
+    "Third Flame - Rock 'n' Roll Can Never Die",
+    "Mira Collins - End Of Summer",
+    "Ty Montrose - Sunshine Money"
+   ],
+   "cuts": [
+    [
+     111.0,
+     119.5
+    ],
+    [
+     160.0,
+     168.5
+    ],
+    [
+     129.0,
+     137.5
+    ]
+   ],
+   "bpms": [
+    92,
+    80,
+    112
+   ],
+   "cut_a": [
+    111.0,
+    119.5
+   ],
+   "caption": "Same path, same snow, same guy. Three completely different walks home. Which one are you today: 1, 2 or 3?\n\nThird Flame - Rock 'n' Roll Can Never Die\nMira Collins - End Of Summer\nTy Montrose - Sunshine Money\n\n#wintermood #winterwalk #moodmusic #whichoneareyou #newmusic #novelgrooves",
+   "tiktok_title": "be honest, which one",
+   "yt_title": "same winter walk, three moods. which one are you?",
+   "yt_tags": [
+    "winter walk",
+    "winter mood",
+    "three moods",
+    "which one are you",
+    "snow",
+    "rock",
+    "pop ballad",
+    "retro soul",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Third Flame",
+    "Mira Collins",
+    "Ty Montrose"
+   ],
+   "made": "2026-12-15",
+   "yt_category": "MUSIC",
+   "note_keuze": "Mira Collins - Get Away vervangen door End Of Summer (Get Away is een uptempo dansnummer, past niet bij weemoedig)"
   },
   {
    "nr": 13,
