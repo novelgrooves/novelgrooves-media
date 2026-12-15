@@ -3,7 +3,7 @@
  "items": [
   {
    "nr": 1,
-   "status": "todo",
+   "status": "klaar",
    "window": "1 jan",
    "hook": "New Year's Eve hype vs. January 1st",
    "a": "Vesper Skyline - Festival Sunrise (laatste drop)",
@@ -14,39 +14,121 @@
    "songs": [
     "Vesper Skyline - Festival Sunrise (laatste drop)",
     "Lullwick - Deep Sleep Waves (0-14 s, 4 dB harder)"
-   ]
+   ],
+   "file": "reels/voorraad/01-nye-hype-vs-jan-1.mp4",
+   "label_a": "Vesper Skyline - Festival Sunrise",
+   "label_b": "Lullwick - Deep Sleep Waves",
+   "cut_a": [
+    172.75,
+    188.5
+   ],
+   "cut_b": [
+    0.0,
+    14.0
+   ],
+   "bpm_b": 60,
+   "caption": "Midnight: main characters. Morning: furniture.\n\nVesper Skyline - Festival Sunrise\nLullwick - Deep Sleep Waves\n\n#newyearseve #newyear #relatable #partyvibes #sleepmusic #novelgrooves",
+   "tiktok_title": "the countdown hit different, then the sofa won",
+   "yt_title": "New Year's Eve hype vs. January 1st",
+   "yt_tags": [
+    "new years eve",
+    "new year",
+    "january 1st",
+    "party",
+    "funny",
+    "relatable",
+    "melodic house",
+    "sleep music",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Vesper Skyline",
+    "Lullwick"
+   ],
+   "made": "2026-12-15",
+   "yt_category": "COMEDY"
   },
   {
    "format": "sfeerscene",
    "window": "1-15 jan",
    "hook": "music for the first snow of the year",
    "songs": [
-    "Kael Hope - wintertrack uit Seasons (20-30 s, rustigste volle deel)"
+    "Kael Hope - Snow Light (Seasons, 47-72 s)"
    ],
    "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a quiet village street under the first fresh snow at dawn, warm windows, one set of footprints",
    "related": "Seasons",
    "nr": 2,
-   "status": "todo",
-   "a": "Kael Hope - wintertrack uit Seasons (20-30 s, rustigste volle deel)",
-   "b": ""
+   "status": "klaar",
+   "a": "Kael Hope - Snow Light (Seasons, 47-72 s)",
+   "b": "",
+   "file": "reels/voorraad/02-first-snow.mp4",
+   "label_a": "Kael Hope - Snow Light",
+   "cut_a": [
+    47.0,
+    72.0
+   ],
+   "caption": "Fresh snow, warm windows, one set of footprints. Put this on before anyone else is up.\n\nKael Hope - Snow Light\n\n#firstsnow #winterpiano #calmmusic #neoclassical #moodmusic #novelgrooves",
+   "tiktok_title": "the street before anyone else wakes up",
+   "yt_title": "music for the first snow of the year",
+   "yt_tags": [
+    "first snow",
+    "winter music",
+    "calm piano",
+    "neoclassical",
+    "relaxing music",
+    "snow",
+    "cozy",
+    "kael hope",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Kael Hope"
+   ],
+   "made": "2026-12-15",
+   "yt_category": "MUSIC"
   },
   {
    "format": "songverhaal",
    "window": "jan",
    "hook": "POV: carrying the last box out of the place you shared",
    "songs": [
-    "Paul Port - Moving On (refrein, 20-28 s)"
+    "Paul Port - Moving On (slotrefrein, 165,5-191,5 s)"
    ],
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man early thirties alone in an empty apartment with one cardboard box / 2) carrying it down the stairwell, pausing at the door / 3) loading it into a small car in winter light, a hint of a smile",
    "related": "Windows Down",
    "nr": 3,
-   "status": "todo",
-   "a": "Paul Port - Moving On (refrein, 20-28 s)",
-   "b": ""
+   "status": "klaar",
+   "a": "Paul Port - Moving On (slotrefrein, 165,5-191,5 s)",
+   "b": "",
+   "file": "reels/voorraad/03-last-box.mp4",
+   "label_a": "Paul Port - Moving On",
+   "cut_a": [
+    165.5,
+    191.5
+   ],
+   "caption": "One box, one last look back, then the door closes. Some endings sound better than you expected.\n\nPaul Port - Moving On\n\n#movingon #newchapter #songstory #nudisco #newmusic #novelgrooves",
+   "tiktok_title": "the last box is always the heaviest",
+   "yt_title": "POV: carrying the last box out of the place you shared",
+   "yt_tags": [
+    "moving on",
+    "new chapter",
+    "breakup",
+    "moving out",
+    "nu disco",
+    "feel good",
+    "song story",
+    "paul port",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Paul Port"
+   ],
+   "made": "2026-12-15",
+   "yt_category": "MUSIC"
   },
   {
    "nr": 4,
-   "status": "todo",
+   "status": "klaar",
    "window": "2-6 jan",
    "hook": "first gym session of the year vs. 4 minutes later",
    "a": "Cardinal Lowend - Redline",
@@ -57,7 +139,39 @@
    "songs": [
     "Cardinal Lowend - Redline",
     "Lullwick - Rain For Sleeping (4 dB harder)"
-   ]
+   ],
+   "file": "reels/voorraad/04-first-gym-session.mp4",
+   "label_a": "Cardinal Lowend - Redline",
+   "label_b": "Lullwick - Rain For Sleeping",
+   "cut_a": [
+    168.75,
+    182.25
+   ],
+   "cut_b": [
+    0.0,
+    14.0
+   ],
+   "bpm_b": 60,
+   "caption": "New year, new me. New me needed a nap.\n\nCardinal Lowend - Redline\nLullwick - Rain For Sleeping\n\n#gymhumor #newyearnewme #gymlife #relatable #drumandbass #novelgrooves",
+   "tiktok_title": "the squat rack won round one",
+   "yt_title": "first gym session of the year vs. 4 minutes later",
+   "yt_tags": [
+    "gym humor",
+    "new year new me",
+    "first gym session",
+    "workout",
+    "funny",
+    "relatable",
+    "drum and bass",
+    "sleep music",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Cardinal Lowend",
+    "Lullwick"
+   ],
+   "made": "2026-12-15",
+   "yt_category": "COMEDY"
   },
   {
    "format": "artiest",
