@@ -178,59 +178,191 @@
    "window": "jan",
    "hook": "meet Cardinal Lowend: he only makes music after midnight",
    "songs": [
-    "Cardinal Lowend - track uit Eye of the Storm (drop)"
+    "Cardinal Lowend - Driving Through a Storm (Eye of the Storm, laatste drop 160-181,75 s)"
    ],
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Cardinal Lowend, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) portrait in a dark home studio lit by red monitor light / 2) walking alone through an empty city at 3am with headphones",
    "related": "Running Music 174 BPM",
    "nr": 5,
-   "status": "todo",
-   "a": "Cardinal Lowend - track uit Eye of the Storm (drop)",
-   "b": ""
+   "status": "klaar",
+   "a": "Cardinal Lowend - Driving Through a Storm (Eye of the Storm, laatste drop 160-181,75 s)",
+   "b": "",
+   "file": "reels/voorraad/05-cardinal-lowend-after-midnight.mp4",
+   "label_a": "Cardinal Lowend - Driving Through a Storm",
+   "cut_a": [
+    160.0,
+    181.75
+   ],
+   "caption": "Red monitor light, an empty street at 3am, one more drop before sunrise. Cardinal Lowend is a character created by Lars Curfs; the visuals were made with AI.\n\nCardinal Lowend - Driving Through a Storm\n\n#drumandbass #dnb #latenight #nightdrive #newmusic #novelgrooves",
+   "tiktok_title": "his day starts when the city goes quiet",
+   "yt_title": "meet Cardinal Lowend: he only makes music after midnight",
+   "yt_tags": [
+    "cardinal lowend",
+    "drum and bass",
+    "dnb",
+    "late night music",
+    "night walk",
+    "3am",
+    "artist",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Cardinal Lowend"
+   ],
+   "made": "2026-12-15",
+   "yt_category": "MUSIC"
   },
   {
    "format": "drie-stemmingen",
    "window": "jan, maandag",
    "hook": "same Monday morning, three moods. which one are you?",
    "songs": [
-    "Cardinal Lowend - Uh-Oh",
-    "Kael Hope - track uit Morning Fog",
-    "Owen Hartley - Heartbeat Avenue"
+    "Cardinal Lowend - Uh-Oh (drop 40,75-49,25 s)",
+    "Kael Hope - Morning Fog (89-97,5 s)",
+    "Owen Hartley - Heartbeat Avenue (slotrefrein 136-144,5 s)"
    ],
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman late twenties at the same kitchen counter at 7am: 1) furious focus with energy drink / 2) half asleep hugging her tea / 3) dancing with toast",
    "related": "Day In My Life",
    "nr": 6,
-   "status": "todo",
+   "status": "klaar",
    "a": "Cardinal Lowend - Uh-Oh",
-   "b": ""
+   "b": "",
+   "file": "reels/voorraad/06-monday-three-moods.mp4",
+   "label_a": "Cardinal Lowend - Uh-Oh",
+   "labels": [
+    "Cardinal Lowend - Uh-Oh",
+    "Kael Hope - Morning Fog",
+    "Owen Hartley - Heartbeat Avenue"
+   ],
+   "cuts": [
+    [
+     40.75,
+     49.25
+    ],
+    [
+     89.0,
+     97.5
+    ],
+    [
+     136.0,
+     144.5
+    ]
+   ],
+   "bpms": [
+    145,
+    70,
+    120
+   ],
+   "cut_a": [
+    40.75,
+    49.25
+   ],
+   "caption": "Same kitchen, same Monday, three very different starts. Tell us yours: 1, 2 or 3?\n\nCardinal Lowend - Uh-Oh\nKael Hope - Morning Fog\nOwen Hartley - Heartbeat Avenue\n\n#mondaymood #morningroutine #moodmusic #whichoneareyou #newmusic #novelgrooves",
+   "tiktok_title": "1, 2 or 3, be honest",
+   "yt_title": "same Monday morning, three moods. which one are you?",
+   "yt_tags": [
+    "monday morning",
+    "monday mood",
+    "morning routine",
+    "three moods",
+    "which one are you",
+    "dubstep",
+    "piano",
+    "synth pop",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Cardinal Lowend",
+    "Kael Hope",
+    "Owen Hartley"
+   ],
+   "made": "2026-12-15",
+   "yt_category": "MUSIC"
   },
   {
    "nr": 7,
-   "status": "todo",
+   "status": "klaar",
    "window": "2-10 jan",
    "hook": "dry January, day 3, then my aunt opens the bubbles",
-   "a": "Third Flame - track uit The Hard Road (somberste)",
-   "b": "The Royal Avenue Bigband - track uit Wedding Swing (vrolijke intro)",
+   "a": "Third Flame - The Hard Road (slotrefrein 118,5-131,75 s)",
+   "b": "The Royal Avenue Bigband - A Toast To You Two (Wedding Swing, 0-16,5 s, 4 dB harder)",
    "scene": "Woman late twenties at a family party solemnly holding a glass of water / her aunt in a sequin dress twirls her around while pouring bubbly",
    "related": "Wedding Swing",
    "format": "meme",
    "songs": [
-    "Third Flame - track uit The Hard Road (somberste)",
-    "The Royal Avenue Bigband - track uit Wedding Swing (vrolijke intro)"
-   ]
+    "Third Flame - The Hard Road (slotrefrein 118,5-131,75 s)",
+    "The Royal Avenue Bigband - A Toast To You Two (Wedding Swing, 0-16,5 s, 4 dB harder)"
+   ],
+   "file": "reels/voorraad/07-dry-january-aunt.mp4",
+   "label_a": "Third Flame - The Hard Road",
+   "label_b": "The Royal Avenue Bigband - A Toast To You Two",
+   "cut_a": [
+    118.5,
+    131.75
+   ],
+   "cut_b": [
+    0.0,
+    16.5
+   ],
+   "bpm_b": 120,
+   "caption": "Three days of discipline. Undone by one aunt and a sequin dress.\n\nThird Flame - The Hard Road\nThe Royal Avenue Bigband - A Toast To You Two\n\n#dryjanuary #familyparty #relatable #newyear #swingmusic #novelgrooves",
+   "tiktok_title": "dry January lasted exactly 72 hours",
+   "yt_title": "dry January, day 3, then my aunt opens the bubbles",
+   "yt_tags": [
+    "dry january",
+    "new year",
+    "family party",
+    "aunt",
+    "funny",
+    "relatable",
+    "big band",
+    "swing",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Third Flame",
+    "The Royal Avenue Bigband"
+   ],
+   "made": "2026-12-15",
+   "yt_category": "COMEDY"
   },
   {
    "format": "sfeerscene",
    "window": "jan, zondag",
    "hook": "music for a slow Sunday morning in January",
    "songs": [
-    "Various Artists - track uit Moods & Moments Vol. 2 Sunday Morning Coffee (instrumentaal of rustig)"
+    "Kael Hope - Morning Light (Moods & Moments Vol. 2 Sunday Morning Coffee, 57-82 s)"
    ],
    "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a steaming coffee mug on a windowsill, frost on the glass, soft morning light, a cat asleep on a blanket",
    "related": "Sunday Morning Coffee",
    "nr": 8,
-   "status": "todo",
-   "a": "Various Artists - track uit Moods & Moments Vol. 2 Sunday Morning Coffee (instrumentaal of rustig)",
-   "b": ""
+   "status": "klaar",
+   "a": "Kael Hope - Morning Light (Moods & Moments Vol. 2 Sunday Morning Coffee, 57-82 s)",
+   "b": "",
+   "file": "reels/voorraad/08-slow-sunday-january.mp4",
+   "label_a": "Kael Hope - Morning Light",
+   "cut_a": [
+    57.0,
+    82.0
+   ],
+   "caption": "Frost on the window, the cat has claimed the blanket, nowhere to be. Let the coffee get cold.\n\nKael Hope - Morning Light\n\n#sundaymorning #coffeetime #cozy #acousticmusic #moodmusic #novelgrooves",
+   "tiktok_title": "the cat has the right idea",
+   "yt_title": "music for a slow Sunday morning in January",
+   "yt_tags": [
+    "sunday morning",
+    "coffee music",
+    "cozy music",
+    "slow morning",
+    "january",
+    "acoustic",
+    "instrumental",
+    "kael hope",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Kael Hope"
+   ],
+   "made": "2026-12-15",
+   "yt_category": "MUSIC"
   },
   {
    "format": "songverhaal",
