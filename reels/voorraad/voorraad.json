@@ -560,61 +560,177 @@
   },
   {
    "nr": 13,
-   "status": "todo",
+   "status": "klaar",
    "window": "2-10 jan",
    "hook": "packing away the Christmas tree, then my toddler finds the snowflakes",
-   "a": "Aron Veer - September Song",
-   "b": "Pippin & Plum - Little Snowflake",
+   "a": "Aron Veer - September Song (slotrefrein 163,25-176,75 s)",
+   "b": "Pippin & Plum - Little Snowflake (0-16,5 s)",
    "scene": "Man mid thirties sadly boxing up Christmas ornaments / his toddler throws paper snowflakes and he dances with her",
    "related": "Windows Down",
    "format": "meme",
    "songs": [
-    "Aron Veer - September Song",
-    "Pippin & Plum - Little Snowflake"
-   ]
+    "Aron Veer - September Song (slotrefrein 163,25-176,75 s)",
+    "Pippin & Plum - Little Snowflake (0-16,5 s)"
+   ],
+   "file": "reels/voorraad/13-christmas-tree-snowflakes.mp4",
+   "label_a": "Aron Veer - September Song",
+   "label_b": "Pippin & Plum - Little Snowflake",
+   "cut_a": [
+    163.25,
+    176.75
+   ],
+   "cut_b": [
+    0.0,
+    16.5
+   ],
+   "bpm_b": 100,
+   "caption": "Boxing up the ornaments like it's a farewell tour. She had other plans for the snowflakes.\n\nAron Veer - September Song\nPippin & Plum - Little Snowflake\n\n#christmasdecorations #toddlerlife #dadlife #relatable #january #novelgrooves",
+   "tiktok_title": "the tree comes down, the vibes stay up",
+   "yt_title": "packing away the Christmas tree, then my toddler finds the snowflakes",
+   "yt_tags": [
+    "christmas tree",
+    "packing up christmas",
+    "toddler",
+    "dad and daughter",
+    "funny",
+    "relatable",
+    "january",
+    "kids song",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Aron Veer",
+    "Pippin & Plum"
+   ],
+   "made": "2026-12-16",
+   "yt_category": "COMEDY",
+   "note": "September Song is bitterzoet (zomer voorbij), geen echt somber nummer; past bij het einde van het seizoen. Beeld shot 2 260 px omlaag geschoven met wazige strook zodat de hook het gezicht niet bedekt."
   },
   {
    "format": "sfeerscene",
    "window": "jan",
    "hook": "music for reading while it rains",
    "songs": [
-    "Kael Hope - track uit Piano For Reading"
+    "Kael Hope - Paperback Rain (Piano For Reading, 17-44 s)"
    ],
    "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a reading nook with a stack of books, a lamp and rain streaking down a tall window, city lights blurred outside",
    "related": "Late Night Library",
    "nr": 14,
-   "status": "todo",
-   "a": "Kael Hope - track uit Piano For Reading",
-   "b": ""
+   "status": "klaar",
+   "a": "Kael Hope - Paperback Rain (Piano For Reading, 17-44 s)",
+   "b": "",
+   "file": "reels/voorraad/14-reading-rain.mp4",
+   "label_a": "Kael Hope - Paperback Rain",
+   "cut_a": [
+    17.0,
+    44.0
+   ],
+   "caption": "Rain on the glass, tea going cold, one more chapter. Then one more.\n\nKael Hope - Paperback Rain\n\n#readingmusic #rainyday #pianomusic #cozy #moodmusic #novelgrooves",
+   "tiktok_title": "one more chapter, I promise",
+   "yt_title": "music for reading while it rains",
+   "yt_tags": [
+    "reading music",
+    "rain",
+    "piano",
+    "cozy",
+    "rainy day",
+    "instrumental",
+    "calm music",
+    "kael hope",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Kael Hope"
+   ],
+   "made": "2026-12-16",
+   "yt_category": "MUSIC"
   },
   {
    "format": "songverhaal",
    "window": "jan",
    "hook": "POV: you found the paper plane they folded for you years ago",
    "songs": [
-    "River & Ash - Paper Planes (refrein, taal en verhaal checken)"
+    "River & Ash - Paper Planes (slotrefrein 106,5-128,5 s)"
    ],
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) woman late twenties finds an old paper plane in a book / 2) unfolds it at the window, reading the handwriting / 3) folds it again and throws it from a balcony into the winter sky",
    "related": "Campfire Songs",
    "nr": 15,
-   "status": "todo",
-   "a": "River & Ash - Paper Planes (refrein, taal en verhaal checken)",
-   "b": ""
+   "status": "klaar",
+   "a": "River & Ash - Paper Planes (slotrefrein 106,5-128,5 s)",
+   "b": "",
+   "file": "reels/voorraad/15-paper-plane-letter.mp4",
+   "label_a": "River & Ash - Paper Planes",
+   "cut_a": [
+    106.5,
+    128.5
+   ],
+   "caption": "Some letters you keep. Some you finally let fly.\n\nRiver & Ash - Paper Planes\n\n#paperplanes #lettinggo #songstory #indiefolk #newmusic #novelgrooves",
+   "tiktok_title": "some letters are meant to fly",
+   "yt_title": "POV: you found the paper plane they folded for you years ago",
+   "yt_tags": [
+    "paper planes",
+    "letting go",
+    "old letter",
+    "nostalgia",
+    "indie folk",
+    "song story",
+    "river and ash",
+    "novelgrooves"
+   ],
+   "artists": [
+    "River & Ash"
+   ],
+   "made": "2026-12-16",
+   "yt_category": "MUSIC",
+   "note": "Slotrefrein in 3 shots van 7,25/7,25/7,5 s; beeld 3 200 px omlaag geschoven voor de hook."
   },
   {
    "nr": 16,
-   "status": "todo",
+   "status": "klaar",
    "window": "jan",
    "hook": "acting tough in the barber chair, then the barber starts harmonizing",
-   "a": "Pip Squad - track uit Rat King",
-   "b": "Cole Brothers - track uit Barbershop Sundays",
+   "a": "Pip Squad - Rat King (slotrefrein 123,5-137,5 s)",
+   "b": "Cole Brothers - Streetcorner Doo Wop (Barbershop Sundays, 0-17 s, 4 dB harder)",
    "scene": "Young man mid twenties with sunglasses scowling in a vintage barber chair / the barbers sing close harmony around him with combs as microphones, he smiles",
    "related": "Barbershop Sundays",
    "format": "meme",
    "songs": [
-    "Pip Squad - track uit Rat King",
-    "Cole Brothers - track uit Barbershop Sundays"
-   ]
+    "Pip Squad - Rat King (slotrefrein 123,5-137,5 s)",
+    "Cole Brothers - Streetcorner Doo Wop (Barbershop Sundays, 0-17 s, 4 dB harder)"
+   ],
+   "file": "reels/voorraad/16-barber-chair-harmony.mp4",
+   "label_a": "Pip Squad - Rat King",
+   "label_b": "Cole Brothers - Streetcorner Doo Wop",
+   "cut_a": [
+    123.5,
+    137.5
+   ],
+   "cut_b": [
+    0.0,
+    17.0
+   ],
+   "bpm_b": 112,
+   "caption": "Walked in with sunglasses and a whole attitude. Walked out singing the bass part.\n\nPip Squad - Rat King\nCole Brothers - Streetcorner Doo Wop\n\n#barbershop #doowop #harmony #relatable #funny #novelgrooves",
+   "tiktok_title": "never stood a chance against three-part harmony",
+   "yt_title": "acting tough in the barber chair, then the barber starts harmonizing",
+   "yt_tags": [
+    "barbershop",
+    "barber",
+    "doo wop",
+    "close harmony",
+    "funny",
+    "relatable",
+    "hip hop",
+    "soul",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Pip Squad",
+    "Cole Brothers"
+   ],
+   "made": "2026-12-16",
+   "yt_category": "COMEDY",
+   "note": "Streetcorner Doo Wop gekozen omdat de grap om zingende kappers draait; beide beelden 280 px omlaag geschoven voor de hook."
   },
   {
    "format": "artiest",
