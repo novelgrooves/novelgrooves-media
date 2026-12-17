@@ -742,54 +742,187 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Vesper Skyline, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) silhouette on a rooftop above a neon city / 2) behind a synth on a car hood at night",
    "related": "Neon Night Drive",
    "nr": 17,
-   "status": "todo",
-   "a": "Vesper Skyline - Run The Night (drop)",
-   "b": ""
+   "status": "klaar",
+   "a": "Vesper Skyline - Run The Night (laatste build plus drop 179-204,5 s)",
+   "b": "",
+   "file": "reels/voorraad/17-vesper-skyline-night-drive.mp4",
+   "label_a": "Vesper Skyline - Run The Night",
+   "cut_a": [
+    179.0,
+    204.5
+   ],
+   "bpm_a": 126,
+   "caption": "Rooftops, empty roads and a synth on the hood of the car. Vesper Skyline is a character created by Lars Curfs; the visuals were made with AI.\n\nVesper Skyline - Run The Night\n\n#edm #nightdrive #synth #melodicedm #newmusic #novelgrooves",
+   "tiktok_title": "his studio has wheels and a full tank",
+   "yt_title": "meet Vesper Skyline: the soundtrack of every night drive",
+   "yt_tags": [
+    "vesper skyline",
+    "edm",
+    "melodic edm",
+    "night drive",
+    "synth",
+    "neon city",
+    "artist",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Vesper Skyline"
+   ],
+   "made": "2026-12-17",
+   "yt_category": "MUSIC"
   },
   {
    "format": "drie-stemmingen",
    "window": "jan, vrijdag",
    "hook": "same Friday night, three moods. which one are you?",
    "songs": [
-    "Vesper Skyline - Afterglow",
-    "Keela James - Cozy Season",
-    "Jules & The Groove - track uit Block Party"
+    "Vesper Skyline - Afterglow (laatste drop 143-151,5 s)",
+    "Keela James - Cozy Season (slotrefrein 120-128,5 s)",
+    "Jules & The Groove - Boombox (Block Party, laatste hook 120,25-128,75 s)"
    ],
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman early thirties in the same living room on Friday night: 1) getting ready under neon light / 2) on the sofa in a blanket with candles / 3) dancing with friends",
    "related": "Soul and Funk Evening",
    "nr": 18,
-   "status": "todo",
+   "status": "klaar",
    "a": "Vesper Skyline - Afterglow",
-   "b": ""
+   "b": "",
+   "file": "reels/voorraad/18-friday-three-moods.mp4",
+   "label_a": "Vesper Skyline - Afterglow",
+   "labels": [
+    "Vesper Skyline - Afterglow",
+    "Keela James - Cozy Season",
+    "Jules & The Groove - Boombox"
+   ],
+   "cuts": [
+    [
+     143.0,
+     151.5
+    ],
+    [
+     120.0,
+     128.5
+    ],
+    [
+     120.25,
+     128.75
+    ]
+   ],
+   "bpms": [
+    124,
+    88,
+    98
+   ],
+   "cut_a": [
+    143.0,
+    151.5
+   ],
+   "caption": "Same living room, same Friday, three very different plans. Be honest: 1, 2 or 3?\n\nVesper Skyline - Afterglow\nKeela James - Cozy Season\nJules & The Groove - Boombox\n\n#fridaynight #fridaymood #moodmusic #whichoneareyou #newmusic #novelgrooves",
+   "tiktok_title": "1, 2 or 3, no lying",
+   "yt_title": "same Friday night, three moods. which one are you?",
+   "yt_tags": [
+    "friday night",
+    "friday mood",
+    "weekend",
+    "three moods",
+    "which one are you",
+    "dance pop",
+    "r&b",
+    "hip hop",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Vesper Skyline",
+    "Keela James",
+    "Jules & The Groove"
+   ],
+   "made": "2026-12-17",
+   "yt_category": "MUSIC"
   },
   {
    "nr": 19,
-   "status": "todo",
+   "status": "klaar",
    "window": "jan",
    "hook": "crying over my ex, then the group chat finds out",
-   "a": "Keela James - You Stayed",
+   "a": "Keela James - 2 AM Call",
    "b": "The Punchliners - Group Chat Drama",
    "scene": "Woman late twenties crying on the sofa with ice cream / three friends burst in with pizza and phones, dancing",
    "related": "Late Night R&B",
    "format": "meme",
    "songs": [
-    "Keela James - You Stayed",
+    "Keela James - 2 AM Call",
     "The Punchliners - Group Chat Drama"
-   ]
+   ],
+   "file": "reels/voorraad/19-2am-group-chat.mp4",
+   "note": "You Stayed bleek een warm liefdesliedje; vervangen door 2 AM Call (Late Night R&B), over een ex die om 2 uur belt.",
+   "label_a": "Keela James - 2 AM Call",
+   "label_b": "The Punchliners - Group Chat Drama",
+   "cut_a": [
+    104.0,
+    117.25
+   ],
+   "cut_b": [
+    0.0,
+    16.5
+   ],
+   "bpm_b": 124,
+   "caption": "Some heartbreaks need a slow jam. Others need three friends, two pizzas and zero boundaries.\n\nKeela James - 2 AM Call\nThe Punchliners - Group Chat Drama\n\n#breakup #groupchat #besties #relatable #funny #novelgrooves",
+   "tiktok_title": "who told them",
+   "yt_title": "crying over my ex, then the group chat finds out",
+   "yt_tags": [
+    "breakup",
+    "ex",
+    "group chat",
+    "best friends",
+    "funny",
+    "relatable",
+    "r&b",
+    "comedy song",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Keela James",
+    "The Punchliners"
+   ],
+   "made": "2026-12-17",
+   "yt_category": "COMEDY"
   },
   {
    "format": "sfeerscene",
    "window": "jan, werkdag",
    "hook": "music for the last quiet hour before everyone wakes up",
    "songs": [
-    "Kael Hope - track uit Deep Focus, Vol. 4 Morning Desk"
+    "Kael Hope - First Coffee (Deep Focus, Vol. 4 Morning Desk, 55-80 s)"
    ],
    "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a tidy desk by a window at blue hour, notebook, tea, the first light over snowy rooftops",
    "related": "Morning Desk",
    "nr": 20,
-   "status": "todo",
-   "a": "Kael Hope - track uit Deep Focus, Vol. 4 Morning Desk",
-   "b": ""
+   "status": "klaar",
+   "a": "Kael Hope - First Coffee (Deep Focus, Vol. 4 Morning Desk, 55-80 s)",
+   "b": "",
+   "file": "reels/voorraad/20-morning-desk.mp4",
+   "label_a": "Kael Hope - First Coffee",
+   "cut_a": [
+    55.0,
+    80.0
+   ],
+   "caption": "Tea still steaming, rooftops still white, nobody else awake yet. This hour is yours.\n\nKael Hope - First Coffee\n\n#morningroutine #lofipiano #focusmusic #calmmusic #studymusic #novelgrooves",
+   "tiktok_title": "the only quiet hour of the day",
+   "yt_title": "music for the last quiet hour before everyone wakes up",
+   "yt_tags": [
+    "morning music",
+    "lofi piano",
+    "focus music",
+    "study music",
+    "calm piano",
+    "morning desk",
+    "kael hope",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Kael Hope"
+   ],
+   "made": "2026-12-17",
+   "yt_category": "MUSIC"
   },
   {
    "format": "songverhaal",
