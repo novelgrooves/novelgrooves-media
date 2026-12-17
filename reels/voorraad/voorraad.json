@@ -934,38 +934,145 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man mid thirties notices a blue scarf on a coat hook / 2) holds it, sitting on the edge of the bed / 3) wears it walking through a snowy city street",
    "related": "Soul and Funk Evening",
    "nr": 21,
-   "status": "todo",
-   "a": "Jules & The Groove - The Blue Scarf (refrein)",
-   "b": ""
+   "status": "klaar",
+   "a": "Jules & The Groove - The Blue Scarf",
+   "b": "",
+   "file": "reels/voorraad/21-blue-scarf.mp4",
+   "label_a": "Jules & The Groove - The Blue Scarf",
+   "cut_a": [
+    181.0,
+    207.25
+   ],
+   "cuts": [
+    [
+     181.0,
+     189.75
+    ],
+    [
+     189.75,
+     198.5
+    ],
+    [
+     198.5,
+     207.25
+    ]
+   ],
+   "caption": "Some things stay behind long after the person does. You keep them anyway.\n\nJules & The Groove - The Blue Scarf\n\n#songstory #soulmusic #nostalgia #winter #newmusic #novelgrooves",
+   "tiktok_title": "still have it, still wear it",
+   "yt_title": "POV: they left their scarf at your place and never came back for it",
+   "yt_tags": [
+    "song story",
+    "soul hip hop",
+    "nostalgia",
+    "winter",
+    "blue scarf",
+    "jules and the groove",
+    "jazzy soul",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Jules & The Groove"
+   ],
+   "made": "2026-12-17",
+   "yt_category": "MUSIC"
   },
   {
    "nr": 22,
-   "status": "todo",
+   "status": "klaar",
    "window": "4-8 jan",
    "hook": "last day of the holidays vs. the first school run",
-   "a": "Third Flame - ander track uit The Hard Road",
+   "a": "Third Flame - Blackout",
    "b": "Owen Hartley - First Day Back",
    "scene": "Dad mid thirties in a band shirt slumped on the sofa with a game controller / at the school gate with two kids in backpacks, cheering",
    "related": "Day In My Life",
    "format": "meme",
    "songs": [
-    "Third Flame - ander track uit The Hard Road",
+    "Third Flame - Blackout",
     "Owen Hartley - First Day Back"
-   ]
+   ],
+   "file": "reels/voorraad/22-last-day-holidays-school-run.mp4",
+   "label_a": "Third Flame - Blackout",
+   "label_b": "Owen Hartley - First Day Back",
+   "cut_a": [
+    88.75,
+    102.5
+   ],
+   "cut_b": [
+    0.0,
+    15.5
+   ],
+   "bpm_b": 124,
+   "note": "A gekozen: Blackout (The Hard Road), \"life is in a standstill, when I'm home I can't sit still\"; Washed Away en Rock n Roll zijn al gebruikt.",
+   "caption": "Two weeks of couch, snacks and boss fights. Then the alarm goes off and somebody has never been happier.\n\nThird Flame - Blackout\nOwen Hartley - First Day Back\n\n#backtoschool #parentlife #dadlife #relatable #funny #novelgrooves",
+   "tiktok_title": "the house is quiet again",
+   "yt_title": "last day of the holidays vs. the first school run",
+   "yt_tags": [
+    "back to school",
+    "school run",
+    "dad life",
+    "parenting",
+    "holidays over",
+    "funny",
+    "relatable",
+    "nu metal",
+    "pop rock",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Third Flame",
+    "Owen Hartley"
+   ],
+   "made": "2026-12-17",
+   "yt_category": "COMEDY"
   },
   {
    "format": "artiest",
    "window": "jan, werkdag",
    "hook": "meet Keela James: she writes the songs she needed to hear",
    "songs": [
-    "Keela James - track uit Boss Woman (refrein)"
+    "Keela James - Boss Woman (slotrefrein 119-143,75 s)"
    ],
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Keela James, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) portrait at a vanity mirror with warm bulbs / 2) singing into a vintage microphone in a dim lounge",
    "related": "Late Night R&B",
    "nr": 23,
-   "status": "todo",
-   "a": "Keela James - track uit Boss Woman (refrein)",
-   "b": ""
+   "status": "klaar",
+   "a": "Keela James - Boss Woman",
+   "b": "",
+   "file": "reels/voorraad/23-keela-james-boss-woman.mp4",
+   "label_a": "Keela James - Boss Woman",
+   "cut_a": [
+    119.0,
+    143.75
+   ],
+   "cuts": [
+    [
+     119.0,
+     131.5
+    ],
+    [
+     131.5,
+     143.75
+    ]
+   ],
+   "caption": "Keela James writes soul for the nights you need reminding who you are. A character created by Lars Curfs, sung with the help of AI.\n\nKeela James - Boss Woman\n\n#rnb #soulmusic #bosswoman #selfworth #newmusic #novelgrooves",
+   "tiktok_title": "this one is for you",
+   "yt_title": "meet Keela James: she writes the songs she needed to hear",
+   "yt_tags": [
+    "keela james",
+    "boss woman",
+    "r&b",
+    "soul",
+    "self worth",
+    "empowerment",
+    "new music",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Keela James"
+   ],
+   "made": "2026-12-17",
+   "yt_category": "MUSIC",
+   "note": "Geen aparte photo brief voor Keela James gevonden; look zelf bepaald: vrouw van 30, krullen in hoge puff, gouden hoepels, smaragdgroene satijnen blouse."
   },
   {
    "format": "drie-stemmingen",
@@ -979,9 +1086,59 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man late twenties behind the wheel of the same car: 1) dreamy at sunset / 2) rapping along / 3) hands raised at a red light",
    "related": "Windows Down",
    "nr": 24,
-   "status": "todo",
+   "status": "klaar",
    "a": "Aron Veer - Golden Hour Drive",
-   "b": ""
+   "b": "",
+   "file": "reels/voorraad/24-car-ride-three-moods.mp4",
+   "label_a": "Aron Veer - Golden Hour Drive",
+   "labels": [
+    "Aron Veer - Golden Hour Drive",
+    "Pip Squad - Level Up",
+    "Chi Rho Syndicate - Rebuilt Inside"
+   ],
+   "cuts": [
+    [
+     112.0,
+     120.5
+    ],
+    [
+     120.0,
+     128.5
+    ],
+    [
+     158.0,
+     166.5
+    ]
+   ],
+   "bpms": [
+    110,
+    108,
+    88
+   ],
+   "cut_a": [
+    112.0,
+    120.5
+   ],
+   "caption": "Same car, same driver, three completely different drives. Be honest: 1, 2 or 3?\n\nAron Veer - Golden Hour Drive\nPip Squad - Level Up\nChi Rho Syndicate - Rebuilt Inside\n\n#cardrive #roadtrip #moodmusic #whichoneareyou #newmusic #novelgrooves",
+   "tiktok_title": "1, 2 or 3, we all know",
+   "yt_title": "same car ride, three moods. which one are you?",
+   "yt_tags": [
+    "car ride",
+    "driving music",
+    "road trip",
+    "three moods",
+    "which one are you",
+    "alternative pop",
+    "christian rap",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Aron Veer",
+    "Pip Squad",
+    "Chi Rho Syndicate"
+   ],
+   "made": "2026-12-17",
+   "yt_category": "MUSIC"
   },
   {
    "nr": 25,
