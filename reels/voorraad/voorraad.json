@@ -1522,54 +1522,206 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man early thirties pacing in a small kitchen holding his phone / 2) answering, frozen / 3) dancing in the kitchen, arms up",
    "related": "Big Heart Small Town",
    "nr": 33,
-   "status": "todo",
-   "a": "Ty Montrose - Good News Coming (refrein)",
-   "b": ""
+   "status": "klaar",
+   "a": "Ty Montrose - Good News Coming",
+   "b": "",
+   "file": "reels/voorraad/33-good-news-call.mp4",
+   "label_a": "Ty Montrose - Good News Coming",
+   "cut_a": [
+    141.75,
+    167.75
+   ],
+   "cuts": [
+    [
+     141.75,
+     150.5
+    ],
+    [
+     150.5,
+     159.25
+    ],
+    [
+     159.25,
+     167.75
+    ]
+   ],
+   "caption": "Rent late, phone in hand, pacing the same three tiles of kitchen floor. Then it rings.\n\nTy Montrose - Good News Coming\n\n#songstory #goodnews #soulmusic #feelgood #newmusic #novelgrooves",
+   "tiktok_title": "the kitchen dance says it all",
+   "yt_title": "POV: waiting for the call that changes everything",
+   "yt_tags": [
+    "song story",
+    "good news",
+    "retro soul",
+    "feel good music",
+    "waiting for the call",
+    "new music",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Ty Montrose"
+   ],
+   "made": "2026-12-18",
+   "yt_category": "MUSIC"
   },
   {
    "nr": 34,
-   "status": "todo",
+   "status": "klaar",
    "window": "jan",
    "hook": "acting like a pro on my first day snowboarding",
-   "a": "Pip Squad - track uit BLOODLINE ANTHEM",
+   "a": "Pip Squad - War Cry (BLOODLINE ANTHEM)",
    "b": "The Punchliners - Rookie of the Year",
    "scene": "Man late twenties in snowboard gear posing confidently at the top of a slope / sitting in the snow tangled in the board, laughing",
    "related": "Funny Christmas Songs",
    "format": "meme",
    "songs": [
-    "Pip Squad - track uit BLOODLINE ANTHEM",
-    "The Punchliners - Rookie of the Year"
-   ]
+    "Pip Squad - War Cry (BLOODLINE ANTHEM, laatste refrein 186,5-199,75 s)",
+    "The Punchliners - Rookie of the Year (0-16,5 s)"
+   ],
+   "file": "reels/voorraad/34-first-day-snowboarding.mp4",
+   "label_a": "Pip Squad - War Cry",
+   "label_b": "The Punchliners - Rookie of the Year",
+   "cut_a": [
+    186.5,
+    199.75
+   ],
+   "cut_b": [
+    0.0,
+    16.5
+   ],
+   "bpm_b": 80.75,
+   "caption": "Bought the full outfit. Skipped the lesson.\n\nPip Squad - War Cry\nThe Punchliners - Rookie of the Year\n\n#snowboarding #skitrip #wintersports #funny #relatable #novelgrooves",
+   "tiktok_title": "the outfit was ready, I was not",
+   "yt_title": "acting like a pro on my first day snowboarding",
+   "yt_tags": [
+    "snowboarding",
+    "first time snowboarding",
+    "ski trip",
+    "winter sports",
+    "funny",
+    "relatable",
+    "hip hop",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Pip Squad",
+    "The Punchliners"
+   ],
+   "made": "2026-12-18",
+   "yt_category": "COMEDY"
   },
   {
    "format": "artiest",
    "window": "jan",
    "hook": "meet Pip Squad: four friends who think every day is a boss level",
    "songs": [
-    "Pip Squad - track uit Rat King (hook)"
+    "Pip Squad - Kingdom Out The Mud (Rat King, slotrefrein 128,5-151,5 s)"
    ],
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Pip Squad, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) the crew posing on a playground climbing frame at dusk / 2) mid-dance in a parking garage",
    "related": "Latin Hip Hop Mix",
    "nr": 35,
-   "status": "todo",
-   "a": "Pip Squad - track uit Rat King (hook)",
-   "b": ""
+   "status": "klaar",
+   "a": "Pip Squad - Kingdom Out The Mud (Rat King)",
+   "b": "",
+   "file": "reels/voorraad/35-meet-pip-squad.mp4",
+   "label_a": "Pip Squad - Kingdom Out The Mud",
+   "cut_a": [
+    128.5,
+    151.5
+   ],
+   "cuts": [
+    [
+     128.5,
+     140.0
+    ],
+    [
+     140.0,
+     151.5
+    ]
+   ],
+   "caption": "Pip Squad treat a playground at dusk like the final level and a parking garage like a stage. A crew created by Lars Curfs, with vocals made with the help of AI.\n\nPip Squad - Kingdom Out The Mud\n\n#hiphop #rap #hiphopcrew #newmusic #rapmusic #novelgrooves",
+   "tiktok_title": "the crew has entered the chat",
+   "yt_title": "meet Pip Squad: four friends who think every day is a boss level",
+   "yt_tags": [
+    "pip squad",
+    "kingdom out the mud",
+    "hip hop",
+    "rap",
+    "hip hop crew",
+    "new music",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Pip Squad"
+   ],
+   "made": "2026-12-18",
+   "yt_category": "MUSIC",
+   "note": "Rat King zelf al gebruikt in item 16; Boss Up valt af (expliciete coupletten), dus Kingdom Out The Mud (schoon refrein, slotrefrein 128,5-151,5 s). Geen photo brief voor Pip Squad: look zelf bepaald (rode puffer met bucket hat, vlechten met groen trainingspak, buzz cut met ronde bril en gele hoodie, krullende high-top met spijkerjack)."
   },
   {
    "format": "drie-stemmingen",
    "window": "jan",
    "hook": "same kitchen, three moods. which one are you?",
    "songs": [
-    "Jules & The Groove - Sunday Strut",
-    "Zuko Mavi - Sunday In Soweto",
-    "Cardinal Lowend - COOKIE"
+    "Jules & The Groove - Sunday Strut (laatste hook 142-150,5 s)",
+    "Zuko Mavi - Sunday In Soweto (refrein 52-60,5 s)",
+    "Cardinal Lowend - COOKIE (104-112,5 s)"
    ],
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man early thirties cooking in the same kitchen: 1) smooth chef moves / 2) dancing with a pan / 3) chaos with flour everywhere",
    "related": "Soul and Funk Evening",
    "nr": 36,
-   "status": "todo",
+   "status": "klaar",
    "a": "Jules & The Groove - Sunday Strut",
-   "b": ""
+   "b": "",
+   "file": "reels/voorraad/36-sunday-kitchen-three-moods.mp4",
+   "label_a": "Jules & The Groove - Sunday Strut",
+   "labels": [
+    "Jules & The Groove - Sunday Strut",
+    "Zuko Mavi - Sunday In Soweto",
+    "Cardinal Lowend - COOKIE"
+   ],
+   "cuts": [
+    [
+     142.0,
+     150.5
+    ],
+    [
+     52.0,
+     60.5
+    ],
+    [
+     104.0,
+     112.5
+    ]
+   ],
+   "bpms": [
+    94,
+    112,
+    76
+   ],
+   "cut_a": [
+    142.0,
+    150.5
+   ],
+   "caption": "Same apron, same pan, three ways a Sunday lunch can go. Which one are you: 1, 2 or 3?\n\nJules & The Groove - Sunday Strut\nZuko Mavi - Sunday In Soweto\nCardinal Lowend - COOKIE\n\n#sundaycooking #kitchenvibes #moodmusic #whichoneareyou #newmusic #novelgrooves",
+   "tiktok_title": "1, 2 or 3, Sunday kitchen edition",
+   "yt_title": "same kitchen, three moods. which one are you?",
+   "yt_tags": [
+    "sunday cooking",
+    "kitchen vibes",
+    "three moods",
+    "which one are you",
+    "neo soul",
+    "amapiano",
+    "drum and bass",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Jules & The Groove",
+    "Zuko Mavi",
+    "Cardinal Lowend"
+   ],
+   "made": "2026-12-18",
+   "yt_category": "MUSIC"
   },
   {
    "nr": 37,
