@@ -1142,61 +1142,183 @@
   },
   {
    "nr": 25,
-   "status": "todo",
+   "status": "klaar",
    "window": "18 jan",
    "hook": "Blue Monday at the gym, then the worship guys take the aux",
-   "a": "River & Ash - Little Things (stemming checken)",
-   "b": "Chi Rho Syndicate - track uit Gym Worship",
+   "a": "Aron Veer - January Light",
+   "b": "Chi Rho Syndicate - Lift Him High",
    "scene": "Man mid thirties sitting slumped on a gym bench in grey January light / three gym guys in matching hoodies lift with joy and he spots them, smiling",
    "related": "Gym Worship",
    "format": "meme",
    "songs": [
-    "River & Ash - Little Things (stemming checken)",
-    "Chi Rho Syndicate - track uit Gym Worship"
-   ]
+    "Aron Veer - January Light",
+    "Chi Rho Syndicate - Lift Him High"
+   ],
+   "file": "reels/voorraad/25-blue-monday-gym-worship.mp4",
+   "label_a": "Aron Veer - January Light",
+   "label_b": "Chi Rho Syndicate - Lift Him High",
+   "cut_a": [
+    121.0,
+    134.0
+   ],
+   "cut_b": [
+    0.0,
+    15.5
+   ],
+   "bpm_b": 140,
+   "caption": "The grey Monday energy was going strong. Then the hoodie squad started their warm-up worship set.\n\nAron Veer - January Light\nChi Rho Syndicate - Lift Him High\n\n#bluemonday #gymhumor #gymlife #christianhiphop #mondaymood #novelgrooves",
+   "tiktok_title": "they lift him high, I lift nothing",
+   "yt_title": "Blue Monday at the gym, then the worship guys take the aux",
+   "yt_tags": [
+    "blue monday",
+    "gym humor",
+    "gym meme",
+    "christian hip hop",
+    "workout music",
+    "january",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Aron Veer",
+    "Chi Rho Syndicate"
+   ],
+   "made": "2026-12-18",
+   "yt_category": "COMEDY",
+   "note_made": "River & Ash - Little Things vervangen door Aron Veer - January Light (Little Things is een liefdesliedje)"
   },
   {
    "format": "sfeerscene",
    "window": "jan",
    "hook": "music for a night train through the snow",
    "songs": [
-    "Kael Hope - track uit Window Seat"
+    "Kael Hope - Night Train"
    ],
    "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: view from a train window at night, snowy fields and a lit village passing, reflection of a reading lamp in the glass",
    "related": "Night Train",
    "nr": 26,
-   "status": "todo",
-   "a": "Kael Hope - track uit Window Seat",
-   "b": ""
+   "status": "klaar",
+   "a": "Kael Hope - Night Train",
+   "b": "",
+   "file": "reels/voorraad/26-night-train-snow.mp4",
+   "label_a": "Kael Hope - Night Train",
+   "cut_a": [
+    132.0,
+    157.0
+   ],
+   "caption": "Lamp on, tea going cold, the snow doing all the work outside.\n\nKael Hope - Night Train\n\n#nighttrain #ambientmusic #cozymusic #winternight #instrumental #novelgrooves",
+   "tiktok_title": "the window seat was worth it",
+   "yt_title": "music for a night train through the snow",
+   "yt_tags": [
+    "night train",
+    "ambient music",
+    "cozy music",
+    "winter night",
+    "instrumental",
+    "snow",
+    "relaxing music",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Kael Hope"
+   ],
+   "made": "2026-12-18",
+   "yt_category": "MUSIC"
   },
   {
    "format": "songverhaal",
    "window": "jan",
    "hook": "POV: the first day it doesn't hurt anymore",
    "songs": [
-    "Aron Veer - Spring Again (refrein, stemming checken)"
+    "Aron Veer - Spring Again"
    ],
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) woman late twenties staring at grey sky from bed / 2) opening the curtains to sudden sunlight / 3) cycling along a canal with her face in the sun",
    "related": "Windows Down",
    "nr": 27,
-   "status": "todo",
-   "a": "Aron Veer - Spring Again (refrein, stemming checken)",
-   "b": ""
+   "status": "klaar",
+   "a": "Aron Veer - Spring Again",
+   "b": "",
+   "file": "reels/voorraad/27-spring-again-first-day.mp4",
+   "label_a": "Aron Veer - Spring Again",
+   "cut_a": [
+    151.5,
+    177.5
+   ],
+   "cuts": [
+    [
+     151.5,
+     160.25
+    ],
+    [
+     160.25,
+     169.0
+    ],
+    [
+     169.0,
+     177.5
+    ]
+   ],
+   "caption": "Nothing big happened. The curtains just opened a bit easier today.\n\nAron Veer - Spring Again\n\n#songstory #springvibes #healing #newmusic #indiepop #novelgrooves",
+   "tiktok_title": "and the bike ride sealed it",
+   "yt_title": "POV: the first day it doesn't hurt anymore",
+   "yt_tags": [
+    "song story",
+    "spring",
+    "healing",
+    "moving on",
+    "feel good music",
+    "alternative pop",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Aron Veer"
+   ],
+   "made": "2026-12-18",
+   "yt_category": "MUSIC"
   },
   {
    "nr": 28,
-   "status": "todo",
+   "status": "klaar",
    "window": "1-10 jan",
-   "hook": "listing everything that went wrong last year, then my roommate starts her new-me routine",
-   "a": "SRHZ - The Shorter List (stemming checken)",
+   "hook": "writing down everything that went wrong, then my roommate's new-me era",
+   "a": "SRHZ - The Shorter List",
    "b": "Owen Hartley - Fresh Start",
    "scene": "Woman late twenties writing a long gloomy list in a notebook / her roommate in workout gear with sticky notes of goals drags her up to dance",
    "related": "Day In My Life",
    "format": "meme",
    "songs": [
-    "SRHZ - The Shorter List (stemming checken)",
+    "SRHZ - The Shorter List",
     "Owen Hartley - Fresh Start"
-   ]
+   ],
+   "file": "reels/voorraad/28-gloomy-list-roommate.mp4",
+   "label_a": "SRHZ - The Shorter List",
+   "label_b": "Owen Hartley - Fresh Start",
+   "cut_a": [
+    170.0,
+    183.0
+   ],
+   "cut_b": [
+    0.0,
+    17.0
+   ],
+   "bpm_b": 112,
+   "caption": "Page three of last year's damage report. She had other plans for my afternoon.\n\nSRHZ - The Shorter List\nOwen Hartley - Fresh Start\n\n#newyearnewme #roommates #newyearsresolution #relatable #january #novelgrooves",
+   "tiktok_title": "she brought sticky notes. so many sticky notes",
+   "yt_title": "writing down everything that went wrong, then my roommate's new-me era",
+   "yt_tags": [
+    "new year new me",
+    "roommates",
+    "new years resolution",
+    "relatable",
+    "january",
+    "funny",
+    "novelgrooves"
+   ],
+   "artists": [
+    "SRHZ",
+    "Owen Hartley"
+   ],
+   "made": "2026-12-18",
+   "yt_category": "COMEDY"
   },
   {
    "format": "artiest",
