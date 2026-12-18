@@ -1325,59 +1325,192 @@
    "window": "jan",
    "hook": "meet Nachtspraak: Dutch drill about the things nobody says out loud",
    "songs": [
-    "Nachtspraak - track uit Duistere Sprookjes (refrein, niet Sneeuwwitje)"
+    "Nachtspraak - Repelsteeltje (Duistere Sprookjes, slotrefrein 125-149 s)"
    ],
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Nachtspraak, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) masked portrait under a streetlight in a Dutch canal street at night / 2) on a bridge looking over dark water",
    "related": "Een Jaar In Nederland",
    "nr": 29,
-   "status": "todo",
-   "a": "Nachtspraak - track uit Duistere Sprookjes (refrein, niet Sneeuwwitje)",
-   "b": ""
+   "status": "klaar",
+   "a": "Nachtspraak - Repelsteeltje (Duistere Sprookjes, slotrefrein 125-149 s)",
+   "b": "",
+   "file": "reels/voorraad/29-nachtspraak-canal-night.mp4",
+   "label_a": "Nachtspraak - Repelsteeltje",
+   "cut_a": [
+    125.0,
+    149.0
+   ],
+   "caption": "A hood, a streetlight and a canal that keeps every secret. Nachtspraak is a character created by Lars Curfs; the visuals were made with AI.\n\nNachtspraak - Repelsteeltje\n\n#dutchdrill #drill #darkfairytale #nightwalk #newmusic #novelgrooves",
+   "tiktok_title": "some names are better left unsaid",
+   "yt_title": "meet Nachtspraak: Dutch drill about the things nobody says out loud",
+   "yt_tags": [
+    "nachtspraak",
+    "dutch drill",
+    "drill",
+    "dark fairy tale",
+    "rumpelstiltskin",
+    "night",
+    "canal",
+    "artist",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Nachtspraak"
+   ],
+   "made": "2026-12-18",
+   "yt_category": "MUSIC"
   },
   {
    "format": "drie-stemmingen",
    "window": "jan, zondag",
    "hook": "same rainy Sunday, three moods. which one are you?",
    "songs": [
-    "Lullwick - Rain For Sleeping",
-    "Sadie Harlow - Lake House",
-    "Cole Brothers - track uit Barbershop Sundays"
+    "Lullwick - Rain For Sleeping (164-172,5 s)",
+    "Sadie Harlow - Lake House (slotrefrein 129,5-138 s)",
+    "Cole Brothers - Barbershop Sundays (refrein 38,5-47 s)"
    ],
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman mid thirties by the same rainy window: 1) asleep under a blanket / 2) looking at old photos / 3) singing into a wooden spoon",
    "related": "Barbershop Sundays",
    "nr": 30,
-   "status": "todo",
+   "status": "klaar",
    "a": "Lullwick - Rain For Sleeping",
-   "b": ""
+   "b": "",
+   "file": "reels/voorraad/30-rainy-sunday-three-moods.mp4",
+   "label_a": "Lullwick - Rain For Sleeping",
+   "labels": [
+    "Lullwick - Rain For Sleeping",
+    "Sadie Harlow - Lake House",
+    "Cole Brothers - Barbershop Sundays"
+   ],
+   "cuts": [
+    [
+     164.0,
+     172.5
+    ],
+    [
+     129.5,
+     138.0
+    ],
+    [
+     38.5,
+     47.0
+    ]
+   ],
+   "bpms": [
+    50,
+    84,
+    100
+   ],
+   "cut_a": [
+    164.0,
+    172.5
+   ],
+   "caption": "Same window, same rain, three ways to spend a Sunday. Which one is yours: 1, 2 or 3?\n\nLullwick - Rain For Sleeping\nSadie Harlow - Lake House\nCole Brothers - Barbershop Sundays\n\n#rainysunday #sundaymood #moodmusic #whichoneareyou #newmusic #novelgrooves",
+   "tiktok_title": "1, 2 or 3, rainy Sunday edition",
+   "yt_title": "same rainy Sunday, three moods. which one are you?",
+   "yt_tags": [
+    "rainy sunday",
+    "sunday mood",
+    "rain sounds",
+    "three moods",
+    "which one are you",
+    "alt country",
+    "vintage soul",
+    "sleep music",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Lullwick",
+    "Sadie Harlow",
+    "Cole Brothers"
+   ],
+   "made": "2026-12-18",
+   "yt_category": "MUSIC"
   },
   {
    "nr": 31,
-   "status": "todo",
+   "status": "klaar",
    "window": "20 jan-1 feb",
    "hook": "leg day in January, then my girlfriends drag me to Galentine's",
-   "a": "Cardinal Lowend - track uit Without an Apology",
-   "b": "Mira Collins - Galentine's",
+   "a": "Cardinal Lowend - I Held The Whole Thing Up (Without an Apology, laatste drop 201,25-214,75 s)",
+   "b": "Mira Collins - Galentine's (0-16 s, 4 dB harder)",
    "scene": "Woman late twenties grimly deadlifting / in a pink-decorated living room with friends toasting and dancing",
    "related": "Love Songs for Valentine's Day",
    "format": "meme",
    "songs": [
-    "Cardinal Lowend - track uit Without an Apology",
-    "Mira Collins - Galentine's"
-   ]
+    "Cardinal Lowend - I Held The Whole Thing Up (Without an Apology, laatste drop 201,25-214,75 s)",
+    "Mira Collins - Galentine's (0-16 s, 4 dB harder)"
+   ],
+   "file": "reels/voorraad/31-leg-day-galentines.mp4",
+   "label_a": "Cardinal Lowend - I Held The Whole Thing Up",
+   "label_b": "Mira Collins - Galentine's",
+   "cut_a": [
+    201.25,
+    214.75
+   ],
+   "cut_b": [
+    0.0,
+    16.0
+   ],
+   "bpm_b": 108,
+   "caption": "Personal record at 6pm, pink balloons at 9. Balance.\n\nCardinal Lowend - I Held The Whole Thing Up\nMira Collins - Galentine's\n\n#galentinesday #legday #gymhumor #besties #relatable #novelgrooves",
+   "tiktok_title": "the girls always win",
+   "yt_title": "leg day in January, then my girlfriends drag me to Galentine's",
+   "yt_tags": [
+    "galentines day",
+    "leg day",
+    "gym humor",
+    "funny",
+    "relatable",
+    "best friends",
+    "drum and bass",
+    "pop",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Cardinal Lowend",
+    "Mira Collins"
+   ],
+   "made": "2026-12-18",
+   "yt_category": "COMEDY"
   },
   {
    "format": "sfeerscene",
    "window": "jan",
    "hook": "music for a rainy evening in an old town",
    "songs": [
-    "Lullwick - track uit Rain & Piano"
+    "Lullwick - Night Drizzle (Rain & Piano, 70-95 s)"
    ],
    "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a narrow cobblestone street in the rain at dusk, glowing shop windows, an umbrella left by a door",
    "related": "Rainy Evening in an Old Town",
    "nr": 32,
-   "status": "todo",
-   "a": "Lullwick - track uit Rain & Piano",
-   "b": ""
+   "status": "klaar",
+   "a": "Lullwick - Night Drizzle (Rain & Piano, 70-95 s)",
+   "b": "",
+   "file": "reels/voorraad/32-rainy-old-town.mp4",
+   "label_a": "Lullwick - Night Drizzle",
+   "cut_a": [
+    70.0,
+    95.0
+   ],
+   "caption": "Wet cobblestones, warm windows, an umbrella somebody forgot. Stay a little longer.\n\nLullwick - Night Drizzle\n\n#rainyevening #rainsounds #calmpiano #sleepmusic #moodmusic #novelgrooves",
+   "tiktok_title": "the shops are closing, the rain is not",
+   "yt_title": "music for a rainy evening in an old town",
+   "yt_tags": [
+    "rainy evening",
+    "rain sounds",
+    "calm piano",
+    "sleep music",
+    "relaxing music",
+    "old town",
+    "cozy",
+    "lullwick",
+    "novelgrooves"
+   ],
+   "artists": [
+    "Lullwick"
+   ],
+   "made": "2026-12-18",
+   "yt_category": "MUSIC"
   },
   {
    "format": "songverhaal",
