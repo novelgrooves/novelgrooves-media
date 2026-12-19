@@ -1736,7 +1736,8 @@
    "songs": [
     "Paul Port - Leaves On The Windshield",
     "Owen Hartley - Snow Day"
-   ]
+   ],
+   "note": "19-12: niet gemaakt, Chrome-extensie niet verbonden. Voorbereid: Leaves On The Windshield is warm en mild (geen contrast), vervangen door Cardinal Lowend - The Storm Won't Take Me (Eye of the Storm, 140,5-154,0 s, slotrefrein tot de val) naar Owen Hartley - Snow Day (0-16,5 s, 4 dB harder, 112 bpm)."
   },
   {
    "format": "sfeerscene",
@@ -1750,7 +1751,8 @@
    "nr": 38,
    "status": "todo",
    "a": "Lullwick - track uit Ocean Sleep",
-   "b": ""
+   "b": "",
+   "note": "19-12: niet gemaakt, Chrome-extensie niet verbonden. Voorbereid: Lullwick - Moonlit Bay (Ocean Sleep, 74-99 s, instrumentaal)."
   },
   {
    "format": "songverhaal",
@@ -1764,7 +1766,8 @@
    "nr": 39,
    "status": "todo",
    "a": "Mira Collins - Proud Of You (refrein)",
-   "b": ""
+   "b": "",
+   "note": "19-12: niet gemaakt, Chrome-extensie niet verbonden. Voorbereid: Proud Of You slotrefrein na de bridge, 160,75-185,75 s (76 bpm)."
   },
   {
    "nr": 40,
@@ -1779,7 +1782,8 @@
    "songs": [
     "Pip Squad - Main Character",
     "Mira Collins - Thank You, Mom"
-   ]
+   ],
+   "note": "19-12: niet gemaakt, Chrome-extensie niet verbonden. Voorbereid: Main Character laatste hook tot het einde 159,75-173,25 s naar Thank You, Mom (0-16,5 s, intro tot 12 s, 4 dB harder, 84 bpm)."
   },
   {
    "format": "artiest",
