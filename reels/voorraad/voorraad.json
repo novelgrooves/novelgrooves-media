@@ -1,2620 +1,2774 @@
 {
- "uitleg": "Voorraad Shorts voor 1 jan t/m 1 feb 2027 (geen ChatGPT), sinds 15-12-2026 in vijf formats (meme, songverhaal, artiest, sfeerscene, drie-stemmingen; zie claude/socials-automatisering.md onder Variatie in formats). status: todo -> klaar (gerenderd, metadata ingevuld) -> gepost. songs = voorstel per nummer in volgorde van de shots. Zie claude/reel-voorraad.md in het project. Sinds 20-12-2026: status gepland = ingepland in Metricool (brand 7481656) op het tijdstip in 'planned', planner = Metricool-ids (tiktok_youtube, instagram). tools/plan_voorraad.py verdeelt alle items over de slots (12:20 en 19:20, 1 jan t/m 1 feb), tools/metricool_voorraad.py maakt de payloads.",
- "items": [
-  {
-   "nr": 1,
-   "status": "gepland",
-   "window": "1 jan",
-   "hook": "New Year's Eve hype vs. January 1st",
-   "a": "Vesper Skyline - Festival Sunrise (laatste drop)",
-   "b": "Lullwick - Deep Sleep Waves (0-14 s, 4 dB harder)",
-   "scene": "Group of friends in their late twenties with glitter party horns and sparklers cheering in a living room at midnight / the next morning everyone asleep on the sofa in party hats among confetti, one clearly adult grandpa contentedly holding a small speaker",
-   "related": "Neon Night Drive",
-   "format": "meme",
-   "songs": [
-    "Vesper Skyline - Festival Sunrise (laatste drop)",
-    "Lullwick - Deep Sleep Waves (0-14 s, 4 dB harder)"
-   ],
-   "file": "reels/voorraad/01-nye-hype-vs-jan-1.mp4",
-   "label_a": "Vesper Skyline - Festival Sunrise",
-   "label_b": "Lullwick - Deep Sleep Waves",
-   "cut_a": [
-    172.75,
-    188.5
-   ],
-   "cut_b": [
-    0.0,
-    14.0
-   ],
-   "bpm_b": 60,
-   "caption": "Midnight: main characters. Morning: furniture.\n\nVesper Skyline - Festival Sunrise\nLullwick - Deep Sleep Waves\n\n#newyearseve #newyear #relatable #partyvibes #sleepmusic #novelgrooves",
-   "tiktok_title": "the countdown hit different, then the sofa won",
-   "yt_title": "New Year's Eve hype vs. January 1st",
-   "yt_tags": [
-    "new years eve",
-    "new year",
-    "january 1st",
-    "party",
-    "funny",
-    "relatable",
-    "melodic house",
-    "sleep music",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Vesper Skyline",
-    "Lullwick"
-   ],
-   "made": "2026-12-15",
-   "yt_category": "COMEDY",
-   "planned": "2027-01-01T12:20",
-   "planner": {
-    "tiktok_youtube": 476750489,
-    "instagram": 476750917
-   }
-  },
-  {
-   "format": "sfeerscene",
-   "window": "1-15 jan",
-   "hook": "music for the first snow of the year",
-   "songs": [
-    "Kael Hope - Snow Light (Seasons, 47-72 s)"
-   ],
-   "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a quiet village street under the first fresh snow at dawn, warm windows, one set of footprints",
-   "related": "Seasons",
-   "nr": 2,
-   "status": "gepland",
-   "a": "Kael Hope - Snow Light (Seasons, 47-72 s)",
-   "b": "",
-   "file": "reels/voorraad/02-first-snow.mp4",
-   "label_a": "Kael Hope - Snow Light",
-   "cut_a": [
-    47.0,
-    72.0
-   ],
-   "caption": "Fresh snow, warm windows, one set of footprints. Put this on before anyone else is up.\n\nKael Hope - Snow Light\n\n#firstsnow #winterpiano #calmmusic #neoclassical #moodmusic #novelgrooves",
-   "tiktok_title": "the street before anyone else wakes up",
-   "yt_title": "music for the first snow of the year",
-   "yt_tags": [
-    "first snow",
-    "winter music",
-    "calm piano",
-    "neoclassical",
-    "relaxing music",
-    "snow",
-    "cozy",
-    "kael hope",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Kael Hope"
-   ],
-   "made": "2026-12-15",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-01T19:20",
-   "planner": {
-    "tiktok_youtube": 476750932,
-    "instagram": 476750940
-   }
-  },
-  {
-   "format": "songverhaal",
-   "window": "jan",
-   "hook": "POV: carrying the last box out of the place you shared",
-   "songs": [
-    "Paul Port - Moving On (slotrefrein, 165,5-191,5 s)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man early thirties alone in an empty apartment with one cardboard box / 2) carrying it down the stairwell, pausing at the door / 3) loading it into a small car in winter light, a hint of a smile",
-   "related": "Windows Down",
-   "nr": 3,
-   "status": "gepland",
-   "a": "Paul Port - Moving On (slotrefrein, 165,5-191,5 s)",
-   "b": "",
-   "file": "reels/voorraad/03-last-box.mp4",
-   "label_a": "Paul Port - Moving On",
-   "cut_a": [
-    165.5,
-    191.5
-   ],
-   "caption": "One box, one last look back, then the door closes. Some endings sound better than you expected.\n\nPaul Port - Moving On\n\n#movingon #newchapter #songstory #nudisco #newmusic #novelgrooves",
-   "tiktok_title": "the last box is always the heaviest",
-   "yt_title": "POV: carrying the last box out of the place you shared",
-   "yt_tags": [
-    "moving on",
-    "new chapter",
-    "breakup",
-    "moving out",
-    "nu disco",
-    "feel good",
-    "song story",
-    "paul port",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Paul Port"
-   ],
-   "made": "2026-12-15",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-09T19:20",
-   "planner": {
-    "tiktok_youtube": 476752698,
-    "instagram": 476752703
-   }
-  },
-  {
-   "nr": 4,
-   "status": "gepland",
-   "window": "2-6 jan",
-   "hook": "first gym session of the year vs. 4 minutes later",
-   "a": "Cardinal Lowend - Redline",
-   "b": "Lullwick - Rain For Sleeping (4 dB harder)",
-   "scene": "Man early thirties in plain new gym clothes glaring at the squat rack / lying flat asleep on a yoga mat under a towel",
-   "related": "Running Music 174 BPM",
-   "format": "meme",
-   "songs": [
-    "Cardinal Lowend - Redline",
-    "Lullwick - Rain For Sleeping (4 dB harder)"
-   ],
-   "file": "reels/voorraad/04-first-gym-session.mp4",
-   "label_a": "Cardinal Lowend - Redline",
-   "label_b": "Lullwick - Rain For Sleeping",
-   "cut_a": [
-    168.75,
-    182.25
-   ],
-   "cut_b": [
-    0.0,
-    14.0
-   ],
-   "bpm_b": 60,
-   "caption": "New year, new me. New me needed a nap.\n\nCardinal Lowend - Redline\nLullwick - Rain For Sleeping\n\n#gymhumor #newyearnewme #gymlife #relatable #drumandbass #novelgrooves",
-   "tiktok_title": "the squat rack won round one",
-   "yt_title": "first gym session of the year vs. 4 minutes later",
-   "yt_tags": [
-    "gym humor",
-    "new year new me",
-    "first gym session",
-    "workout",
-    "funny",
-    "relatable",
-    "drum and bass",
-    "sleep music",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Cardinal Lowend",
-    "Lullwick"
-   ],
-   "made": "2026-12-15",
-   "yt_category": "COMEDY",
-   "planned": "2027-01-05T12:20",
-   "planner": {
-    "tiktok_youtube": 476751714,
-    "instagram": 476751723
-   }
-  },
-  {
-   "format": "artiest",
-   "window": "jan",
-   "hook": "meet Cardinal Lowend: he only makes music after midnight",
-   "songs": [
-    "Cardinal Lowend - Driving Through a Storm (Eye of the Storm, laatste drop 160-181,75 s)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Cardinal Lowend, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) portrait in a dark home studio lit by red monitor light / 2) walking alone through an empty city at 3am with headphones",
-   "related": "Running Music 174 BPM",
-   "nr": 5,
-   "status": "gepland",
-   "a": "Cardinal Lowend - Driving Through a Storm (Eye of the Storm, laatste drop 160-181,75 s)",
-   "b": "",
-   "file": "reels/voorraad/05-cardinal-lowend-after-midnight.mp4",
-   "label_a": "Cardinal Lowend - Driving Through a Storm",
-   "cut_a": [
-    160.0,
-    181.75
-   ],
-   "caption": "Red monitor light, an empty street at 3am, one more drop before sunrise. Cardinal Lowend is a character created by Lars Curfs; the visuals were made with AI.\n\nCardinal Lowend - Driving Through a Storm\n\n#drumandbass #dnb #latenight #nightdrive #newmusic #novelgrooves",
-   "tiktok_title": "his day starts when the city goes quiet",
-   "yt_title": "meet Cardinal Lowend: he only makes music after midnight",
-   "yt_tags": [
-    "cardinal lowend",
-    "drum and bass",
-    "dnb",
-    "late night music",
-    "night walk",
-    "3am",
-    "artist",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Cardinal Lowend"
-   ],
-   "made": "2026-12-15",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-13T12:20",
-   "planner": {
-    "tiktok_youtube": 476753459,
-    "instagram": 476753491
-   }
-  },
-  {
-   "format": "drie-stemmingen",
-   "window": "jan, maandag",
-   "hook": "same Monday morning, three moods. which one are you?",
-   "songs": [
-    "Cardinal Lowend - Uh-Oh (drop 40,75-49,25 s)",
-    "Kael Hope - Morning Fog (89-97,5 s)",
-    "Owen Hartley - Heartbeat Avenue (slotrefrein 136-144,5 s)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman late twenties at the same kitchen counter at 7am: 1) furious focus with energy drink / 2) half asleep hugging her tea / 3) dancing with toast",
-   "related": "Day In My Life",
-   "nr": 6,
-   "status": "gepland",
-   "a": "Cardinal Lowend - Uh-Oh",
-   "b": "",
-   "file": "reels/voorraad/06-monday-three-moods.mp4",
-   "label_a": "Cardinal Lowend - Uh-Oh",
-   "labels": [
-    "Cardinal Lowend - Uh-Oh",
-    "Kael Hope - Morning Fog",
-    "Owen Hartley - Heartbeat Avenue"
-   ],
-   "cuts": [
-    [
-     40.75,
-     49.25
-    ],
-    [
-     89.0,
-     97.5
-    ],
-    [
-     136.0,
-     144.5
-    ]
-   ],
-   "bpms": [
-    145,
-    70,
-    120
-   ],
-   "cut_a": [
-    40.75,
-    49.25
-   ],
-   "caption": "Same kitchen, same Monday, three very different starts. Tell us yours: 1, 2 or 3?\n\nCardinal Lowend - Uh-Oh\nKael Hope - Morning Fog\nOwen Hartley - Heartbeat Avenue\n\n#mondaymood #morningroutine #moodmusic #whichoneareyou #newmusic #novelgrooves",
-   "tiktok_title": "1, 2 or 3, be honest",
-   "yt_title": "same Monday morning, three moods. which one are you?",
-   "yt_tags": [
-    "monday morning",
-    "monday mood",
-    "morning routine",
-    "three moods",
-    "which one are you",
-    "dubstep",
-    "piano",
-    "synth pop",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Cardinal Lowend",
-    "Kael Hope",
-    "Owen Hartley"
-   ],
-   "made": "2026-12-15",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-11T12:20",
-   "planner": {
-    "tiktok_youtube": 476752732,
-    "instagram": 476752741
-   }
-  },
-  {
-   "nr": 7,
-   "status": "gepland",
-   "window": "2-10 jan",
-   "hook": "dry January, day 3, then my aunt opens the bubbles",
-   "a": "Third Flame - The Hard Road (slotrefrein 118,5-131,75 s)",
-   "b": "The Royal Avenue Bigband - A Toast To You Two (Wedding Swing, 0-16,5 s, 4 dB harder)",
-   "scene": "Woman late twenties at a family party solemnly holding a glass of water / her aunt in a sequin dress twirls her around while pouring bubbly",
-   "related": "Wedding Swing",
-   "format": "meme",
-   "songs": [
-    "Third Flame - The Hard Road (slotrefrein 118,5-131,75 s)",
-    "The Royal Avenue Bigband - A Toast To You Two (Wedding Swing, 0-16,5 s, 4 dB harder)"
-   ],
-   "file": "reels/voorraad/07-dry-january-aunt.mp4",
-   "label_a": "Third Flame - The Hard Road",
-   "label_b": "The Royal Avenue Bigband - A Toast To You Two",
-   "cut_a": [
-    118.5,
-    131.75
-   ],
-   "cut_b": [
-    0.0,
-    16.5
-   ],
-   "bpm_b": 120,
-   "caption": "Three days of discipline. Undone by one aunt and a sequin dress.\n\nThird Flame - The Hard Road\nThe Royal Avenue Bigband - A Toast To You Two\n\n#dryjanuary #familyparty #relatable #newyear #swingmusic #novelgrooves",
-   "tiktok_title": "dry January lasted exactly 72 hours",
-   "yt_title": "dry January, day 3, then my aunt opens the bubbles",
-   "yt_tags": [
-    "dry january",
-    "new year",
-    "family party",
-    "aunt",
-    "funny",
-    "relatable",
-    "big band",
-    "swing",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Third Flame",
-    "The Royal Avenue Bigband"
-   ],
-   "made": "2026-12-15",
-   "yt_category": "COMEDY",
-   "planned": "2027-01-10T12:20",
-   "planner": {
-    "tiktok_youtube": 476752712,
-    "instagram": 476752720
-   }
-  },
-  {
-   "format": "sfeerscene",
-   "window": "jan, zondag",
-   "hook": "music for a slow Sunday morning in January",
-   "songs": [
-    "Kael Hope - Morning Light (Moods & Moments Vol. 2 Sunday Morning Coffee, 57-82 s)"
-   ],
-   "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a steaming coffee mug on a windowsill, frost on the glass, soft morning light, a cat asleep on a blanket",
-   "related": "Sunday Morning Coffee",
-   "nr": 8,
-   "status": "gepland",
-   "a": "Kael Hope - Morning Light (Moods & Moments Vol. 2 Sunday Morning Coffee, 57-82 s)",
-   "b": "",
-   "file": "reels/voorraad/08-slow-sunday-january.mp4",
-   "label_a": "Kael Hope - Morning Light",
-   "cut_a": [
-    57.0,
-    82.0
-   ],
-   "caption": "Frost on the window, the cat has claimed the blanket, nowhere to be. Let the coffee get cold.\n\nKael Hope - Morning Light\n\n#sundaymorning #coffeetime #cozy #acousticmusic #moodmusic #novelgrooves",
-   "tiktok_title": "the cat has the right idea",
-   "yt_title": "music for a slow Sunday morning in January",
-   "yt_tags": [
-    "sunday morning",
-    "coffee music",
-    "cozy music",
-    "slow morning",
-    "january",
-    "acoustic",
-    "instrumental",
-    "kael hope",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Kael Hope"
-   ],
-   "made": "2026-12-15",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-03T19:20",
-   "planner": {
-    "tiktok_youtube": 476751280,
-    "instagram": 476751300
-   }
-  },
-  {
-   "format": "songverhaal",
-   "window": "jan",
-   "hook": "POV: you find the postcards from before the mortgage and the kids",
-   "songs": [
-    "Paul Port - Postcards (slotrefrein 107,5-130,5 s)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, phone-video stills, same clearly adult man (38) in navy sweater: 1) in a dusty attic opening a shoebox of old travel postcards / 2) cross-legged reading one, smiling with wet eyes / 3) at the kitchen table at night laughing over them with his wife (37)",
-   "related": "Windows Down",
-   "nr": 9,
-   "status": "gepland",
-   "a": "Paul Port - Postcards (slotrefrein 107,5-130,5 s)",
-   "b": "",
-   "file": "reels/voorraad/09-postcards-attic.mp4",
-   "label_a": "Paul Port - Postcards",
-   "cut_a": [
-    107.5,
-    130.5
-   ],
-   "caption": "A shoebox in the attic, every card bent at the corners. Turns out the best trip was the one that brought you home.\n\nPaul Port - Postcards\n\n#postcards #nostalgia #songstory #acousticpop #newmusic #novelgrooves",
-   "tiktok_title": "we used to sleep in train stations",
-   "yt_title": "POV: you find the postcards from before the mortgage and the kids",
-   "yt_tags": [
-    "postcards",
-    "nostalgia",
-    "old memories",
-    "attic",
-    "couple",
-    "acoustic pop",
-    "song story",
-    "paul port",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Paul Port"
-   ],
-   "made": "2026-12-15",
-   "yt_category": "MUSIC",
-   "note_hook": "hook aangepast: het nummer gaat over een gedeeld leven, niet over iemand die nooit terugschrijft",
-   "planned": "2027-01-11T19:20",
-   "planner": {
-    "tiktok_youtube": 476753020,
-    "instagram": 476753028
-   }
-  },
-  {
-   "nr": 10,
-   "status": "gepland",
-   "window": "4-8 jan",
-   "hook": "first day back at the office after the holidays",
-   "a": "Sadie Harlow - The Clock Out Song (slotrefrein 154,5-168,5 s)",
-   "b": "The Punchliners - Desk Dance Party (0-16,5 s, 4 dB harder)",
-   "scene": "Woman early thirties staring blankly at an overflowing inbox by a rainy office window / the whole office dancing on chairs and she joins in",
-   "related": "Funny Christmas Songs",
-   "format": "meme",
-   "songs": [
-    "Sadie Harlow - The Clock Out Song (slotrefrein 154,5-168,5 s)",
-    "The Punchliners - Desk Dance Party (0-16,5 s, 4 dB harder)"
-   ],
-   "file": "reels/voorraad/10-first-day-back-office.mp4",
-   "label_a": "Sadie Harlow - The Clock Out Song",
-   "label_b": "The Punchliners - Desk Dance Party",
-   "cut_a": [
-    154.5,
-    168.5
-   ],
-   "cut_b": [
-    0.0,
-    16.5
-   ],
-   "bpm_b": 86,
-   "caption": "Day one back. Inbox at 412, spirit at zero. Then someone found the speaker.\n\nSadie Harlow - The Clock Out Song\nThe Punchliners - Desk Dance Party\n\n#backtowork #officelife #january #relatable #officehumor #novelgrooves",
-   "tiktok_title": "the inbox can wait",
-   "yt_title": "first day back at the office after the holidays",
-   "yt_tags": [
-    "back to work",
-    "first day back",
-    "office",
-    "office humor",
-    "january",
-    "after the holidays",
-    "funny",
-    "relatable",
-    "alt country",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Sadie Harlow",
-    "The Punchliners"
-   ],
-   "made": "2026-12-15",
-   "yt_category": "COMEDY",
-   "planned": "2027-01-07T12:20",
-   "planner": {
-    "tiktok_youtube": 476752031,
-    "instagram": 476752042
-   }
-  },
-  {
-   "format": "artiest",
-   "window": "jan",
-   "hook": "meet Third Flame: a garage band that never learned to play quiet",
-   "songs": [
-    "Third Flame - Washed Away (The Hard Road, slotrefrein 117-140,75 s)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, phone-video stills, fictional four-piece Third Flame (men 28-35: shaved-head tattooed singer, rapper in backwards cap and flannel, long-haired guitarist, bearded drummer): 1) band portrait in a cramped garage full of amps / 2) on a tiny club stage, singer mid-jump, red lights",
-   "related": "Road Trip Rock",
-   "nr": 11,
-   "status": "gepland",
-   "a": "Third Flame - Washed Away (The Hard Road, slotrefrein 117-140,75 s)",
-   "b": "",
-   "file": "reels/voorraad/11-third-flame-garage.mp4",
-   "label_a": "Third Flame - Washed Away",
-   "cut_a": [
-    117.0,
-    140.75
-   ],
-   "caption": "Four guys, one garage, zero volume control. Third Flame is a band of characters created by Lars Curfs; the visuals were made with AI.\n\nThird Flame - Washed Away\n\n#rock #garageband #numetal #livemusic #newmusic #novelgrooves",
-   "tiktok_title": "the neighbours have stopped complaining",
-   "yt_title": "meet Third Flame: a garage band that never learned to play quiet",
-   "yt_tags": [
-    "third flame",
-    "rock",
-    "garage band",
-    "nu metal",
-    "alternative rock",
-    "live music",
-    "band",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Third Flame"
-   ],
-   "made": "2026-12-15",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-16T19:20",
-   "planner": {
-    "tiktok_youtube": 476753998,
-    "instagram": 476754007
-   }
-  },
-  {
-   "format": "drie-stemmingen",
-   "window": "jan",
-   "hook": "same winter walk, three moods. which one are you?",
-   "songs": [
-    "Third Flame - Rock 'n' Roll Can Never Die (The Hard Road, refrein 111-119,5 s)",
-    "Mira Collins - End Of Summer (slotrefrein 160-168,5 s)",
-    "Ty Montrose - Sunshine Money (slotrefrein 129-137,5 s)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man early thirties on the same snowy park path: 1) stomping angrily / 2) wistful by a frozen pond / 3) strutting with sunglasses",
-   "related": "Big Heart Small Town",
-   "nr": 12,
-   "status": "gepland",
-   "a": "Third Flame - Rock 'n' Roll Can Never Die (The Hard Road, refrein 111-119,5 s)",
-   "b": "",
-   "file": "reels/voorraad/12-winter-walk-three-moods.mp4",
-   "label_a": "Third Flame - Rock 'n' Roll Can Never Die",
-   "labels": [
-    "Third Flame - Rock 'n' Roll Can Never Die",
-    "Mira Collins - End Of Summer",
-    "Ty Montrose - Sunshine Money"
-   ],
-   "cuts": [
-    [
-     111.0,
-     119.5
-    ],
-    [
-     160.0,
-     168.5
-    ],
-    [
-     129.0,
-     137.5
-    ]
-   ],
-   "bpms": [
-    92,
-    80,
-    112
-   ],
-   "cut_a": [
-    111.0,
-    119.5
-   ],
-   "caption": "Same path, same snow, same guy. Three completely different walks home. Which one are you today: 1, 2 or 3?\n\nThird Flame - Rock 'n' Roll Can Never Die\nMira Collins - End Of Summer\nTy Montrose - Sunshine Money\n\n#wintermood #winterwalk #moodmusic #whichoneareyou #newmusic #novelgrooves",
-   "tiktok_title": "be honest, which one",
-   "yt_title": "same winter walk, three moods. which one are you?",
-   "yt_tags": [
-    "winter walk",
-    "winter mood",
-    "three moods",
-    "which one are you",
-    "snow",
-    "rock",
-    "pop ballad",
-    "retro soul",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Third Flame",
-    "Mira Collins",
-    "Ty Montrose"
-   ],
-   "made": "2026-12-15",
-   "yt_category": "MUSIC",
-   "note_keuze": "Mira Collins - Get Away vervangen door End Of Summer (Get Away is een uptempo dansnummer, past niet bij weemoedig)",
-   "planned": "2027-01-12T12:20",
-   "planner": {
-    "tiktok_youtube": 476753047,
-    "instagram": 476753058
-   }
-  },
-  {
-   "nr": 13,
-   "status": "gepland",
-   "window": "2-10 jan",
-   "hook": "packing away the Christmas tree, then my toddler finds the snowflakes",
-   "a": "Aron Veer - September Song (slotrefrein 163,25-176,75 s)",
-   "b": "Pippin & Plum - Little Snowflake (0-16,5 s)",
-   "scene": "Man mid thirties sadly boxing up Christmas ornaments / his toddler throws paper snowflakes and he dances with her",
-   "related": "Windows Down",
-   "format": "meme",
-   "songs": [
-    "Aron Veer - September Song (slotrefrein 163,25-176,75 s)",
-    "Pippin & Plum - Little Snowflake (0-16,5 s)"
-   ],
-   "file": "reels/voorraad/13-christmas-tree-snowflakes.mp4",
-   "label_a": "Aron Veer - September Song",
-   "label_b": "Pippin & Plum - Little Snowflake",
-   "cut_a": [
-    163.25,
-    176.75
-   ],
-   "cut_b": [
-    0.0,
-    16.5
-   ],
-   "bpm_b": 100,
-   "caption": "Boxing up the ornaments like it's a farewell tour. She had other plans for the snowflakes.\n\nAron Veer - September Song\nPippin & Plum - Little Snowflake\n\n#christmasdecorations #toddlerlife #dadlife #relatable #january #novelgrooves",
-   "tiktok_title": "the tree comes down, the vibes stay up",
-   "yt_title": "packing away the Christmas tree, then my toddler finds the snowflakes",
-   "yt_tags": [
-    "christmas tree",
-    "packing up christmas",
-    "toddler",
-    "dad and daughter",
-    "funny",
-    "relatable",
-    "january",
-    "kids song",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Aron Veer",
-    "Pippin & Plum"
-   ],
-   "made": "2026-12-16",
-   "yt_category": "COMEDY",
-   "note": "September Song is bitterzoet (zomer voorbij), geen echt somber nummer; past bij het einde van het seizoen. Beeld shot 2 260 px omlaag geschoven met wazige strook zodat de hook het gezicht niet bedekt.",
-   "planned": "2027-01-08T12:20",
-   "planner": {
-    "tiktok_youtube": 476752330,
-    "instagram": 476752343
-   }
-  },
-  {
-   "format": "sfeerscene",
-   "window": "jan",
-   "hook": "music for reading while it rains",
-   "songs": [
-    "Kael Hope - Paperback Rain (Piano For Reading, 17-44 s)"
-   ],
-   "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a reading nook with a stack of books, a lamp and rain streaking down a tall window, city lights blurred outside",
-   "related": "Late Night Library",
-   "nr": 14,
-   "status": "gepland",
-   "a": "Kael Hope - Paperback Rain (Piano For Reading, 17-44 s)",
-   "b": "",
-   "file": "reels/voorraad/14-reading-rain.mp4",
-   "label_a": "Kael Hope - Paperback Rain",
-   "cut_a": [
-    17.0,
-    44.0
-   ],
-   "caption": "Rain on the glass, tea going cold, one more chapter. Then one more.\n\nKael Hope - Paperback Rain\n\n#readingmusic #rainyday #pianomusic #cozy #moodmusic #novelgrooves",
-   "tiktok_title": "one more chapter, I promise",
-   "yt_title": "music for reading while it rains",
-   "yt_tags": [
-    "reading music",
-    "rain",
-    "piano",
-    "cozy",
-    "rainy day",
-    "instrumental",
-    "calm music",
-    "kael hope",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Kael Hope"
-   ],
-   "made": "2026-12-16",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-20T12:20",
-   "planner": {
-    "tiktok_youtube": 476754662,
-    "instagram": 476754670
-   }
-  },
-  {
-   "format": "songverhaal",
-   "window": "jan",
-   "hook": "POV: you found the paper plane they folded for you years ago",
-   "songs": [
-    "River & Ash - Paper Planes (slotrefrein 106,5-128,5 s)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) woman late twenties finds an old paper plane in a book / 2) unfolds it at the window, reading the handwriting / 3) folds it again and throws it from a balcony into the winter sky",
-   "related": "Campfire Songs",
-   "nr": 15,
-   "status": "gepland",
-   "a": "River & Ash - Paper Planes (slotrefrein 106,5-128,5 s)",
-   "b": "",
-   "file": "reels/voorraad/15-paper-plane-letter.mp4",
-   "label_a": "River & Ash - Paper Planes",
-   "cut_a": [
-    106.5,
-    128.5
-   ],
-   "caption": "Some letters you keep. Some you finally let fly.\n\nRiver & Ash - Paper Planes\n\n#paperplanes #lettinggo #songstory #indiefolk #newmusic #novelgrooves",
-   "tiktok_title": "some letters are meant to fly",
-   "yt_title": "POV: you found the paper plane they folded for you years ago",
-   "yt_tags": [
-    "paper planes",
-    "letting go",
-    "old letter",
-    "nostalgia",
-    "indie folk",
-    "song story",
-    "river and ash",
-    "novelgrooves"
-   ],
-   "artists": [
-    "River & Ash"
-   ],
-   "made": "2026-12-16",
-   "yt_category": "MUSIC",
-   "note": "Slotrefrein in 3 shots van 7,25/7,25/7,5 s; beeld 3 200 px omlaag geschoven voor de hook.",
-   "planned": "2027-01-16T12:20",
-   "planner": {
-    "tiktok_youtube": 476753937,
-    "instagram": 476753977
-   }
-  },
-  {
-   "nr": 16,
-   "status": "gepland",
-   "window": "jan",
-   "hook": "acting tough in the barber chair, then the barber starts harmonizing",
-   "a": "Pip Squad - Rat King (slotrefrein 123,5-137,5 s)",
-   "b": "Cole Brothers - Streetcorner Doo Wop (Barbershop Sundays, 0-17 s, 4 dB harder)",
-   "scene": "Young man mid twenties with sunglasses scowling in a vintage barber chair / the barbers sing close harmony around him with combs as microphones, he smiles",
-   "related": "Barbershop Sundays",
-   "format": "meme",
-   "songs": [
-    "Pip Squad - Rat King (slotrefrein 123,5-137,5 s)",
-    "Cole Brothers - Streetcorner Doo Wop (Barbershop Sundays, 0-17 s, 4 dB harder)"
-   ],
-   "file": "reels/voorraad/16-barber-chair-harmony.mp4",
-   "label_a": "Pip Squad - Rat King",
-   "label_b": "Cole Brothers - Streetcorner Doo Wop",
-   "cut_a": [
-    123.5,
-    137.5
-   ],
-   "cut_b": [
-    0.0,
-    17.0
-   ],
-   "bpm_b": 112,
-   "caption": "Walked in with sunglasses and a whole attitude. Walked out singing the bass part.\n\nPip Squad - Rat King\nCole Brothers - Streetcorner Doo Wop\n\n#barbershop #doowop #harmony #relatable #funny #novelgrooves",
-   "tiktok_title": "never stood a chance against three-part harmony",
-   "yt_title": "acting tough in the barber chair, then the barber starts harmonizing",
-   "yt_tags": [
-    "barbershop",
-    "barber",
-    "doo wop",
-    "close harmony",
-    "funny",
-    "relatable",
-    "hip hop",
-    "soul",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Pip Squad",
-    "Cole Brothers"
-   ],
-   "made": "2026-12-16",
-   "yt_category": "COMEDY",
-   "note": "Streetcorner Doo Wop gekozen omdat de grap om zingende kappers draait; beide beelden 280 px omlaag geschoven voor de hook.",
-   "planned": "2027-01-19T19:20",
-   "planner": {
-    "tiktok_youtube": 476754646,
-    "instagram": 476754653
-   }
-  },
-  {
-   "format": "artiest",
-   "window": "jan",
-   "hook": "meet Vesper Skyline: the soundtrack of every night drive",
-   "songs": [
-    "Vesper Skyline - Run The Night (drop)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Vesper Skyline, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) silhouette on a rooftop above a neon city / 2) behind a synth on a car hood at night",
-   "related": "Neon Night Drive",
-   "nr": 17,
-   "status": "gepland",
-   "a": "Vesper Skyline - Run The Night (laatste build plus drop 179-204,5 s)",
-   "b": "",
-   "file": "reels/voorraad/17-vesper-skyline-night-drive.mp4",
-   "label_a": "Vesper Skyline - Run The Night",
-   "cut_a": [
-    179.0,
-    204.5
-   ],
-   "bpm_a": 126,
-   "caption": "Rooftops, empty roads and a synth on the hood of the car. Vesper Skyline is a character created by Lars Curfs; the visuals were made with AI.\n\nVesper Skyline - Run The Night\n\n#edm #nightdrive #synth #melodicedm #newmusic #novelgrooves",
-   "tiktok_title": "his studio has wheels and a full tank",
-   "yt_title": "meet Vesper Skyline: the soundtrack of every night drive",
-   "yt_tags": [
-    "vesper skyline",
-    "edm",
-    "melodic edm",
-    "night drive",
-    "synth",
-    "neon city",
-    "artist",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Vesper Skyline"
-   ],
-   "made": "2026-12-17",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-15T12:20",
-   "planner": {
-    "tiktok_youtube": 476753562,
-    "instagram": 476753578
-   }
-  },
-  {
-   "format": "drie-stemmingen",
-   "window": "jan, vrijdag",
-   "hook": "same Friday night, three moods. which one are you?",
-   "songs": [
-    "Vesper Skyline - Afterglow (laatste drop 143-151,5 s)",
-    "Keela James - Cozy Season (slotrefrein 120-128,5 s)",
-    "Jules & The Groove - Boombox (Block Party, laatste hook 120,25-128,75 s)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman early thirties in the same living room on Friday night: 1) getting ready under neon light / 2) on the sofa in a blanket with candles / 3) dancing with friends",
-   "related": "Soul and Funk Evening",
-   "nr": 18,
-   "status": "gepland",
-   "a": "Vesper Skyline - Afterglow",
-   "b": "",
-   "file": "reels/voorraad/18-friday-three-moods.mp4",
-   "label_a": "Vesper Skyline - Afterglow",
-   "labels": [
-    "Vesper Skyline - Afterglow",
-    "Keela James - Cozy Season",
-    "Jules & The Groove - Boombox"
-   ],
-   "cuts": [
-    [
-     143.0,
-     151.5
-    ],
-    [
-     120.0,
-     128.5
-    ],
-    [
-     120.25,
-     128.75
-    ]
-   ],
-   "bpms": [
-    124,
-    88,
-    98
-   ],
-   "cut_a": [
-    143.0,
-    151.5
-   ],
-   "caption": "Same living room, same Friday, three very different plans. Be honest: 1, 2 or 3?\n\nVesper Skyline - Afterglow\nKeela James - Cozy Season\nJules & The Groove - Boombox\n\n#fridaynight #fridaymood #moodmusic #whichoneareyou #newmusic #novelgrooves",
-   "tiktok_title": "1, 2 or 3, no lying",
-   "yt_title": "same Friday night, three moods. which one are you?",
-   "yt_tags": [
-    "friday night",
-    "friday mood",
-    "weekend",
-    "three moods",
-    "which one are you",
-    "dance pop",
-    "r&b",
-    "hip hop",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Vesper Skyline",
-    "Keela James",
-    "Jules & The Groove"
-   ],
-   "made": "2026-12-17",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-08T19:20",
-   "planner": {
-    "tiktok_youtube": 476752364,
-    "instagram": 476752376
-   }
-  },
-  {
-   "nr": 19,
-   "status": "gepland",
-   "window": "jan",
-   "hook": "crying over my ex, then the group chat finds out",
-   "a": "Keela James - 2 AM Call",
-   "b": "The Punchliners - Group Chat Drama",
-   "scene": "Woman late twenties crying on the sofa with ice cream / three friends burst in with pizza and phones, dancing",
-   "related": "Late Night R&B",
-   "format": "meme",
-   "songs": [
-    "Keela James - 2 AM Call",
-    "The Punchliners - Group Chat Drama"
-   ],
-   "file": "reels/voorraad/19-2am-group-chat.mp4",
-   "note": "You Stayed bleek een warm liefdesliedje; vervangen door 2 AM Call (Late Night R&B), over een ex die om 2 uur belt.",
-   "label_a": "Keela James - 2 AM Call",
-   "label_b": "The Punchliners - Group Chat Drama",
-   "cut_a": [
-    104.0,
-    117.25
-   ],
-   "cut_b": [
-    0.0,
-    16.5
-   ],
-   "bpm_b": 124,
-   "caption": "Some heartbreaks need a slow jam. Others need three friends, two pizzas and zero boundaries.\n\nKeela James - 2 AM Call\nThe Punchliners - Group Chat Drama\n\n#breakup #groupchat #besties #relatable #funny #novelgrooves",
-   "tiktok_title": "who told them",
-   "yt_title": "crying over my ex, then the group chat finds out",
-   "yt_tags": [
-    "breakup",
-    "ex",
-    "group chat",
-    "best friends",
-    "funny",
-    "relatable",
-    "r&b",
-    "comedy song",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Keela James",
-    "The Punchliners"
-   ],
-   "made": "2026-12-17",
-   "yt_category": "COMEDY",
-   "planned": "2027-01-15T19:20",
-   "planner": {
-    "tiktok_youtube": 476753863,
-    "instagram": 476753896
-   }
-  },
-  {
-   "format": "sfeerscene",
-   "window": "jan, werkdag",
-   "hook": "music for the last quiet hour before everyone wakes up",
-   "songs": [
-    "Kael Hope - First Coffee (Deep Focus, Vol. 4 Morning Desk, 55-80 s)"
-   ],
-   "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a tidy desk by a window at blue hour, notebook, tea, the first light over snowy rooftops",
-   "related": "Morning Desk",
-   "nr": 20,
-   "status": "gepland",
-   "a": "Kael Hope - First Coffee (Deep Focus, Vol. 4 Morning Desk, 55-80 s)",
-   "b": "",
-   "file": "reels/voorraad/20-morning-desk.mp4",
-   "label_a": "Kael Hope - First Coffee",
-   "cut_a": [
-    55.0,
-    80.0
-   ],
-   "caption": "Tea still steaming, rooftops still white, nobody else awake yet. This hour is yours.\n\nKael Hope - First Coffee\n\n#morningroutine #lofipiano #focusmusic #calmmusic #studymusic #novelgrooves",
-   "tiktok_title": "the only quiet hour of the day",
-   "yt_title": "music for the last quiet hour before everyone wakes up",
-   "yt_tags": [
-    "morning music",
-    "lofi piano",
-    "focus music",
-    "study music",
-    "calm piano",
-    "morning desk",
-    "kael hope",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Kael Hope"
-   ],
-   "made": "2026-12-17",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-07T19:20",
-   "planner": {
-    "tiktok_youtube": 476752062,
-    "instagram": 476752072
-   }
-  },
-  {
-   "format": "songverhaal",
-   "window": "jan",
-   "hook": "POV: they left their scarf at your place and never came back for it",
-   "songs": [
-    "Jules & The Groove - The Blue Scarf (refrein)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man mid thirties notices a blue scarf on a coat hook / 2) holds it, sitting on the edge of the bed / 3) wears it walking through a snowy city street",
-   "related": "Soul and Funk Evening",
-   "nr": 21,
-   "status": "gepland",
-   "a": "Jules & The Groove - The Blue Scarf",
-   "b": "",
-   "file": "reels/voorraad/21-blue-scarf.mp4",
-   "label_a": "Jules & The Groove - The Blue Scarf",
-   "cut_a": [
-    181.0,
-    207.25
-   ],
-   "cuts": [
-    [
-     181.0,
-     189.75
-    ],
-    [
-     189.75,
-     198.5
-    ],
-    [
-     198.5,
-     207.25
-    ]
-   ],
-   "caption": "Some things stay behind long after the person does. You keep them anyway.\n\nJules & The Groove - The Blue Scarf\n\n#songstory #soulmusic #nostalgia #winter #newmusic #novelgrooves",
-   "tiktok_title": "still have it, still wear it",
-   "yt_title": "POV: they left their scarf at your place and never came back for it",
-   "yt_tags": [
-    "song story",
-    "soul hip hop",
-    "nostalgia",
-    "winter",
-    "blue scarf",
-    "jules and the groove",
-    "jazzy soul",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Jules & The Groove"
-   ],
-   "made": "2026-12-17",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-14T19:20",
-   "planner": {
-    "tiktok_youtube": 476753517,
-    "instagram": 476753543
-   }
-  },
-  {
-   "nr": 22,
-   "status": "gepland",
-   "window": "4-8 jan",
-   "hook": "last day of the holidays vs. the first school run",
-   "a": "Third Flame - Blackout",
-   "b": "Owen Hartley - First Day Back",
-   "scene": "Dad mid thirties in a band shirt slumped on the sofa with a game controller / at the school gate with two kids in backpacks, cheering",
-   "related": "Day In My Life",
-   "format": "meme",
-   "songs": [
-    "Third Flame - Blackout",
-    "Owen Hartley - First Day Back"
-   ],
-   "file": "reels/voorraad/22-last-day-holidays-school-run.mp4",
-   "label_a": "Third Flame - Blackout",
-   "label_b": "Owen Hartley - First Day Back",
-   "cut_a": [
-    88.75,
-    102.5
-   ],
-   "cut_b": [
-    0.0,
-    15.5
-   ],
-   "bpm_b": 124,
-   "note": "A gekozen: Blackout (The Hard Road), \"life is in a standstill, when I'm home I can't sit still\"; Washed Away en Rock n Roll zijn al gebruikt.",
-   "caption": "Two weeks of couch, snacks and boss fights. Then the alarm goes off and somebody has never been happier.\n\nThird Flame - Blackout\nOwen Hartley - First Day Back\n\n#backtoschool #parentlife #dadlife #relatable #funny #novelgrooves",
-   "tiktok_title": "the house is quiet again",
-   "yt_title": "last day of the holidays vs. the first school run",
-   "yt_tags": [
-    "back to school",
-    "school run",
-    "dad life",
-    "parenting",
-    "holidays over",
-    "funny",
-    "relatable",
-    "nu metal",
-    "pop rock",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Third Flame",
-    "Owen Hartley"
-   ],
-   "made": "2026-12-17",
-   "yt_category": "COMEDY",
-   "planned": "2027-01-04T12:20",
-   "planner": {
-    "tiktok_youtube": 476751329,
-    "instagram": 476751615
-   }
-  },
-  {
-   "format": "artiest",
-   "window": "jan, werkdag",
-   "hook": "meet Keela James: she writes the songs she needed to hear",
-   "songs": [
-    "Keela James - Boss Woman (slotrefrein 119-143,75 s)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Keela James, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) portrait at a vanity mirror with warm bulbs / 2) singing into a vintage microphone in a dim lounge",
-   "related": "Late Night R&B",
-   "nr": 23,
-   "status": "gepland",
-   "a": "Keela James - Boss Woman",
-   "b": "",
-   "file": "reels/voorraad/23-keela-james-boss-woman.mp4",
-   "label_a": "Keela James - Boss Woman",
-   "cut_a": [
-    119.0,
-    143.75
-   ],
-   "cuts": [
-    [
-     119.0,
-     131.5
-    ],
-    [
-     131.5,
-     143.75
-    ]
-   ],
-   "caption": "Keela James writes soul for the nights you need reminding who you are. A character created by Lars Curfs, sung with the help of AI.\n\nKeela James - Boss Woman\n\n#rnb #soulmusic #bosswoman #selfworth #newmusic #novelgrooves",
-   "tiktok_title": "this one is for you",
-   "yt_title": "meet Keela James: she writes the songs she needed to hear",
-   "yt_tags": [
-    "keela james",
-    "boss woman",
-    "r&b",
-    "soul",
-    "self worth",
-    "empowerment",
-    "new music",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Keela James"
-   ],
-   "made": "2026-12-17",
-   "yt_category": "MUSIC",
-   "note": "Geen aparte photo brief voor Keela James gevonden; look zelf bepaald: vrouw van 30, krullen in hoge puff, gouden hoepels, smaragdgroene satijnen blouse.",
-   "planned": "2027-01-04T19:20",
-   "planner": {
-    "tiktok_youtube": 476751645,
-    "instagram": 476751655
-   }
-  },
-  {
-   "format": "drie-stemmingen",
-   "window": "jan",
-   "hook": "same car ride, three moods. which one are you?",
-   "songs": [
-    "Aron Veer - Golden Hour Drive",
-    "Pip Squad - Level Up",
-    "Chi Rho Syndicate - Rebuilt Inside"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man late twenties behind the wheel of the same car: 1) dreamy at sunset / 2) rapping along / 3) hands raised at a red light",
-   "related": "Windows Down",
-   "nr": 24,
-   "status": "gepland",
-   "a": "Aron Veer - Golden Hour Drive",
-   "b": "",
-   "file": "reels/voorraad/24-car-ride-three-moods.mp4",
-   "label_a": "Aron Veer - Golden Hour Drive",
-   "labels": [
-    "Aron Veer - Golden Hour Drive",
-    "Pip Squad - Level Up",
-    "Chi Rho Syndicate - Rebuilt Inside"
-   ],
-   "cuts": [
-    [
-     112.0,
-     120.5
-    ],
-    [
-     120.0,
-     128.5
-    ],
-    [
-     158.0,
-     166.5
-    ]
-   ],
-   "bpms": [
-    110,
-    108,
-    88
-   ],
-   "cut_a": [
-    112.0,
-    120.5
-   ],
-   "caption": "Same car, same driver, three completely different drives. Be honest: 1, 2 or 3?\n\nAron Veer - Golden Hour Drive\nPip Squad - Level Up\nChi Rho Syndicate - Rebuilt Inside\n\n#cardrive #roadtrip #moodmusic #whichoneareyou #newmusic #novelgrooves",
-   "tiktok_title": "1, 2 or 3, we all know",
-   "yt_title": "same car ride, three moods. which one are you?",
-   "yt_tags": [
-    "car ride",
-    "driving music",
-    "road trip",
-    "three moods",
-    "which one are you",
-    "alternative pop",
-    "christian rap",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Aron Veer",
-    "Pip Squad",
-    "Chi Rho Syndicate"
-   ],
-   "made": "2026-12-17",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-22T19:20",
-   "planner": {
-    "tiktok_youtube": 476755162,
-    "instagram": 476755184
-   }
-  },
-  {
-   "nr": 25,
-   "status": "gepland",
-   "window": "18 jan",
-   "hook": "Blue Monday at the gym, then the worship guys take the aux",
-   "a": "Aron Veer - January Light",
-   "b": "Chi Rho Syndicate - Lift Him High",
-   "scene": "Man mid thirties sitting slumped on a gym bench in grey January light / three gym guys in matching hoodies lift with joy and he spots them, smiling",
-   "related": "Gym Worship",
-   "format": "meme",
-   "songs": [
-    "Aron Veer - January Light",
-    "Chi Rho Syndicate - Lift Him High"
-   ],
-   "file": "reels/voorraad/25-blue-monday-gym-worship.mp4",
-   "label_a": "Aron Veer - January Light",
-   "label_b": "Chi Rho Syndicate - Lift Him High",
-   "cut_a": [
-    121.0,
-    134.0
-   ],
-   "cut_b": [
-    0.0,
-    15.5
-   ],
-   "bpm_b": 140,
-   "caption": "The grey Monday energy was going strong. Then the hoodie squad started their warm-up worship set.\n\nAron Veer - January Light\nChi Rho Syndicate - Lift Him High\n\n#bluemonday #gymhumor #gymlife #christianhiphop #mondaymood #novelgrooves",
-   "tiktok_title": "they lift him high, I lift nothing",
-   "yt_title": "Blue Monday at the gym, then the worship guys take the aux",
-   "yt_tags": [
-    "blue monday",
-    "gym humor",
-    "gym meme",
-    "christian hip hop",
-    "workout music",
-    "january",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Aron Veer",
-    "Chi Rho Syndicate"
-   ],
-   "made": "2026-12-18",
-   "yt_category": "COMEDY",
-   "note_made": "River & Ash - Little Things vervangen door Aron Veer - January Light (Little Things is een liefdesliedje)",
-   "planned": "2027-01-18T12:20",
-   "planner": {
-    "tiktok_youtube": 476754306,
-    "instagram": 476754317
-   }
-  },
-  {
-   "format": "sfeerscene",
-   "window": "jan",
-   "hook": "music for a night train through the snow",
-   "songs": [
-    "Kael Hope - Night Train"
-   ],
-   "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: view from a train window at night, snowy fields and a lit village passing, reflection of a reading lamp in the glass",
-   "related": "Night Train",
-   "nr": 26,
-   "status": "gepland",
-   "a": "Kael Hope - Night Train",
-   "b": "",
-   "file": "reels/voorraad/26-night-train-snow.mp4",
-   "label_a": "Kael Hope - Night Train",
-   "cut_a": [
-    132.0,
-    157.0
-   ],
-   "caption": "Lamp on, tea going cold, the snow doing all the work outside.\n\nKael Hope - Night Train\n\n#nighttrain #ambientmusic #cozymusic #winternight #instrumental #novelgrooves",
-   "tiktok_title": "the window seat was worth it",
-   "yt_title": "music for a night train through the snow",
-   "yt_tags": [
-    "night train",
-    "ambient music",
-    "cozy music",
-    "winter night",
-    "instrumental",
-    "snow",
-    "relaxing music",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Kael Hope"
-   ],
-   "made": "2026-12-18",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-23T12:20",
-   "planner": {
-    "tiktok_youtube": 476755196,
-    "instagram": 476755203
-   }
-  },
-  {
-   "format": "songverhaal",
-   "window": "jan",
-   "hook": "POV: the first day it doesn't hurt anymore",
-   "songs": [
-    "Aron Veer - Spring Again"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) woman late twenties staring at grey sky from bed / 2) opening the curtains to sudden sunlight / 3) cycling along a canal with her face in the sun",
-   "related": "Windows Down",
-   "nr": 27,
-   "status": "gepland",
-   "a": "Aron Veer - Spring Again",
-   "b": "",
-   "file": "reels/voorraad/27-spring-again-first-day.mp4",
-   "label_a": "Aron Veer - Spring Again",
-   "cut_a": [
-    151.5,
-    177.5
-   ],
-   "cuts": [
-    [
-     151.5,
-     160.25
-    ],
-    [
-     160.25,
-     169.0
-    ],
-    [
-     169.0,
-     177.5
-    ]
-   ],
-   "caption": "Nothing big happened. The curtains just opened a bit easier today.\n\nAron Veer - Spring Again\n\n#songstory #springvibes #healing #newmusic #indiepop #novelgrooves",
-   "tiktok_title": "and the bike ride sealed it",
-   "yt_title": "POV: the first day it doesn't hurt anymore",
-   "yt_tags": [
-    "song story",
-    "spring",
-    "healing",
-    "moving on",
-    "feel good music",
-    "alternative pop",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Aron Veer"
-   ],
-   "made": "2026-12-18",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-20T19:20",
-   "planner": {
-    "tiktok_youtube": 476754850,
-    "instagram": 476754861
-   }
-  },
-  {
-   "nr": 28,
-   "status": "gepland",
-   "window": "1-10 jan",
-   "hook": "writing down everything that went wrong, then my roommate's new-me era",
-   "a": "SRHZ - The Shorter List",
-   "b": "Owen Hartley - Fresh Start",
-   "scene": "Woman late twenties writing a long gloomy list in a notebook / her roommate in workout gear with sticky notes of goals drags her up to dance",
-   "related": "Day In My Life",
-   "format": "meme",
-   "songs": [
-    "SRHZ - The Shorter List",
-    "Owen Hartley - Fresh Start"
-   ],
-   "file": "reels/voorraad/28-gloomy-list-roommate.mp4",
-   "label_a": "SRHZ - The Shorter List",
-   "label_b": "Owen Hartley - Fresh Start",
-   "cut_a": [
-    170.0,
-    183.0
-   ],
-   "cut_b": [
-    0.0,
-    17.0
-   ],
-   "bpm_b": 112,
-   "caption": "Page three of last year's damage report. She had other plans for my afternoon.\n\nSRHZ - The Shorter List\nOwen Hartley - Fresh Start\n\n#newyearnewme #roommates #newyearsresolution #relatable #january #novelgrooves",
-   "tiktok_title": "she brought sticky notes. so many sticky notes",
-   "yt_title": "writing down everything that went wrong, then my roommate's new-me era",
-   "yt_tags": [
-    "new year new me",
-    "roommates",
-    "new years resolution",
-    "relatable",
-    "january",
-    "funny",
-    "novelgrooves"
-   ],
-   "artists": [
-    "SRHZ",
-    "Owen Hartley"
-   ],
-   "made": "2026-12-18",
-   "yt_category": "COMEDY",
-   "planned": "2027-01-02T12:20",
-   "planner": {
-    "tiktok_youtube": 476750956,
-    "instagram": 476750968
-   }
-  },
-  {
-   "format": "artiest",
-   "window": "jan",
-   "hook": "meet Nachtspraak: Dutch drill about the things nobody says out loud",
-   "songs": [
-    "Nachtspraak - Repelsteeltje (Duistere Sprookjes, slotrefrein 125-149 s)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Nachtspraak, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) masked portrait under a streetlight in a Dutch canal street at night / 2) on a bridge looking over dark water",
-   "related": "Een Jaar In Nederland",
-   "nr": 29,
-   "status": "gepland",
-   "a": "Nachtspraak - Repelsteeltje (Duistere Sprookjes, slotrefrein 125-149 s)",
-   "b": "",
-   "file": "reels/voorraad/29-nachtspraak-canal-night.mp4",
-   "label_a": "Nachtspraak - Repelsteeltje",
-   "cut_a": [
-    125.0,
-    149.0
-   ],
-   "caption": "A hood, a streetlight and a canal that keeps every secret. Nachtspraak is a character created by Lars Curfs; the visuals were made with AI.\n\nNachtspraak - Repelsteeltje\n\n#dutchdrill #drill #darkfairytale #nightwalk #newmusic #novelgrooves",
-   "tiktok_title": "some names are better left unsaid",
-   "yt_title": "meet Nachtspraak: Dutch drill about the things nobody says out loud",
-   "yt_tags": [
-    "nachtspraak",
-    "dutch drill",
-    "drill",
-    "dark fairy tale",
-    "rumpelstiltskin",
-    "night",
-    "canal",
-    "artist",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Nachtspraak"
-   ],
-   "made": "2026-12-18",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-06T19:20",
-   "planner": {
-    "tiktok_youtube": 476751733,
-    "instagram": 476752015
-   }
-  },
-  {
-   "format": "drie-stemmingen",
-   "window": "jan, zondag",
-   "hook": "same rainy Sunday, three moods. which one are you?",
-   "songs": [
-    "Lullwick - Rain For Sleeping (164-172,5 s)",
-    "Sadie Harlow - Lake House (slotrefrein 129,5-138 s)",
-    "Cole Brothers - Barbershop Sundays (refrein 38,5-47 s)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman mid thirties by the same rainy window: 1) asleep under a blanket / 2) looking at old photos / 3) singing into a wooden spoon",
-   "related": "Barbershop Sundays",
-   "nr": 30,
-   "status": "gepland",
-   "a": "Lullwick - Rain For Sleeping",
-   "b": "",
-   "file": "reels/voorraad/30-rainy-sunday-three-moods.mp4",
-   "label_a": "Lullwick - Rain For Sleeping",
-   "labels": [
-    "Lullwick - Rain For Sleeping",
-    "Sadie Harlow - Lake House",
-    "Cole Brothers - Barbershop Sundays"
-   ],
-   "cuts": [
-    [
-     164.0,
-     172.5
-    ],
-    [
-     129.5,
-     138.0
-    ],
-    [
-     38.5,
-     47.0
-    ]
-   ],
-   "bpms": [
-    50,
-    84,
-    100
-   ],
-   "cut_a": [
-    164.0,
-    172.5
-   ],
-   "caption": "Same window, same rain, three ways to spend a Sunday. Which one is yours: 1, 2 or 3?\n\nLullwick - Rain For Sleeping\nSadie Harlow - Lake House\nCole Brothers - Barbershop Sundays\n\n#rainysunday #sundaymood #moodmusic #whichoneareyou #newmusic #novelgrooves",
-   "tiktok_title": "1, 2 or 3, rainy Sunday edition",
-   "yt_title": "same rainy Sunday, three moods. which one are you?",
-   "yt_tags": [
-    "rainy sunday",
-    "sunday mood",
-    "rain sounds",
-    "three moods",
-    "which one are you",
-    "alt country",
-    "vintage soul",
-    "sleep music",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Lullwick",
-    "Sadie Harlow",
-    "Cole Brothers"
-   ],
-   "made": "2026-12-18",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-03T12:20",
-   "planner": {
-    "tiktok_youtube": 476751259,
-    "instagram": 476751271
-   }
-  },
-  {
-   "nr": 31,
-   "status": "gepland",
-   "window": "20 jan-1 feb",
-   "hook": "leg day in January, then my girlfriends drag me to Galentine's",
-   "a": "Cardinal Lowend - I Held The Whole Thing Up (Without an Apology, laatste drop 201,25-214,75 s)",
-   "b": "Mira Collins - Galentine's (0-16 s, 4 dB harder)",
-   "scene": "Woman late twenties grimly deadlifting / in a pink-decorated living room with friends toasting and dancing",
-   "related": "Love Songs for Valentine's Day",
-   "format": "meme",
-   "songs": [
-    "Cardinal Lowend - I Held The Whole Thing Up (Without an Apology, laatste drop 201,25-214,75 s)",
-    "Mira Collins - Galentine's (0-16 s, 4 dB harder)"
-   ],
-   "file": "reels/voorraad/31-leg-day-galentines.mp4",
-   "label_a": "Cardinal Lowend - I Held The Whole Thing Up",
-   "label_b": "Mira Collins - Galentine's",
-   "cut_a": [
-    201.25,
-    214.75
-   ],
-   "cut_b": [
-    0.0,
-    16.0
-   ],
-   "bpm_b": 108,
-   "caption": "Personal record at 6pm, pink balloons at 9. Balance.\n\nCardinal Lowend - I Held The Whole Thing Up\nMira Collins - Galentine's\n\n#galentinesday #legday #gymhumor #besties #relatable #novelgrooves",
-   "tiktok_title": "the girls always win",
-   "yt_title": "leg day in January, then my girlfriends drag me to Galentine's",
-   "yt_tags": [
-    "galentines day",
-    "leg day",
-    "gym humor",
-    "funny",
-    "relatable",
-    "best friends",
-    "drum and bass",
-    "pop",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Cardinal Lowend",
-    "Mira Collins"
-   ],
-   "made": "2026-12-18",
-   "yt_category": "COMEDY",
-   "planned": "2027-01-21T12:20",
-   "planner": {
-    "tiktok_youtube": 476754883,
-    "instagram": 476754893
-   }
-  },
-  {
-   "format": "sfeerscene",
-   "window": "jan",
-   "hook": "music for a rainy evening in an old town",
-   "songs": [
-    "Lullwick - Night Drizzle (Rain & Piano, 70-95 s)"
-   ],
-   "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a narrow cobblestone street in the rain at dusk, glowing shop windows, an umbrella left by a door",
-   "related": "Rainy Evening in an Old Town",
-   "nr": 32,
-   "status": "gepland",
-   "a": "Lullwick - Night Drizzle (Rain & Piano, 70-95 s)",
-   "b": "",
-   "file": "reels/voorraad/32-rainy-old-town.mp4",
-   "label_a": "Lullwick - Night Drizzle",
-   "cut_a": [
-    70.0,
-    95.0
-   ],
-   "caption": "Wet cobblestones, warm windows, an umbrella somebody forgot. Stay a little longer.\n\nLullwick - Night Drizzle\n\n#rainyevening #rainsounds #calmpiano #sleepmusic #moodmusic #novelgrooves",
-   "tiktok_title": "the shops are closing, the rain is not",
-   "yt_title": "music for a rainy evening in an old town",
-   "yt_tags": [
-    "rainy evening",
-    "rain sounds",
-    "calm piano",
-    "sleep music",
-    "relaxing music",
-    "old town",
-    "cozy",
-    "lullwick",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Lullwick"
-   ],
-   "made": "2026-12-18",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-09T12:20",
-   "planner": {
-    "tiktok_youtube": 476752399,
-    "instagram": 476752416
-   }
-  },
-  {
-   "format": "songverhaal",
-   "window": "jan",
-   "hook": "POV: waiting for the call that changes everything",
-   "songs": [
-    "Ty Montrose - Good News Coming (refrein)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man early thirties pacing in a small kitchen holding his phone / 2) answering, frozen / 3) dancing in the kitchen, arms up",
-   "related": "Big Heart Small Town",
-   "nr": 33,
-   "status": "gepland",
-   "a": "Ty Montrose - Good News Coming",
-   "b": "",
-   "file": "reels/voorraad/33-good-news-call.mp4",
-   "label_a": "Ty Montrose - Good News Coming",
-   "cut_a": [
-    141.75,
-    167.75
-   ],
-   "cuts": [
-    [
-     141.75,
-     150.5
-    ],
-    [
-     150.5,
-     159.25
-    ],
-    [
-     159.25,
-     167.75
-    ]
-   ],
-   "caption": "Rent late, phone in hand, pacing the same three tiles of kitchen floor. Then it rings.\n\nTy Montrose - Good News Coming\n\n#songstory #goodnews #soulmusic #feelgood #newmusic #novelgrooves",
-   "tiktok_title": "the kitchen dance says it all",
-   "yt_title": "POV: waiting for the call that changes everything",
-   "yt_tags": [
-    "song story",
-    "good news",
-    "retro soul",
-    "feel good music",
-    "waiting for the call",
-    "new music",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Ty Montrose"
-   ],
-   "made": "2026-12-18",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-19T12:20",
-   "planner": {
-    "tiktok_youtube": 476754620,
-    "instagram": 476754632
-   }
-  },
-  {
-   "nr": 34,
-   "status": "gepland",
-   "window": "jan",
-   "hook": "acting like a pro on my first day snowboarding",
-   "a": "Pip Squad - War Cry (BLOODLINE ANTHEM)",
-   "b": "The Punchliners - Rookie of the Year",
-   "scene": "Man late twenties in snowboard gear posing confidently at the top of a slope / sitting in the snow tangled in the board, laughing",
-   "related": "Funny Christmas Songs",
-   "format": "meme",
-   "songs": [
-    "Pip Squad - War Cry (BLOODLINE ANTHEM, laatste refrein 186,5-199,75 s)",
-    "The Punchliners - Rookie of the Year (0-16,5 s)"
-   ],
-   "file": "reels/voorraad/34-first-day-snowboarding.mp4",
-   "label_a": "Pip Squad - War Cry",
-   "label_b": "The Punchliners - Rookie of the Year",
-   "cut_a": [
-    186.5,
-    199.75
-   ],
-   "cut_b": [
-    0.0,
-    16.5
-   ],
-   "bpm_b": 80.75,
-   "caption": "Bought the full outfit. Skipped the lesson.\n\nPip Squad - War Cry\nThe Punchliners - Rookie of the Year\n\n#snowboarding #skitrip #wintersports #funny #relatable #novelgrooves",
-   "tiktok_title": "the outfit was ready, I was not",
-   "yt_title": "acting like a pro on my first day snowboarding",
-   "yt_tags": [
-    "snowboarding",
-    "first time snowboarding",
-    "ski trip",
-    "winter sports",
-    "funny",
-    "relatable",
-    "hip hop",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Pip Squad",
-    "The Punchliners"
-   ],
-   "made": "2026-12-18",
-   "yt_category": "COMEDY",
-   "planned": "2027-01-12T19:20",
-   "planner": {
-    "tiktok_youtube": 476753076,
-    "instagram": 476753091
-   }
-  },
-  {
-   "format": "artiest",
-   "window": "jan",
-   "hook": "meet Pip Squad: four friends who think every day is a boss level",
-   "songs": [
-    "Pip Squad - Kingdom Out The Mud (Rat King, slotrefrein 128,5-151,5 s)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Pip Squad, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) the crew posing on a playground climbing frame at dusk / 2) mid-dance in a parking garage",
-   "related": "Latin Hip Hop Mix",
-   "nr": 35,
-   "status": "gepland",
-   "a": "Pip Squad - Kingdom Out The Mud (Rat King)",
-   "b": "",
-   "file": "reels/voorraad/35-meet-pip-squad.mp4",
-   "label_a": "Pip Squad - Kingdom Out The Mud",
-   "cut_a": [
-    128.5,
-    151.5
-   ],
-   "cuts": [
-    [
-     128.5,
-     140.0
-    ],
-    [
-     140.0,
-     151.5
-    ]
-   ],
-   "caption": "Pip Squad treat a playground at dusk like the final level and a parking garage like a stage. A crew created by Lars Curfs, with vocals made with the help of AI.\n\nPip Squad - Kingdom Out The Mud\n\n#hiphop #rap #hiphopcrew #newmusic #rapmusic #novelgrooves",
-   "tiktok_title": "the crew has entered the chat",
-   "yt_title": "meet Pip Squad: four friends who think every day is a boss level",
-   "yt_tags": [
-    "pip squad",
-    "kingdom out the mud",
-    "hip hop",
-    "rap",
-    "hip hop crew",
-    "new music",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Pip Squad"
-   ],
-   "made": "2026-12-18",
-   "yt_category": "MUSIC",
-   "note": "Rat King zelf al gebruikt in item 16; Boss Up valt af (expliciete coupletten), dus Kingdom Out The Mud (schoon refrein, slotrefrein 128,5-151,5 s). Geen photo brief voor Pip Squad: look zelf bepaald (rode puffer met bucket hat, vlechten met groen trainingspak, buzz cut met ronde bril en gele hoodie, krullende high-top met spijkerjack).",
-   "planned": "2027-01-02T19:20",
-   "planner": {
-    "tiktok_youtube": 476750983,
-    "instagram": 476751229
-   }
-  },
-  {
-   "format": "drie-stemmingen",
-   "window": "jan",
-   "hook": "same kitchen, three moods. which one are you?",
-   "songs": [
-    "Jules & The Groove - Sunday Strut (laatste hook 142-150,5 s)",
-    "Zuko Mavi - Sunday In Soweto (refrein 52-60,5 s)",
-    "Cardinal Lowend - COOKIE (104-112,5 s)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man early thirties cooking in the same kitchen: 1) smooth chef moves / 2) dancing with a pan / 3) chaos with flour everywhere",
-   "related": "Soul and Funk Evening",
-   "nr": 36,
-   "status": "gepland",
-   "a": "Jules & The Groove - Sunday Strut",
-   "b": "",
-   "file": "reels/voorraad/36-sunday-kitchen-three-moods.mp4",
-   "label_a": "Jules & The Groove - Sunday Strut",
-   "labels": [
-    "Jules & The Groove - Sunday Strut",
-    "Zuko Mavi - Sunday In Soweto",
-    "Cardinal Lowend - COOKIE"
-   ],
-   "cuts": [
-    [
-     142.0,
-     150.5
-    ],
-    [
-     52.0,
-     60.5
-    ],
-    [
-     104.0,
-     112.5
-    ]
-   ],
-   "bpms": [
-    94,
-    112,
-    76
-   ],
-   "cut_a": [
-    142.0,
-    150.5
-   ],
-   "caption": "Same apron, same pan, three ways a Sunday lunch can go. Which one are you: 1, 2 or 3?\n\nJules & The Groove - Sunday Strut\nZuko Mavi - Sunday In Soweto\nCardinal Lowend - COOKIE\n\n#sundaycooking #kitchenvibes #moodmusic #whichoneareyou #newmusic #novelgrooves",
-   "tiktok_title": "1, 2 or 3, Sunday kitchen edition",
-   "yt_title": "same kitchen, three moods. which one are you?",
-   "yt_tags": [
-    "sunday cooking",
-    "kitchen vibes",
-    "three moods",
-    "which one are you",
-    "neo soul",
-    "amapiano",
-    "drum and bass",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Jules & The Groove",
-    "Zuko Mavi",
-    "Cardinal Lowend"
-   ],
-   "made": "2026-12-18",
-   "yt_category": "MUSIC",
-   "planned": "2027-01-25T19:20",
-   "planner": {
-    "tiktok_youtube": 476755413,
-    "instagram": 476755416
-   }
-  },
-  {
-   "nr": 37,
-   "status": "gepland",
-   "window": "jan",
-   "hook": "scraping ice off my car at 7am, then the neighbor kids get a snow day",
-   "a": "Cardinal Lowend - The Storm Won't Take Me",
-   "b": "Owen Hartley - Snow Day",
-   "scene": "Man early thirties scraping a frozen windshield in the dark / the neighbor kids pelt him with snowballs, he joins the snowball fight",
-   "related": "Day In My Life",
-   "format": "meme",
-   "songs": [
-    "Cardinal Lowend - The Storm Won't Take Me",
-    "Owen Hartley - Snow Day"
-   ],
-   "file": "reels/voorraad/37-ice-scraper-snow-day.mp4",
-   "label_a": "Cardinal Lowend - The Storm Won't Take Me",
-   "label_b": "Owen Hartley - Snow Day",
-   "cut_a": [
-    140.5,
-    154.0
-   ],
-   "cut_b": [
-    0.0,
-    16.5
-   ],
-   "bpm_b": 112,
-   "caption": "Fifteen minutes of war with a frozen windshield. Lost it to two kids in snowsuits in about four seconds.\n\nCardinal Lowend - The Storm Won't Take Me\nOwen Hartley - Snow Day\n\n#snowday #wintermorning #funnyreels #relatable #newmusic #novelgrooves",
-   "tiktok_title": "the windshield can wait",
-   "yt_title": "scraping ice off my car at 7am, then the neighbor kids get a snow day",
-   "yt_tags": [
-    "snow day",
-    "winter morning",
-    "ice scraper",
-    "snowball fight",
-    "funny",
-    "drum and bass",
-    "acoustic pop",
-    "Cardinal Lowend",
-    "Owen Hartley",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Cardinal Lowend",
-    "Owen Hartley"
-   ],
-   "yt_category": "COMEDY",
-   "made": "2026-12-20",
-   "planned": "2027-01-23T19:20",
-   "planner": {
-    "tiktok_youtube": 476755215,
-    "instagram": 476755227
-   }
-  },
-  {
-   "format": "sfeerscene",
-   "window": "jan",
-   "hook": "music for falling asleep to the sea",
-   "songs": [
-    "Lullwick - Moonlit Bay"
-   ],
-   "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a moonlit bay with calm waves, a small lighthouse, stars above",
-   "related": "Moonlit Bay",
-   "nr": 38,
-   "status": "gepland",
-   "a": "Lullwick - Moonlit Bay",
-   "b": "",
-   "file": "reels/voorraad/38-moonlit-bay.mp4",
-   "label_a": "Lullwick - Moonlit Bay",
-   "cut_a": [
-    74.0,
-    99.0
-   ],
-   "caption": "A lighthouse keeping watch, the tide doing the rest. Close your eyes for a minute.\n\nLullwick - Moonlit Bay\n\n#sleepmusic #oceansounds #calmmusic #moonlight #moodmusic #novelgrooves",
-   "tiktok_title": "the lighthouse is on, you can sleep now",
-   "yt_title": "music for falling asleep to the sea",
-   "yt_tags": [
-    "sleep music",
-    "ocean sounds",
-    "calm music",
-    "moonlit bay",
-    "relaxing music",
-    "ambient",
-    "lullwick",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Lullwick"
-   ],
-   "yt_category": "MUSIC",
-   "made": "2026-12-20",
-   "planned": "2027-01-18T19:20",
-   "planner": {
-    "tiktok_youtube": 476754350,
-    "instagram": 476754358
-   }
-  },
-  {
-   "format": "songverhaal",
-   "window": "jan",
-   "hook": "POV: your mom's voicemail after your first day at the new job",
-   "songs": [
-    "Mira Collins - Proud Of You (refrein)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) woman late twenties tired on a bus after work / 2) listening to a voicemail, eyes welling up / 3) laughing on the phone with her mom walking home",
-   "related": "Family Album",
-   "nr": 39,
-   "status": "gepland",
-   "a": "Mira Collins - Proud Of You",
-   "b": "",
-   "file": "reels/voorraad/39-moms-voicemail.mp4",
-   "label_a": "Mira Collins - Proud Of You",
-   "cut_a": [
-    160.75,
-    185.75
-   ],
-   "cuts": [
-    [
-     160.75,
-     169.25
-    ],
-    [
-     169.25,
-     177.5
-    ],
-    [
-     177.5,
-     185.75
-    ]
-   ],
-   "caption": "New badge, sore feet, forty unread messages. And one voicemail that made the whole day worth it.\n\nMira Collins - Proud Of You\n\n#songstory #firstday #newjob #momlove #newmusic #novelgrooves",
-   "tiktok_title": "call your mom back",
-   "yt_title": "POV: your mom's voicemail after your first day at the new job",
-   "yt_tags": [
-    "song story",
-    "first day",
-    "new job",
-    "mom",
-    "proud of you",
-    "pop ballad",
-    "Mira Collins",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Mira Collins"
-   ],
-   "yt_category": "MUSIC",
-   "made": "2026-12-20",
-   "planned": "2027-01-17T12:20",
-   "planner": {
-    "tiktok_youtube": 476754272,
-    "instagram": 476754289
-   }
-  },
-  {
-   "nr": 40,
-   "status": "gepland",
-   "window": "jan",
-   "hook": "too cool for my mom's birthday, then the slideshow starts",
-   "a": "Pip Squad - Main Character",
-   "b": "Mira Collins - Thank You, Mom",
-   "scene": "Young man mid twenties in sunglasses at a family party / tearing up at a slideshow, hugging his mom",
-   "related": "Family Album",
-   "format": "meme",
-   "songs": [
-    "Pip Squad - Main Character",
-    "Mira Collins - Thank You, Mom"
-   ],
-   "file": "reels/voorraad/40-too-cool-mom-birthday.mp4",
-   "label_a": "Pip Squad - Main Character",
-   "label_b": "Mira Collins - Thank You, Mom",
-   "cut_a": [
-    159.75,
-    173.25
-   ],
-   "cut_b": [
-    0.0,
-    16.5
-   ],
-   "bpm_b": 84,
-   "caption": "Sunglasses indoors, arms crossed, zero interest. Then the baby photos came out.\n\nPip Squad - Main Character\nMira Collins - Thank You, Mom\n\n#momsbirthday #familyparty #funnyreels #relatable #newmusic #novelgrooves",
-   "tiktok_title": "he lasted one slide",
-   "yt_title": "too cool for my mom's birthday, then the slideshow starts",
-   "yt_tags": [
-    "mom birthday",
-    "family party",
-    "slideshow",
-    "too cool",
-    "funny",
-    "trap",
-    "acoustic pop",
-    "Pip Squad",
-    "Mira Collins",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Pip Squad",
-    "Mira Collins"
-   ],
-   "yt_category": "COMEDY",
-   "made": "2026-12-20",
-   "planned": "2027-01-24T19:20",
-   "planner": {
-    "tiktok_youtube": 476755388,
-    "instagram": 476755398
-   }
-  },
-  {
-   "format": "artiest",
-   "window": "jan",
-   "hook": "meet Kael Hope: he writes scores for films that only exist in his head",
-   "songs": [
-    "Kael Hope - Don't Close Your Eyes (Don't Close Your Eyes (Original Motion Picture Score), 157-181 s)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Kael Hope, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) portrait at a piano in an empty theatre / 2) small figure on a misty hill at dawn, headphones on",
-   "related": "Cinematic Moments",
-   "nr": 41,
-   "status": "klaar",
-   "a": "Kael Hope - Don't Close Your Eyes (Don't Close Your Eyes (Original Motion Picture Score), 157-181 s)",
-   "b": "",
-   "planned": "2027-01-29T12:20",
-   "file": "reels/voorraad/41-meet-kael-hope.mp4",
-   "label_a": "Kael Hope - Don't Close Your Eyes",
-   "cut_a": [
-    157.0,
-    181.0
-   ],
-   "caption": "An empty theatre, one spotlight, a score for a film nobody has seen yet. Kael Hope is a character created by Lars Curfs; the visuals were made with AI.\n\nKael Hope - Don't Close Your Eyes\n\n#filmscore #cinematicmusic #horrorscore #soundtrack #newmusic #novelgrooves",
-   "tiktok_title": "the film is in his head, the score is real",
-   "yt_title": "meet Kael Hope: he writes scores for films that only exist in his head",
-   "yt_tags": [
-    "kael hope",
-    "film score",
-    "cinematic music",
-    "horror score",
-    "soundtrack",
-    "instrumental",
-    "artist",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Kael Hope"
-   ],
-   "made": "2026-12-20",
-   "yt_category": "MUSIC"
-  },
-  {
-   "format": "drie-stemmingen",
-   "window": "jan",
-   "hook": "same gym session, three moods. which one are you?",
-   "songs": [
-    "Cardinal Lowend - Second Wind (Running Pace 174, eerste refrein 55,5-64 s)",
-    "Chi Rho Syndicate - Strength (Gym Worship, refrein 60-68,5 s)",
-    "Kael Hope - Savasana (Breathe, 95-103,5 s)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman late twenties in the same gym: 1) sprinting on the treadmill / 2) lifting with eyes closed, praising / 3) lying on a mat, totally zen",
-   "related": "Gym Worship",
-   "nr": 42,
-   "status": "klaar",
-   "a": "Cardinal Lowend - Second Wind",
-   "b": "",
-   "planned": "2027-01-31T12:20",
-   "file": "reels/voorraad/42-gym-three-moods.mp4",
-   "label_a": "Cardinal Lowend - Second Wind",
-   "labels": [
-    "Cardinal Lowend - Second Wind",
-    "Chi Rho Syndicate - Strength",
-    "Kael Hope - Savasana"
-   ],
-   "cuts": [
-    [
-     55.5,
-     64.0
-    ],
-    [
-     60.0,
-     68.5
-    ],
-    [
-     95.0,
-     103.5
-    ]
-   ],
-   "bpms": [
-    87,
-    70,
-    50
-   ],
-   "cut_a": [
-    55.5,
-    64.0
-   ],
-   "caption": "Same gym, same session, three very different workouts. Be honest: 1, 2 or 3?\n\nCardinal Lowend - Second Wind\nChi Rho Syndicate - Strength\nKael Hope - Savasana\n\n#gymmood #workoutmusic #gymlife #whichoneareyou #moodmusic #novelgrooves",
-   "tiktok_title": "1, 2 or 3, no lying",
-   "yt_title": "same gym session, three moods. which one are you?",
-   "yt_tags": [
-    "gym",
-    "workout music",
-    "gym mood",
-    "three moods",
-    "which one are you",
-    "drum and bass",
-    "christian hip hop",
-    "ambient",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Cardinal Lowend",
-    "Chi Rho Syndicate",
-    "Kael Hope"
-   ],
-   "made": "2026-12-20",
-   "yt_category": "MUSIC"
-  },
-  {
-   "nr": 43,
-   "status": "klaar",
-   "window": "jan",
-   "hook": "acting tough at my cousin's wedding, then the dance starts",
-   "a": "Nachtspraak - Koude Straten (slotrefrein 140-153,5 s)",
-   "b": "Papi Priem - Bruiloftsdans (0-16,5 s, 4 dB harder)",
-   "scene": "Young man in black suit and sunglasses against the wall at a wedding / dragged onto the dance floor by aunts",
-   "related": "Zomer In Nederland",
-   "format": "meme",
-   "songs": [
-    "Nachtspraak - Koude Straten (slotrefrein 140-153,5 s)",
-    "Papi Priem - Bruiloftsdans (0-16,5 s, 4 dB harder)"
-   ],
-   "planned": "2027-01-29T19:20",
-   "file": "reels/voorraad/43-wedding-tough-guy.mp4",
-   "label_a": "Nachtspraak - Koude Straten",
-   "label_b": "Papi Priem - Bruiloftsdans",
-   "cut_a": [
-    140.0,
-    153.5
-   ],
-   "cut_b": [
-    0.0,
-    16.5
-   ],
-   "bpm_b": 100,
-   "caption": "The sunglasses stayed on. The dignity did not.\n\nNachtspraak - Koude Straten\nPapi Priem - Bruiloftsdans\n\n#wedding #weddingdance #relatable #funny #aunties #novelgrooves",
-   "tiktok_title": "the aunties always win",
-   "yt_title": "acting tough at my cousin's wedding, then the dance starts",
-   "yt_tags": [
-    "wedding",
-    "wedding dance",
-    "aunties",
-    "funny",
-    "relatable",
-    "dutch drill",
-    "reggaeton",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Nachtspraak",
-    "Papi Priem"
-   ],
-   "made": "2026-12-20",
-   "yt_category": "COMEDY"
-  },
-  {
-   "format": "sfeerscene",
-   "window": "jan",
-   "hook": "music for making soup on a cold day",
-   "songs": [
-    "Kael Hope - Simmer (Slow Kitchen, 30-56 s)"
-   ],
-   "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a cozy kitchen with a pot of soup on the stove, steam, bread on a wooden board, snow falling outside",
-   "related": "Slow Kitchen",
-   "nr": 44,
-   "status": "klaar",
-   "a": "Kael Hope - Simmer (Slow Kitchen, 30-56 s)",
-   "b": "",
-   "planned": "2027-01-25T12:20",
-   "file": "reels/voorraad/44-soup-cold-day.mp4",
-   "label_a": "Kael Hope - Simmer",
-   "cut_a": [
-    30.0,
-    56.0
-   ],
-   "caption": "Snow outside, soup on the stove, nowhere to be. Let it simmer.\n\nKael Hope - Simmer\n\n#cozykitchen #souptime #bossanova #cozyvibes #moodmusic #novelgrooves",
-   "tiktok_title": "nothing to do but stir",
-   "yt_title": "music for making soup on a cold day",
-   "yt_tags": [
-    "cozy kitchen",
-    "cooking music",
-    "soup",
-    "winter",
-    "bossa nova",
-    "relaxing music",
-    "kael hope",
-    "novelgrooves"
-   ],
-   "artists": [
-    "Kael Hope"
-   ],
-   "made": "2026-12-20",
-   "yt_category": "MUSIC"
-  },
-  {
-   "format": "songverhaal",
-   "window": "jan, zondag",
-   "hook": "POV: the person who makes Mondays feel like Sundays",
-   "songs": [
-    "Keela James - Love You Like A Sunday (refrein)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) couple early thirties, she wakes up to him making pancakes / 2) slow dancing in the kitchen in socks / 3) both laughing at the breakfast table with flour on their faces",
-   "related": "Late Night R&B",
-   "nr": 45,
-   "status": "todo",
-   "a": "Keela James - Love You Like A Sunday (refrein)",
-   "b": "",
-   "planned": "2027-01-10T19:20"
-  },
-  {
-   "nr": 46,
-   "status": "todo",
-   "window": "2-15 jan",
-   "hook": "checking my bank account after the holidays, then my sister sends her budget song",
-   "a": "Aron Veer - Depression",
-   "b": "Owen Hartley - Fresh Start",
-   "scene": "Man early thirties staring at his phone in horror on the sofa / his sister with a calculator and sticky notes dancing",
-   "related": "Windows Down",
-   "format": "meme",
-   "songs": [
-    "Aron Veer - Depression",
-    "Owen Hartley - Fresh Start"
-   ],
-   "planned": "2027-01-13T19:20"
-  },
-  {
-   "format": "artiest",
-   "window": "jan",
-   "hook": "meet The Velvet Regents: rock royalty who never got the memo it's not 1975",
-   "songs": [
-    "The Velvet Regents - track uit Brand New Game (refrein)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona The Velvet Regents, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) band portrait in velvet jackets on a red sofa / 2) on stage with a cape, guitar raised",
-   "related": "Road Trip Rock",
-   "nr": 47,
-   "status": "todo",
-   "a": "The Velvet Regents - track uit Brand New Game (refrein)",
-   "b": "",
-   "planned": "2027-01-24T12:20"
-  },
-  {
-   "format": "drie-stemmingen",
-   "window": "jan, werkdag",
-   "hook": "same office desk, three moods. which one are you?",
-   "songs": [
-    "Kael Hope - Study Hall",
-    "SRHZ - Summer Of Us",
-    "Third Flame - Static In My Head"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man mid thirties at the same office desk: 1) deep focus with headphones / 2) daydreaming of a beach / 3) silently screaming at the laptop",
-   "related": "Lofi Study Session",
-   "nr": 48,
-   "status": "todo",
-   "a": "Kael Hope - Study Hall",
-   "b": "",
-   "planned": "2027-01-14T12:20"
-  },
-  {
-   "nr": 49,
-   "status": "todo",
-   "window": "jan",
-   "hook": "acting like a mafia boss at my sister's wedding, then the first dance",
-   "a": "Cardinal Lowend - track uit The Don",
-   "b": "Mira Collins - track uit Wedding Songs",
-   "scene": "Man in dark suit and sunglasses at a wedding table / crying during the first dance, holding a tissue",
-   "related": "Wedding Songs",
-   "format": "meme",
-   "songs": [
-    "Cardinal Lowend - track uit The Don",
-    "Mira Collins - track uit Wedding Songs"
-   ],
-   "planned": "2027-02-01T19:20"
-  },
-  {
-   "format": "sfeerscene",
-   "window": "jan, werkdag",
-   "hook": "music for studying when it's dark at 4pm",
-   "songs": [
-    "Paperleaf - track uit Lofi Study Session"
-   ],
-   "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a student desk under a lamp at 4pm winter darkness, open notebooks, headphones, a mug, rain on the window",
-   "related": "Lofi Study Session",
-   "nr": 50,
-   "status": "todo",
-   "a": "Paperleaf - track uit Lofi Study Session",
-   "b": "",
-   "planned": "2027-01-06T12:20"
-  },
-  {
-   "format": "songverhaal",
-   "window": "jan",
-   "hook": "POV: it's January and you're living on memories of that summer",
-   "songs": [
-    "Cole Brothers - Lemon Tree Porch (refrein)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man early thirties scraping ice off his car / 2) looking at a photo on his phone of a sunny porch with friends / 3) the same porch in summer, laughing with a lemonade (memory)",
-   "related": "Barbershop Sundays",
-   "nr": 51,
-   "status": "todo",
-   "a": "Cole Brothers - Lemon Tree Porch (refrein)",
-   "b": "",
-   "planned": "2027-01-22T12:20"
-  },
-  {
-   "nr": 52,
-   "status": "todo",
-   "window": "jan",
-   "hook": "storm chasing in my car, then I fall asleep in the parking lot",
-   "a": "Cardinal Lowend - Enough",
-   "b": "Lullwick - track uit Thunderstorm Sleep",
-   "scene": "Man early thirties gripping the wheel in a storm / asleep with mouth open in the reclined seat",
-   "related": "Thunderstorm Sleep",
-   "format": "meme",
-   "songs": [
-    "Cardinal Lowend - Enough",
-    "Lullwick - track uit Thunderstorm Sleep"
-   ],
-   "planned": "2027-01-27T19:20"
-  },
-  {
-   "format": "artiest",
-   "window": "jan",
-   "hook": "meet Zuko Mavi: Sunday afternoons in Soweto, all year long",
-   "songs": [
-    "Zuko Mavi - Joburg Nights (refrein)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Zuko Mavi, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) portrait on a rooftop at golden hour over a township / 2) DJ-ing at a small street party",
-   "related": "Amapiano Sunset",
-   "nr": 53,
-   "status": "todo",
-   "a": "Zuko Mavi - Joburg Nights (refrein)",
-   "b": "",
-   "planned": "2027-01-30T12:20"
-  },
-  {
-   "format": "drie-stemmingen",
-   "window": "jan",
-   "hook": "same date night, three moods. which one are you?",
-   "songs": [
-    "Keela James - track uit Late Night R&B (niet Candle Talk)",
-    "Mira Collins - track uit Wedding Songs",
-    "The Velvet Regents - Crown Of Thunder"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: couple early thirties at the same restaurant table: 1) candlelit and smooth / 2) tearful proposal vibes / 3) air guitar with breadsticks",
-   "related": "Wedding Songs",
-   "nr": 54,
-   "status": "todo",
-   "a": "Keela James - track uit Late Night R&B (niet Candle Talk)",
-   "b": "",
-   "planned": "2027-01-27T12:20"
-  },
-  {
-   "nr": 55,
-   "status": "todo",
-   "window": "20 jan-1 feb",
-   "hook": "mysterious costume party entrance vs. 2 minutes later",
-   "a": "Vesper Skyline - Neon Equinox",
-   "b": "The Punchliners - Costume Fail",
-   "scene": "Woman late twenties in a dramatic dark cape and mask entering a party / cape torn, mask crooked, laughing",
-   "related": "Funny Christmas Songs",
-   "format": "meme",
-   "songs": [
-    "Vesper Skyline - Neon Equinox",
-    "The Punchliners - Costume Fail"
-   ],
-   "planned": "2027-01-30T19:20"
-  },
-  {
-   "format": "sfeerscene",
-   "window": "jan",
-   "hook": "music for a quiet morning prayer",
-   "songs": [
-    "Promise Worship - rustigste track uit Every Morning"
-   ],
-   "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: an empty wooden chapel bench by a window with soft winter sunrise, an open book and a candle",
-   "related": "Morning Worship",
-   "nr": 56,
-   "status": "todo",
-   "a": "Promise Worship - rustigste track uit Every Morning",
-   "b": "",
-   "planned": "2027-01-28T19:20"
-  },
-  {
-   "format": "songverhaal",
-   "window": "jan",
-   "hook": "POV: counting the days until the porch is warm again",
-   "songs": [
-    "Jesse Larkfield - Front Porch Summer (refrein)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man mid thirties looking out at a snowed-in porch with an empty rocking chair / 2) brushing snow off the chair / 3) sitting on it in a big coat with a guitar and coffee, grinning",
-   "related": "Windows Down",
-   "nr": 57,
-   "status": "todo",
-   "a": "Jesse Larkfield - Front Porch Summer (refrein)",
-   "b": "",
-   "planned": "2027-01-26T12:20"
-  },
-  {
-   "nr": 58,
-   "status": "todo",
-   "window": "jan",
-   "hook": "heartbroken at the wedding reception, then grandpa asks me to dance",
-   "a": "Sadie Harlow - Thaw",
-   "b": "The Royal Avenue Bigband - ander track uit Wedding Swing",
-   "scene": "Woman late twenties alone at a reception table with mascara tears / grandpa twirls her on the dance floor",
-   "related": "Wedding Swing",
-   "format": "meme",
-   "songs": [
-    "Sadie Harlow - Thaw",
-    "The Royal Avenue Bigband - ander track uit Wedding Swing"
-   ],
-   "planned": "2027-01-26T19:20"
-  },
-  {
-   "format": "artiest",
-   "window": "jan",
-   "hook": "meet Los Marindas: a family band from a seaside promenade",
-   "songs": [
-    "Los Marindas - Noche De Malecón (refrein)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Los Marindas, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) the band portrait on a sea wall at sunset / 2) playing under string lights while couples dance",
-   "related": "Ella Baila Lento",
-   "nr": 59,
-   "status": "todo",
-   "a": "Los Marindas - Noche De Malecón (refrein)",
-   "b": "",
-   "planned": "2027-01-28T12:20"
-  },
-  {
-   "format": "drie-stemmingen",
-   "window": "jan",
-   "hook": "same snow day, three moods. which one are you?",
-   "songs": [
-    "Cardinal Lowend - Frostbite",
-    "Kael Hope - The Water Calls",
-    "Cole Brothers - track uit Autumn In The Neighborhood"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man early thirties in the same snowy front yard: 1) shoveling with rage / 2) quiet with a coffee watching snowfall / 3) snowball fight with neighbours",
-   "related": "Barbershop Sundays",
-   "nr": 60,
-   "status": "todo",
-   "a": "Cardinal Lowend - Frostbite",
-   "b": "",
-   "planned": "2027-02-01T12:20"
-  },
-  {
-   "nr": 61,
-   "status": "todo",
-   "window": "jan",
-   "hook": "marathon training in January, then the group chat cancels",
-   "a": "Cardinal Lowend - track uit Running Pace 174",
-   "b": "The Punchliners - Group Chat Drama",
-   "scene": "Woman early thirties running through icy rain / on the sofa in pajamas with pizza, reading her phone, relieved",
-   "related": "Running Music 174 BPM",
-   "format": "meme",
-   "songs": [
-    "Cardinal Lowend - track uit Running Pace 174",
-    "The Punchliners - Group Chat Drama"
-   ],
-   "planned": "2027-01-31T19:20"
-  },
-  {
-   "format": "sfeerscene",
-   "window": "jan",
-   "hook": "music for a midnight drive through the snow",
-   "songs": [
-    "Vesper Skyline - Northern Lights (laatste volle sectie)"
-   ],
-   "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: neon-lit empty highway at midnight with falling snow, faint green aurora above the city",
-   "related": "Neon Night Drive",
-   "nr": 62,
-   "status": "todo",
-   "a": "Vesper Skyline - Northern Lights (laatste volle sectie)",
-   "b": "",
-   "planned": "2027-01-21T19:20"
-  },
-  {
-   "format": "artiest",
-   "window": "jan, zondag",
-   "hook": "meet Hemelblad: Dutch worship for kitchen-table mornings",
-   "songs": [
-    "Hemelblad - Elke Ochtend Nieuw (refrein)"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Hemelblad, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) group portrait around a kitchen table with coffee and an open Bible / 2) singing together by a window at sunrise",
-   "related": "Morning Worship",
-   "nr": 63,
-   "status": "todo",
-   "a": "Hemelblad - Elke Ochtend Nieuw (refrein)",
-   "b": "",
-   "planned": "2027-01-17T19:20"
-  },
-  {
-   "format": "drie-stemmingen",
-   "window": "2-15 jan",
-   "hook": "same office drinks, three moods. which one are you?",
-   "songs": [
-    "Pip Squad - track uit Solstice EP",
-    "The Royal Avenue Bigband - track uit Swinging New Year",
-    "Kael Hope - Candle Hour"
-   ],
-   "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman early thirties at the same January office drinks: 1) cool in the corner / 2) swing dancing with a colleague / 3) quietly eating all the snacks",
-   "related": "New Year's Eve Jazz",
-   "nr": 64,
-   "status": "todo",
-   "a": "Pip Squad - track uit Solstice EP",
-   "b": "",
-   "planned": "2027-01-05T19:20"
-  }
- ]
+  "uitleg": "Voorraad Shorts voor 1 jan t/m 1 feb 2027 (geen ChatGPT), sinds 15-12-2026 in vijf formats (meme, songverhaal, artiest, sfeerscene, drie-stemmingen; zie claude/socials-automatisering.md onder Variatie in formats). status: todo -> klaar (gerenderd, metadata ingevuld) -> gepost. songs = voorstel per nummer in volgorde van de shots. Zie claude/reel-voorraad.md in het project. Sinds 20-12-2026: status gepland = ingepland in Metricool (brand 7481656) op het tijdstip in 'planned', planner = Metricool-ids (tiktok_youtube, instagram). tools/plan_voorraad.py verdeelt alle items over de slots (12:20 en 19:20, 1 jan t/m 1 feb), tools/metricool_voorraad.py maakt de payloads.",
+  "items": [
+    {
+      "nr": 1,
+      "status": "gepland",
+      "window": "1 jan",
+      "hook": "New Year's Eve hype vs. January 1st",
+      "a": "Vesper Skyline - Festival Sunrise (laatste drop)",
+      "b": "Lullwick - Deep Sleep Waves (0-14 s, 4 dB harder)",
+      "scene": "Group of friends in their late twenties with glitter party horns and sparklers cheering in a living room at midnight / the next morning everyone asleep on the sofa in party hats among confetti, one clearly adult grandpa contentedly holding a small speaker",
+      "related": "Neon Night Drive",
+      "format": "meme",
+      "songs": [
+        "Vesper Skyline - Festival Sunrise (laatste drop)",
+        "Lullwick - Deep Sleep Waves (0-14 s, 4 dB harder)"
+      ],
+      "file": "reels/voorraad/01-nye-hype-vs-jan-1.mp4",
+      "label_a": "Vesper Skyline - Festival Sunrise",
+      "label_b": "Lullwick - Deep Sleep Waves",
+      "cut_a": [
+        172.75,
+        188.5
+      ],
+      "cut_b": [
+        0.0,
+        14.0
+      ],
+      "bpm_b": 60,
+      "caption": "Midnight: main characters. Morning: furniture.\n\nVesper Skyline - Festival Sunrise\nLullwick - Deep Sleep Waves\n\n#newyearseve #newyear #relatable #partyvibes #sleepmusic #novelgrooves",
+      "tiktok_title": "the countdown hit different, then the sofa won",
+      "yt_title": "New Year's Eve hype vs. January 1st",
+      "yt_tags": [
+        "new years eve",
+        "new year",
+        "january 1st",
+        "party",
+        "funny",
+        "relatable",
+        "melodic house",
+        "sleep music",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Vesper Skyline",
+        "Lullwick"
+      ],
+      "made": "2026-12-15",
+      "yt_category": "COMEDY",
+      "planned": "2027-01-01T12:20",
+      "planner": {
+        "tiktok_youtube": 476750489,
+        "instagram": 476750917
+      }
+    },
+    {
+      "format": "sfeerscene",
+      "window": "1-15 jan",
+      "hook": "music for the first snow of the year",
+      "songs": [
+        "Kael Hope - Snow Light (Seasons, 47-72 s)"
+      ],
+      "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a quiet village street under the first fresh snow at dawn, warm windows, one set of footprints",
+      "related": "Seasons",
+      "nr": 2,
+      "status": "gepland",
+      "a": "Kael Hope - Snow Light (Seasons, 47-72 s)",
+      "b": "",
+      "file": "reels/voorraad/02-first-snow.mp4",
+      "label_a": "Kael Hope - Snow Light",
+      "cut_a": [
+        47.0,
+        72.0
+      ],
+      "caption": "Fresh snow, warm windows, one set of footprints. Put this on before anyone else is up.\n\nKael Hope - Snow Light\n\n#firstsnow #winterpiano #calmmusic #neoclassical #moodmusic #novelgrooves",
+      "tiktok_title": "the street before anyone else wakes up",
+      "yt_title": "music for the first snow of the year",
+      "yt_tags": [
+        "first snow",
+        "winter music",
+        "calm piano",
+        "neoclassical",
+        "relaxing music",
+        "snow",
+        "cozy",
+        "kael hope",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Kael Hope"
+      ],
+      "made": "2026-12-15",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-01T19:20",
+      "planner": {
+        "tiktok_youtube": 476750932,
+        "instagram": 476750940
+      }
+    },
+    {
+      "format": "songverhaal",
+      "window": "jan",
+      "hook": "POV: carrying the last box out of the place you shared",
+      "songs": [
+        "Paul Port - Moving On (slotrefrein, 165,5-191,5 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man early thirties alone in an empty apartment with one cardboard box / 2) carrying it down the stairwell, pausing at the door / 3) loading it into a small car in winter light, a hint of a smile",
+      "related": "Windows Down",
+      "nr": 3,
+      "status": "gepland",
+      "a": "Paul Port - Moving On (slotrefrein, 165,5-191,5 s)",
+      "b": "",
+      "file": "reels/voorraad/03-last-box.mp4",
+      "label_a": "Paul Port - Moving On",
+      "cut_a": [
+        165.5,
+        191.5
+      ],
+      "caption": "One box, one last look back, then the door closes. Some endings sound better than you expected.\n\nPaul Port - Moving On\n\n#movingon #newchapter #songstory #nudisco #newmusic #novelgrooves",
+      "tiktok_title": "the last box is always the heaviest",
+      "yt_title": "POV: carrying the last box out of the place you shared",
+      "yt_tags": [
+        "moving on",
+        "new chapter",
+        "breakup",
+        "moving out",
+        "nu disco",
+        "feel good",
+        "song story",
+        "paul port",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Paul Port"
+      ],
+      "made": "2026-12-15",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-09T19:20",
+      "planner": {
+        "tiktok_youtube": 476752698,
+        "instagram": 476752703
+      }
+    },
+    {
+      "nr": 4,
+      "status": "gepland",
+      "window": "2-6 jan",
+      "hook": "first gym session of the year vs. 4 minutes later",
+      "a": "Cardinal Lowend - Redline",
+      "b": "Lullwick - Rain For Sleeping (4 dB harder)",
+      "scene": "Man early thirties in plain new gym clothes glaring at the squat rack / lying flat asleep on a yoga mat under a towel",
+      "related": "Running Music 174 BPM",
+      "format": "meme",
+      "songs": [
+        "Cardinal Lowend - Redline",
+        "Lullwick - Rain For Sleeping (4 dB harder)"
+      ],
+      "file": "reels/voorraad/04-first-gym-session.mp4",
+      "label_a": "Cardinal Lowend - Redline",
+      "label_b": "Lullwick - Rain For Sleeping",
+      "cut_a": [
+        168.75,
+        182.25
+      ],
+      "cut_b": [
+        0.0,
+        14.0
+      ],
+      "bpm_b": 60,
+      "caption": "New year, new me. New me needed a nap.\n\nCardinal Lowend - Redline\nLullwick - Rain For Sleeping\n\n#gymhumor #newyearnewme #gymlife #relatable #drumandbass #novelgrooves",
+      "tiktok_title": "the squat rack won round one",
+      "yt_title": "first gym session of the year vs. 4 minutes later",
+      "yt_tags": [
+        "gym humor",
+        "new year new me",
+        "first gym session",
+        "workout",
+        "funny",
+        "relatable",
+        "drum and bass",
+        "sleep music",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Cardinal Lowend",
+        "Lullwick"
+      ],
+      "made": "2026-12-15",
+      "yt_category": "COMEDY",
+      "planned": "2027-01-05T12:20",
+      "planner": {
+        "tiktok_youtube": 476751714,
+        "instagram": 476751723
+      }
+    },
+    {
+      "format": "artiest",
+      "window": "jan",
+      "hook": "meet Cardinal Lowend: he only makes music after midnight",
+      "songs": [
+        "Cardinal Lowend - Driving Through a Storm (Eye of the Storm, laatste drop 160-181,75 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Cardinal Lowend, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) portrait in a dark home studio lit by red monitor light / 2) walking alone through an empty city at 3am with headphones",
+      "related": "Running Music 174 BPM",
+      "nr": 5,
+      "status": "gepland",
+      "a": "Cardinal Lowend - Driving Through a Storm (Eye of the Storm, laatste drop 160-181,75 s)",
+      "b": "",
+      "file": "reels/voorraad/05-cardinal-lowend-after-midnight.mp4",
+      "label_a": "Cardinal Lowend - Driving Through a Storm",
+      "cut_a": [
+        160.0,
+        181.75
+      ],
+      "caption": "Red monitor light, an empty street at 3am, one more drop before sunrise. Cardinal Lowend is a character created by Lars Curfs; the visuals were made with AI.\n\nCardinal Lowend - Driving Through a Storm\n\n#drumandbass #dnb #latenight #nightdrive #newmusic #novelgrooves",
+      "tiktok_title": "his day starts when the city goes quiet",
+      "yt_title": "meet Cardinal Lowend: he only makes music after midnight",
+      "yt_tags": [
+        "cardinal lowend",
+        "drum and bass",
+        "dnb",
+        "late night music",
+        "night walk",
+        "3am",
+        "artist",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Cardinal Lowend"
+      ],
+      "made": "2026-12-15",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-13T12:20",
+      "planner": {
+        "tiktok_youtube": 476753459,
+        "instagram": 476753491
+      }
+    },
+    {
+      "format": "drie-stemmingen",
+      "window": "jan, maandag",
+      "hook": "same Monday morning, three moods. which one are you?",
+      "songs": [
+        "Cardinal Lowend - Uh-Oh (drop 40,75-49,25 s)",
+        "Kael Hope - Morning Fog (89-97,5 s)",
+        "Owen Hartley - Heartbeat Avenue (slotrefrein 136-144,5 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman late twenties at the same kitchen counter at 7am: 1) furious focus with energy drink / 2) half asleep hugging her tea / 3) dancing with toast",
+      "related": "Day In My Life",
+      "nr": 6,
+      "status": "gepland",
+      "a": "Cardinal Lowend - Uh-Oh",
+      "b": "",
+      "file": "reels/voorraad/06-monday-three-moods.mp4",
+      "label_a": "Cardinal Lowend - Uh-Oh",
+      "labels": [
+        "Cardinal Lowend - Uh-Oh",
+        "Kael Hope - Morning Fog",
+        "Owen Hartley - Heartbeat Avenue"
+      ],
+      "cuts": [
+        [
+          40.75,
+          49.25
+        ],
+        [
+          89.0,
+          97.5
+        ],
+        [
+          136.0,
+          144.5
+        ]
+      ],
+      "bpms": [
+        145,
+        70,
+        120
+      ],
+      "cut_a": [
+        40.75,
+        49.25
+      ],
+      "caption": "Same kitchen, same Monday, three very different starts. Tell us yours: 1, 2 or 3?\n\nCardinal Lowend - Uh-Oh\nKael Hope - Morning Fog\nOwen Hartley - Heartbeat Avenue\n\n#mondaymood #morningroutine #moodmusic #whichoneareyou #newmusic #novelgrooves",
+      "tiktok_title": "1, 2 or 3, be honest",
+      "yt_title": "same Monday morning, three moods. which one are you?",
+      "yt_tags": [
+        "monday morning",
+        "monday mood",
+        "morning routine",
+        "three moods",
+        "which one are you",
+        "dubstep",
+        "piano",
+        "synth pop",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Cardinal Lowend",
+        "Kael Hope",
+        "Owen Hartley"
+      ],
+      "made": "2026-12-15",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-11T12:20",
+      "planner": {
+        "tiktok_youtube": 476752732,
+        "instagram": 476752741
+      }
+    },
+    {
+      "nr": 7,
+      "status": "gepland",
+      "window": "2-10 jan",
+      "hook": "dry January, day 3, then my aunt opens the bubbles",
+      "a": "Third Flame - The Hard Road (slotrefrein 118,5-131,75 s)",
+      "b": "The Royal Avenue Bigband - A Toast To You Two (Wedding Swing, 0-16,5 s, 4 dB harder)",
+      "scene": "Woman late twenties at a family party solemnly holding a glass of water / her aunt in a sequin dress twirls her around while pouring bubbly",
+      "related": "Wedding Swing",
+      "format": "meme",
+      "songs": [
+        "Third Flame - The Hard Road (slotrefrein 118,5-131,75 s)",
+        "The Royal Avenue Bigband - A Toast To You Two (Wedding Swing, 0-16,5 s, 4 dB harder)"
+      ],
+      "file": "reels/voorraad/07-dry-january-aunt.mp4",
+      "label_a": "Third Flame - The Hard Road",
+      "label_b": "The Royal Avenue Bigband - A Toast To You Two",
+      "cut_a": [
+        118.5,
+        131.75
+      ],
+      "cut_b": [
+        0.0,
+        16.5
+      ],
+      "bpm_b": 120,
+      "caption": "Three days of discipline. Undone by one aunt and a sequin dress.\n\nThird Flame - The Hard Road\nThe Royal Avenue Bigband - A Toast To You Two\n\n#dryjanuary #familyparty #relatable #newyear #swingmusic #novelgrooves",
+      "tiktok_title": "dry January lasted exactly 72 hours",
+      "yt_title": "dry January, day 3, then my aunt opens the bubbles",
+      "yt_tags": [
+        "dry january",
+        "new year",
+        "family party",
+        "aunt",
+        "funny",
+        "relatable",
+        "big band",
+        "swing",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Third Flame",
+        "The Royal Avenue Bigband"
+      ],
+      "made": "2026-12-15",
+      "yt_category": "COMEDY",
+      "planned": "2027-01-10T12:20",
+      "planner": {
+        "tiktok_youtube": 476752712,
+        "instagram": 476752720
+      }
+    },
+    {
+      "format": "sfeerscene",
+      "window": "jan, zondag",
+      "hook": "music for a slow Sunday morning in January",
+      "songs": [
+        "Kael Hope - Morning Light (Moods & Moments Vol. 2 Sunday Morning Coffee, 57-82 s)"
+      ],
+      "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a steaming coffee mug on a windowsill, frost on the glass, soft morning light, a cat asleep on a blanket",
+      "related": "Sunday Morning Coffee",
+      "nr": 8,
+      "status": "gepland",
+      "a": "Kael Hope - Morning Light (Moods & Moments Vol. 2 Sunday Morning Coffee, 57-82 s)",
+      "b": "",
+      "file": "reels/voorraad/08-slow-sunday-january.mp4",
+      "label_a": "Kael Hope - Morning Light",
+      "cut_a": [
+        57.0,
+        82.0
+      ],
+      "caption": "Frost on the window, the cat has claimed the blanket, nowhere to be. Let the coffee get cold.\n\nKael Hope - Morning Light\n\n#sundaymorning #coffeetime #cozy #acousticmusic #moodmusic #novelgrooves",
+      "tiktok_title": "the cat has the right idea",
+      "yt_title": "music for a slow Sunday morning in January",
+      "yt_tags": [
+        "sunday morning",
+        "coffee music",
+        "cozy music",
+        "slow morning",
+        "january",
+        "acoustic",
+        "instrumental",
+        "kael hope",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Kael Hope"
+      ],
+      "made": "2026-12-15",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-03T19:20",
+      "planner": {
+        "tiktok_youtube": 476751280,
+        "instagram": 476751300
+      }
+    },
+    {
+      "format": "songverhaal",
+      "window": "jan",
+      "hook": "POV: you find the postcards from before the mortgage and the kids",
+      "songs": [
+        "Paul Port - Postcards (slotrefrein 107,5-130,5 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, phone-video stills, same clearly adult man (38) in navy sweater: 1) in a dusty attic opening a shoebox of old travel postcards / 2) cross-legged reading one, smiling with wet eyes / 3) at the kitchen table at night laughing over them with his wife (37)",
+      "related": "Windows Down",
+      "nr": 9,
+      "status": "gepland",
+      "a": "Paul Port - Postcards (slotrefrein 107,5-130,5 s)",
+      "b": "",
+      "file": "reels/voorraad/09-postcards-attic.mp4",
+      "label_a": "Paul Port - Postcards",
+      "cut_a": [
+        107.5,
+        130.5
+      ],
+      "caption": "A shoebox in the attic, every card bent at the corners. Turns out the best trip was the one that brought you home.\n\nPaul Port - Postcards\n\n#postcards #nostalgia #songstory #acousticpop #newmusic #novelgrooves",
+      "tiktok_title": "we used to sleep in train stations",
+      "yt_title": "POV: you find the postcards from before the mortgage and the kids",
+      "yt_tags": [
+        "postcards",
+        "nostalgia",
+        "old memories",
+        "attic",
+        "couple",
+        "acoustic pop",
+        "song story",
+        "paul port",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Paul Port"
+      ],
+      "made": "2026-12-15",
+      "yt_category": "MUSIC",
+      "note_hook": "hook aangepast: het nummer gaat over een gedeeld leven, niet over iemand die nooit terugschrijft",
+      "planned": "2027-01-11T19:20",
+      "planner": {
+        "tiktok_youtube": 476753020,
+        "instagram": 476753028
+      }
+    },
+    {
+      "nr": 10,
+      "status": "gepland",
+      "window": "4-8 jan",
+      "hook": "first day back at the office after the holidays",
+      "a": "Sadie Harlow - The Clock Out Song (slotrefrein 154,5-168,5 s)",
+      "b": "The Punchliners - Desk Dance Party (0-16,5 s, 4 dB harder)",
+      "scene": "Woman early thirties staring blankly at an overflowing inbox by a rainy office window / the whole office dancing on chairs and she joins in",
+      "related": "Funny Christmas Songs",
+      "format": "meme",
+      "songs": [
+        "Sadie Harlow - The Clock Out Song (slotrefrein 154,5-168,5 s)",
+        "The Punchliners - Desk Dance Party (0-16,5 s, 4 dB harder)"
+      ],
+      "file": "reels/voorraad/10-first-day-back-office.mp4",
+      "label_a": "Sadie Harlow - The Clock Out Song",
+      "label_b": "The Punchliners - Desk Dance Party",
+      "cut_a": [
+        154.5,
+        168.5
+      ],
+      "cut_b": [
+        0.0,
+        16.5
+      ],
+      "bpm_b": 86,
+      "caption": "Day one back. Inbox at 412, spirit at zero. Then someone found the speaker.\n\nSadie Harlow - The Clock Out Song\nThe Punchliners - Desk Dance Party\n\n#backtowork #officelife #january #relatable #officehumor #novelgrooves",
+      "tiktok_title": "the inbox can wait",
+      "yt_title": "first day back at the office after the holidays",
+      "yt_tags": [
+        "back to work",
+        "first day back",
+        "office",
+        "office humor",
+        "january",
+        "after the holidays",
+        "funny",
+        "relatable",
+        "alt country",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Sadie Harlow",
+        "The Punchliners"
+      ],
+      "made": "2026-12-15",
+      "yt_category": "COMEDY",
+      "planned": "2027-01-07T12:20",
+      "planner": {
+        "tiktok_youtube": 476752031,
+        "instagram": 476752042
+      }
+    },
+    {
+      "format": "artiest",
+      "window": "jan",
+      "hook": "meet Third Flame: a garage band that never learned to play quiet",
+      "songs": [
+        "Third Flame - Washed Away (The Hard Road, slotrefrein 117-140,75 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, phone-video stills, fictional four-piece Third Flame (men 28-35: shaved-head tattooed singer, rapper in backwards cap and flannel, long-haired guitarist, bearded drummer): 1) band portrait in a cramped garage full of amps / 2) on a tiny club stage, singer mid-jump, red lights",
+      "related": "Road Trip Rock",
+      "nr": 11,
+      "status": "gepland",
+      "a": "Third Flame - Washed Away (The Hard Road, slotrefrein 117-140,75 s)",
+      "b": "",
+      "file": "reels/voorraad/11-third-flame-garage.mp4",
+      "label_a": "Third Flame - Washed Away",
+      "cut_a": [
+        117.0,
+        140.75
+      ],
+      "caption": "Four guys, one garage, zero volume control. Third Flame is a band of characters created by Lars Curfs; the visuals were made with AI.\n\nThird Flame - Washed Away\n\n#rock #garageband #numetal #livemusic #newmusic #novelgrooves",
+      "tiktok_title": "the neighbours have stopped complaining",
+      "yt_title": "meet Third Flame: a garage band that never learned to play quiet",
+      "yt_tags": [
+        "third flame",
+        "rock",
+        "garage band",
+        "nu metal",
+        "alternative rock",
+        "live music",
+        "band",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Third Flame"
+      ],
+      "made": "2026-12-15",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-16T19:20",
+      "planner": {
+        "tiktok_youtube": 476753998,
+        "instagram": 476754007
+      }
+    },
+    {
+      "format": "drie-stemmingen",
+      "window": "jan",
+      "hook": "same winter walk, three moods. which one are you?",
+      "songs": [
+        "Third Flame - Rock 'n' Roll Can Never Die (The Hard Road, refrein 111-119,5 s)",
+        "Mira Collins - End Of Summer (slotrefrein 160-168,5 s)",
+        "Ty Montrose - Sunshine Money (slotrefrein 129-137,5 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man early thirties on the same snowy park path: 1) stomping angrily / 2) wistful by a frozen pond / 3) strutting with sunglasses",
+      "related": "Big Heart Small Town",
+      "nr": 12,
+      "status": "gepland",
+      "a": "Third Flame - Rock 'n' Roll Can Never Die (The Hard Road, refrein 111-119,5 s)",
+      "b": "",
+      "file": "reels/voorraad/12-winter-walk-three-moods.mp4",
+      "label_a": "Third Flame - Rock 'n' Roll Can Never Die",
+      "labels": [
+        "Third Flame - Rock 'n' Roll Can Never Die",
+        "Mira Collins - End Of Summer",
+        "Ty Montrose - Sunshine Money"
+      ],
+      "cuts": [
+        [
+          111.0,
+          119.5
+        ],
+        [
+          160.0,
+          168.5
+        ],
+        [
+          129.0,
+          137.5
+        ]
+      ],
+      "bpms": [
+        92,
+        80,
+        112
+      ],
+      "cut_a": [
+        111.0,
+        119.5
+      ],
+      "caption": "Same path, same snow, same guy. Three completely different walks home. Which one are you today: 1, 2 or 3?\n\nThird Flame - Rock 'n' Roll Can Never Die\nMira Collins - End Of Summer\nTy Montrose - Sunshine Money\n\n#wintermood #winterwalk #moodmusic #whichoneareyou #newmusic #novelgrooves",
+      "tiktok_title": "be honest, which one",
+      "yt_title": "same winter walk, three moods. which one are you?",
+      "yt_tags": [
+        "winter walk",
+        "winter mood",
+        "three moods",
+        "which one are you",
+        "snow",
+        "rock",
+        "pop ballad",
+        "retro soul",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Third Flame",
+        "Mira Collins",
+        "Ty Montrose"
+      ],
+      "made": "2026-12-15",
+      "yt_category": "MUSIC",
+      "note_keuze": "Mira Collins - Get Away vervangen door End Of Summer (Get Away is een uptempo dansnummer, past niet bij weemoedig)",
+      "planned": "2027-01-12T12:20",
+      "planner": {
+        "tiktok_youtube": 476753047,
+        "instagram": 476753058
+      }
+    },
+    {
+      "nr": 13,
+      "status": "gepland",
+      "window": "2-10 jan",
+      "hook": "packing away the Christmas tree, then my toddler finds the snowflakes",
+      "a": "Aron Veer - September Song (slotrefrein 163,25-176,75 s)",
+      "b": "Pippin & Plum - Little Snowflake (0-16,5 s)",
+      "scene": "Man mid thirties sadly boxing up Christmas ornaments / his toddler throws paper snowflakes and he dances with her",
+      "related": "Windows Down",
+      "format": "meme",
+      "songs": [
+        "Aron Veer - September Song (slotrefrein 163,25-176,75 s)",
+        "Pippin & Plum - Little Snowflake (0-16,5 s)"
+      ],
+      "file": "reels/voorraad/13-christmas-tree-snowflakes.mp4",
+      "label_a": "Aron Veer - September Song",
+      "label_b": "Pippin & Plum - Little Snowflake",
+      "cut_a": [
+        163.25,
+        176.75
+      ],
+      "cut_b": [
+        0.0,
+        16.5
+      ],
+      "bpm_b": 100,
+      "caption": "Boxing up the ornaments like it's a farewell tour. She had other plans for the snowflakes.\n\nAron Veer - September Song\nPippin & Plum - Little Snowflake\n\n#christmasdecorations #toddlerlife #dadlife #relatable #january #novelgrooves",
+      "tiktok_title": "the tree comes down, the vibes stay up",
+      "yt_title": "packing away the Christmas tree, then my toddler finds the snowflakes",
+      "yt_tags": [
+        "christmas tree",
+        "packing up christmas",
+        "toddler",
+        "dad and daughter",
+        "funny",
+        "relatable",
+        "january",
+        "kids song",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Aron Veer",
+        "Pippin & Plum"
+      ],
+      "made": "2026-12-16",
+      "yt_category": "COMEDY",
+      "note": "September Song is bitterzoet (zomer voorbij), geen echt somber nummer; past bij het einde van het seizoen. Beeld shot 2 260 px omlaag geschoven met wazige strook zodat de hook het gezicht niet bedekt.",
+      "planned": "2027-01-08T12:20",
+      "planner": {
+        "tiktok_youtube": 476752330,
+        "instagram": 476752343
+      }
+    },
+    {
+      "format": "sfeerscene",
+      "window": "jan",
+      "hook": "music for reading while it rains",
+      "songs": [
+        "Kael Hope - Paperback Rain (Piano For Reading, 17-44 s)"
+      ],
+      "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a reading nook with a stack of books, a lamp and rain streaking down a tall window, city lights blurred outside",
+      "related": "Late Night Library",
+      "nr": 14,
+      "status": "gepland",
+      "a": "Kael Hope - Paperback Rain (Piano For Reading, 17-44 s)",
+      "b": "",
+      "file": "reels/voorraad/14-reading-rain.mp4",
+      "label_a": "Kael Hope - Paperback Rain",
+      "cut_a": [
+        17.0,
+        44.0
+      ],
+      "caption": "Rain on the glass, tea going cold, one more chapter. Then one more.\n\nKael Hope - Paperback Rain\n\n#readingmusic #rainyday #pianomusic #cozy #moodmusic #novelgrooves",
+      "tiktok_title": "one more chapter, I promise",
+      "yt_title": "music for reading while it rains",
+      "yt_tags": [
+        "reading music",
+        "rain",
+        "piano",
+        "cozy",
+        "rainy day",
+        "instrumental",
+        "calm music",
+        "kael hope",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Kael Hope"
+      ],
+      "made": "2026-12-16",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-20T12:20",
+      "planner": {
+        "tiktok_youtube": 476754662,
+        "instagram": 476754670
+      }
+    },
+    {
+      "format": "songverhaal",
+      "window": "jan",
+      "hook": "POV: you found the paper plane they folded for you years ago",
+      "songs": [
+        "River & Ash - Paper Planes (slotrefrein 106,5-128,5 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) woman late twenties finds an old paper plane in a book / 2) unfolds it at the window, reading the handwriting / 3) folds it again and throws it from a balcony into the winter sky",
+      "related": "Campfire Songs",
+      "nr": 15,
+      "status": "gepland",
+      "a": "River & Ash - Paper Planes (slotrefrein 106,5-128,5 s)",
+      "b": "",
+      "file": "reels/voorraad/15-paper-plane-letter.mp4",
+      "label_a": "River & Ash - Paper Planes",
+      "cut_a": [
+        106.5,
+        128.5
+      ],
+      "caption": "Some letters you keep. Some you finally let fly.\n\nRiver & Ash - Paper Planes\n\n#paperplanes #lettinggo #songstory #indiefolk #newmusic #novelgrooves",
+      "tiktok_title": "some letters are meant to fly",
+      "yt_title": "POV: you found the paper plane they folded for you years ago",
+      "yt_tags": [
+        "paper planes",
+        "letting go",
+        "old letter",
+        "nostalgia",
+        "indie folk",
+        "song story",
+        "river and ash",
+        "novelgrooves"
+      ],
+      "artists": [
+        "River & Ash"
+      ],
+      "made": "2026-12-16",
+      "yt_category": "MUSIC",
+      "note": "Slotrefrein in 3 shots van 7,25/7,25/7,5 s; beeld 3 200 px omlaag geschoven voor de hook.",
+      "planned": "2027-01-16T12:20",
+      "planner": {
+        "tiktok_youtube": 476753937,
+        "instagram": 476753977
+      }
+    },
+    {
+      "nr": 16,
+      "status": "gepland",
+      "window": "jan",
+      "hook": "acting tough in the barber chair, then the barber starts harmonizing",
+      "a": "Pip Squad - Rat King (slotrefrein 123,5-137,5 s)",
+      "b": "Cole Brothers - Streetcorner Doo Wop (Barbershop Sundays, 0-17 s, 4 dB harder)",
+      "scene": "Young man mid twenties with sunglasses scowling in a vintage barber chair / the barbers sing close harmony around him with combs as microphones, he smiles",
+      "related": "Barbershop Sundays",
+      "format": "meme",
+      "songs": [
+        "Pip Squad - Rat King (slotrefrein 123,5-137,5 s)",
+        "Cole Brothers - Streetcorner Doo Wop (Barbershop Sundays, 0-17 s, 4 dB harder)"
+      ],
+      "file": "reels/voorraad/16-barber-chair-harmony.mp4",
+      "label_a": "Pip Squad - Rat King",
+      "label_b": "Cole Brothers - Streetcorner Doo Wop",
+      "cut_a": [
+        123.5,
+        137.5
+      ],
+      "cut_b": [
+        0.0,
+        17.0
+      ],
+      "bpm_b": 112,
+      "caption": "Walked in with sunglasses and a whole attitude. Walked out singing the bass part.\n\nPip Squad - Rat King\nCole Brothers - Streetcorner Doo Wop\n\n#barbershop #doowop #harmony #relatable #funny #novelgrooves",
+      "tiktok_title": "never stood a chance against three-part harmony",
+      "yt_title": "acting tough in the barber chair, then the barber starts harmonizing",
+      "yt_tags": [
+        "barbershop",
+        "barber",
+        "doo wop",
+        "close harmony",
+        "funny",
+        "relatable",
+        "hip hop",
+        "soul",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Pip Squad",
+        "Cole Brothers"
+      ],
+      "made": "2026-12-16",
+      "yt_category": "COMEDY",
+      "note": "Streetcorner Doo Wop gekozen omdat de grap om zingende kappers draait; beide beelden 280 px omlaag geschoven voor de hook.",
+      "planned": "2027-01-19T19:20",
+      "planner": {
+        "tiktok_youtube": 476754646,
+        "instagram": 476754653
+      }
+    },
+    {
+      "format": "artiest",
+      "window": "jan",
+      "hook": "meet Vesper Skyline: the soundtrack of every night drive",
+      "songs": [
+        "Vesper Skyline - Run The Night (drop)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Vesper Skyline, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) silhouette on a rooftop above a neon city / 2) behind a synth on a car hood at night",
+      "related": "Neon Night Drive",
+      "nr": 17,
+      "status": "gepland",
+      "a": "Vesper Skyline - Run The Night (laatste build plus drop 179-204,5 s)",
+      "b": "",
+      "file": "reels/voorraad/17-vesper-skyline-night-drive.mp4",
+      "label_a": "Vesper Skyline - Run The Night",
+      "cut_a": [
+        179.0,
+        204.5
+      ],
+      "bpm_a": 126,
+      "caption": "Rooftops, empty roads and a synth on the hood of the car. Vesper Skyline is a character created by Lars Curfs; the visuals were made with AI.\n\nVesper Skyline - Run The Night\n\n#edm #nightdrive #synth #melodicedm #newmusic #novelgrooves",
+      "tiktok_title": "his studio has wheels and a full tank",
+      "yt_title": "meet Vesper Skyline: the soundtrack of every night drive",
+      "yt_tags": [
+        "vesper skyline",
+        "edm",
+        "melodic edm",
+        "night drive",
+        "synth",
+        "neon city",
+        "artist",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Vesper Skyline"
+      ],
+      "made": "2026-12-17",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-15T12:20",
+      "planner": {
+        "tiktok_youtube": 476753562,
+        "instagram": 476753578
+      }
+    },
+    {
+      "format": "drie-stemmingen",
+      "window": "jan, vrijdag",
+      "hook": "same Friday night, three moods. which one are you?",
+      "songs": [
+        "Vesper Skyline - Afterglow (laatste drop 143-151,5 s)",
+        "Keela James - Cozy Season (slotrefrein 120-128,5 s)",
+        "Jules & The Groove - Boombox (Block Party, laatste hook 120,25-128,75 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman early thirties in the same living room on Friday night: 1) getting ready under neon light / 2) on the sofa in a blanket with candles / 3) dancing with friends",
+      "related": "Soul and Funk Evening",
+      "nr": 18,
+      "status": "gepland",
+      "a": "Vesper Skyline - Afterglow",
+      "b": "",
+      "file": "reels/voorraad/18-friday-three-moods.mp4",
+      "label_a": "Vesper Skyline - Afterglow",
+      "labels": [
+        "Vesper Skyline - Afterglow",
+        "Keela James - Cozy Season",
+        "Jules & The Groove - Boombox"
+      ],
+      "cuts": [
+        [
+          143.0,
+          151.5
+        ],
+        [
+          120.0,
+          128.5
+        ],
+        [
+          120.25,
+          128.75
+        ]
+      ],
+      "bpms": [
+        124,
+        88,
+        98
+      ],
+      "cut_a": [
+        143.0,
+        151.5
+      ],
+      "caption": "Same living room, same Friday, three very different plans. Be honest: 1, 2 or 3?\n\nVesper Skyline - Afterglow\nKeela James - Cozy Season\nJules & The Groove - Boombox\n\n#fridaynight #fridaymood #moodmusic #whichoneareyou #newmusic #novelgrooves",
+      "tiktok_title": "1, 2 or 3, no lying",
+      "yt_title": "same Friday night, three moods. which one are you?",
+      "yt_tags": [
+        "friday night",
+        "friday mood",
+        "weekend",
+        "three moods",
+        "which one are you",
+        "dance pop",
+        "r&b",
+        "hip hop",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Vesper Skyline",
+        "Keela James",
+        "Jules & The Groove"
+      ],
+      "made": "2026-12-17",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-08T19:20",
+      "planner": {
+        "tiktok_youtube": 476752364,
+        "instagram": 476752376
+      }
+    },
+    {
+      "nr": 19,
+      "status": "gepland",
+      "window": "jan",
+      "hook": "crying over my ex, then the group chat finds out",
+      "a": "Keela James - 2 AM Call",
+      "b": "The Punchliners - Group Chat Drama",
+      "scene": "Woman late twenties crying on the sofa with ice cream / three friends burst in with pizza and phones, dancing",
+      "related": "Late Night R&B",
+      "format": "meme",
+      "songs": [
+        "Keela James - 2 AM Call",
+        "The Punchliners - Group Chat Drama"
+      ],
+      "file": "reels/voorraad/19-2am-group-chat.mp4",
+      "note": "You Stayed bleek een warm liefdesliedje; vervangen door 2 AM Call (Late Night R&B), over een ex die om 2 uur belt.",
+      "label_a": "Keela James - 2 AM Call",
+      "label_b": "The Punchliners - Group Chat Drama",
+      "cut_a": [
+        104.0,
+        117.25
+      ],
+      "cut_b": [
+        0.0,
+        16.5
+      ],
+      "bpm_b": 124,
+      "caption": "Some heartbreaks need a slow jam. Others need three friends, two pizzas and zero boundaries.\n\nKeela James - 2 AM Call\nThe Punchliners - Group Chat Drama\n\n#breakup #groupchat #besties #relatable #funny #novelgrooves",
+      "tiktok_title": "who told them",
+      "yt_title": "crying over my ex, then the group chat finds out",
+      "yt_tags": [
+        "breakup",
+        "ex",
+        "group chat",
+        "best friends",
+        "funny",
+        "relatable",
+        "r&b",
+        "comedy song",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Keela James",
+        "The Punchliners"
+      ],
+      "made": "2026-12-17",
+      "yt_category": "COMEDY",
+      "planned": "2027-01-15T19:20",
+      "planner": {
+        "tiktok_youtube": 476753863,
+        "instagram": 476753896
+      }
+    },
+    {
+      "format": "sfeerscene",
+      "window": "jan, werkdag",
+      "hook": "music for the last quiet hour before everyone wakes up",
+      "songs": [
+        "Kael Hope - First Coffee (Deep Focus, Vol. 4 Morning Desk, 55-80 s)"
+      ],
+      "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a tidy desk by a window at blue hour, notebook, tea, the first light over snowy rooftops",
+      "related": "Morning Desk",
+      "nr": 20,
+      "status": "gepland",
+      "a": "Kael Hope - First Coffee (Deep Focus, Vol. 4 Morning Desk, 55-80 s)",
+      "b": "",
+      "file": "reels/voorraad/20-morning-desk.mp4",
+      "label_a": "Kael Hope - First Coffee",
+      "cut_a": [
+        55.0,
+        80.0
+      ],
+      "caption": "Tea still steaming, rooftops still white, nobody else awake yet. This hour is yours.\n\nKael Hope - First Coffee\n\n#morningroutine #lofipiano #focusmusic #calmmusic #studymusic #novelgrooves",
+      "tiktok_title": "the only quiet hour of the day",
+      "yt_title": "music for the last quiet hour before everyone wakes up",
+      "yt_tags": [
+        "morning music",
+        "lofi piano",
+        "focus music",
+        "study music",
+        "calm piano",
+        "morning desk",
+        "kael hope",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Kael Hope"
+      ],
+      "made": "2026-12-17",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-07T19:20",
+      "planner": {
+        "tiktok_youtube": 476752062,
+        "instagram": 476752072
+      }
+    },
+    {
+      "format": "songverhaal",
+      "window": "jan",
+      "hook": "POV: they left their scarf at your place and never came back for it",
+      "songs": [
+        "Jules & The Groove - The Blue Scarf (refrein)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man mid thirties notices a blue scarf on a coat hook / 2) holds it, sitting on the edge of the bed / 3) wears it walking through a snowy city street",
+      "related": "Soul and Funk Evening",
+      "nr": 21,
+      "status": "gepland",
+      "a": "Jules & The Groove - The Blue Scarf",
+      "b": "",
+      "file": "reels/voorraad/21-blue-scarf.mp4",
+      "label_a": "Jules & The Groove - The Blue Scarf",
+      "cut_a": [
+        181.0,
+        207.25
+      ],
+      "cuts": [
+        [
+          181.0,
+          189.75
+        ],
+        [
+          189.75,
+          198.5
+        ],
+        [
+          198.5,
+          207.25
+        ]
+      ],
+      "caption": "Some things stay behind long after the person does. You keep them anyway.\n\nJules & The Groove - The Blue Scarf\n\n#songstory #soulmusic #nostalgia #winter #newmusic #novelgrooves",
+      "tiktok_title": "still have it, still wear it",
+      "yt_title": "POV: they left their scarf at your place and never came back for it",
+      "yt_tags": [
+        "song story",
+        "soul hip hop",
+        "nostalgia",
+        "winter",
+        "blue scarf",
+        "jules and the groove",
+        "jazzy soul",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Jules & The Groove"
+      ],
+      "made": "2026-12-17",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-14T19:20",
+      "planner": {
+        "tiktok_youtube": 476753517,
+        "instagram": 476753543
+      }
+    },
+    {
+      "nr": 22,
+      "status": "gepland",
+      "window": "4-8 jan",
+      "hook": "last day of the holidays vs. the first school run",
+      "a": "Third Flame - Blackout",
+      "b": "Owen Hartley - First Day Back",
+      "scene": "Dad mid thirties in a band shirt slumped on the sofa with a game controller / at the school gate with two kids in backpacks, cheering",
+      "related": "Day In My Life",
+      "format": "meme",
+      "songs": [
+        "Third Flame - Blackout",
+        "Owen Hartley - First Day Back"
+      ],
+      "file": "reels/voorraad/22-last-day-holidays-school-run.mp4",
+      "label_a": "Third Flame - Blackout",
+      "label_b": "Owen Hartley - First Day Back",
+      "cut_a": [
+        88.75,
+        102.5
+      ],
+      "cut_b": [
+        0.0,
+        15.5
+      ],
+      "bpm_b": 124,
+      "note": "A gekozen: Blackout (The Hard Road), \"life is in a standstill, when I'm home I can't sit still\"; Washed Away en Rock n Roll zijn al gebruikt.",
+      "caption": "Two weeks of couch, snacks and boss fights. Then the alarm goes off and somebody has never been happier.\n\nThird Flame - Blackout\nOwen Hartley - First Day Back\n\n#backtoschool #parentlife #dadlife #relatable #funny #novelgrooves",
+      "tiktok_title": "the house is quiet again",
+      "yt_title": "last day of the holidays vs. the first school run",
+      "yt_tags": [
+        "back to school",
+        "school run",
+        "dad life",
+        "parenting",
+        "holidays over",
+        "funny",
+        "relatable",
+        "nu metal",
+        "pop rock",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Third Flame",
+        "Owen Hartley"
+      ],
+      "made": "2026-12-17",
+      "yt_category": "COMEDY",
+      "planned": "2027-01-04T12:20",
+      "planner": {
+        "tiktok_youtube": 476751329,
+        "instagram": 476751615
+      }
+    },
+    {
+      "format": "artiest",
+      "window": "jan, werkdag",
+      "hook": "meet Keela James: she writes the songs she needed to hear",
+      "songs": [
+        "Keela James - Boss Woman (slotrefrein 119-143,75 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Keela James, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) portrait at a vanity mirror with warm bulbs / 2) singing into a vintage microphone in a dim lounge",
+      "related": "Late Night R&B",
+      "nr": 23,
+      "status": "gepland",
+      "a": "Keela James - Boss Woman",
+      "b": "",
+      "file": "reels/voorraad/23-keela-james-boss-woman.mp4",
+      "label_a": "Keela James - Boss Woman",
+      "cut_a": [
+        119.0,
+        143.75
+      ],
+      "cuts": [
+        [
+          119.0,
+          131.5
+        ],
+        [
+          131.5,
+          143.75
+        ]
+      ],
+      "caption": "Keela James writes soul for the nights you need reminding who you are. A character created by Lars Curfs, sung with the help of AI.\n\nKeela James - Boss Woman\n\n#rnb #soulmusic #bosswoman #selfworth #newmusic #novelgrooves",
+      "tiktok_title": "this one is for you",
+      "yt_title": "meet Keela James: she writes the songs she needed to hear",
+      "yt_tags": [
+        "keela james",
+        "boss woman",
+        "r&b",
+        "soul",
+        "self worth",
+        "empowerment",
+        "new music",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Keela James"
+      ],
+      "made": "2026-12-17",
+      "yt_category": "MUSIC",
+      "note": "Geen aparte photo brief voor Keela James gevonden; look zelf bepaald: vrouw van 30, krullen in hoge puff, gouden hoepels, smaragdgroene satijnen blouse.",
+      "planned": "2027-01-04T19:20",
+      "planner": {
+        "tiktok_youtube": 476751645,
+        "instagram": 476751655
+      }
+    },
+    {
+      "format": "drie-stemmingen",
+      "window": "jan",
+      "hook": "same car ride, three moods. which one are you?",
+      "songs": [
+        "Aron Veer - Golden Hour Drive",
+        "Pip Squad - Level Up",
+        "Chi Rho Syndicate - Rebuilt Inside"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man late twenties behind the wheel of the same car: 1) dreamy at sunset / 2) rapping along / 3) hands raised at a red light",
+      "related": "Windows Down",
+      "nr": 24,
+      "status": "gepland",
+      "a": "Aron Veer - Golden Hour Drive",
+      "b": "",
+      "file": "reels/voorraad/24-car-ride-three-moods.mp4",
+      "label_a": "Aron Veer - Golden Hour Drive",
+      "labels": [
+        "Aron Veer - Golden Hour Drive",
+        "Pip Squad - Level Up",
+        "Chi Rho Syndicate - Rebuilt Inside"
+      ],
+      "cuts": [
+        [
+          112.0,
+          120.5
+        ],
+        [
+          120.0,
+          128.5
+        ],
+        [
+          158.0,
+          166.5
+        ]
+      ],
+      "bpms": [
+        110,
+        108,
+        88
+      ],
+      "cut_a": [
+        112.0,
+        120.5
+      ],
+      "caption": "Same car, same driver, three completely different drives. Be honest: 1, 2 or 3?\n\nAron Veer - Golden Hour Drive\nPip Squad - Level Up\nChi Rho Syndicate - Rebuilt Inside\n\n#cardrive #roadtrip #moodmusic #whichoneareyou #newmusic #novelgrooves",
+      "tiktok_title": "1, 2 or 3, we all know",
+      "yt_title": "same car ride, three moods. which one are you?",
+      "yt_tags": [
+        "car ride",
+        "driving music",
+        "road trip",
+        "three moods",
+        "which one are you",
+        "alternative pop",
+        "christian rap",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Aron Veer",
+        "Pip Squad",
+        "Chi Rho Syndicate"
+      ],
+      "made": "2026-12-17",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-22T19:20",
+      "planner": {
+        "tiktok_youtube": 476755162,
+        "instagram": 476755184
+      }
+    },
+    {
+      "nr": 25,
+      "status": "gepland",
+      "window": "18 jan",
+      "hook": "Blue Monday at the gym, then the worship guys take the aux",
+      "a": "Aron Veer - January Light",
+      "b": "Chi Rho Syndicate - Lift Him High",
+      "scene": "Man mid thirties sitting slumped on a gym bench in grey January light / three gym guys in matching hoodies lift with joy and he spots them, smiling",
+      "related": "Gym Worship",
+      "format": "meme",
+      "songs": [
+        "Aron Veer - January Light",
+        "Chi Rho Syndicate - Lift Him High"
+      ],
+      "file": "reels/voorraad/25-blue-monday-gym-worship.mp4",
+      "label_a": "Aron Veer - January Light",
+      "label_b": "Chi Rho Syndicate - Lift Him High",
+      "cut_a": [
+        121.0,
+        134.0
+      ],
+      "cut_b": [
+        0.0,
+        15.5
+      ],
+      "bpm_b": 140,
+      "caption": "The grey Monday energy was going strong. Then the hoodie squad started their warm-up worship set.\n\nAron Veer - January Light\nChi Rho Syndicate - Lift Him High\n\n#bluemonday #gymhumor #gymlife #christianhiphop #mondaymood #novelgrooves",
+      "tiktok_title": "they lift him high, I lift nothing",
+      "yt_title": "Blue Monday at the gym, then the worship guys take the aux",
+      "yt_tags": [
+        "blue monday",
+        "gym humor",
+        "gym meme",
+        "christian hip hop",
+        "workout music",
+        "january",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Aron Veer",
+        "Chi Rho Syndicate"
+      ],
+      "made": "2026-12-18",
+      "yt_category": "COMEDY",
+      "note_made": "River & Ash - Little Things vervangen door Aron Veer - January Light (Little Things is een liefdesliedje)",
+      "planned": "2027-01-18T12:20",
+      "planner": {
+        "tiktok_youtube": 476754306,
+        "instagram": 476754317
+      }
+    },
+    {
+      "format": "sfeerscene",
+      "window": "jan",
+      "hook": "music for a night train through the snow",
+      "songs": [
+        "Kael Hope - Night Train"
+      ],
+      "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: view from a train window at night, snowy fields and a lit village passing, reflection of a reading lamp in the glass",
+      "related": "Night Train",
+      "nr": 26,
+      "status": "gepland",
+      "a": "Kael Hope - Night Train",
+      "b": "",
+      "file": "reels/voorraad/26-night-train-snow.mp4",
+      "label_a": "Kael Hope - Night Train",
+      "cut_a": [
+        132.0,
+        157.0
+      ],
+      "caption": "Lamp on, tea going cold, the snow doing all the work outside.\n\nKael Hope - Night Train\n\n#nighttrain #ambientmusic #cozymusic #winternight #instrumental #novelgrooves",
+      "tiktok_title": "the window seat was worth it",
+      "yt_title": "music for a night train through the snow",
+      "yt_tags": [
+        "night train",
+        "ambient music",
+        "cozy music",
+        "winter night",
+        "instrumental",
+        "snow",
+        "relaxing music",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Kael Hope"
+      ],
+      "made": "2026-12-18",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-23T12:20",
+      "planner": {
+        "tiktok_youtube": 476755196,
+        "instagram": 476755203
+      }
+    },
+    {
+      "format": "songverhaal",
+      "window": "jan",
+      "hook": "POV: the first day it doesn't hurt anymore",
+      "songs": [
+        "Aron Veer - Spring Again"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) woman late twenties staring at grey sky from bed / 2) opening the curtains to sudden sunlight / 3) cycling along a canal with her face in the sun",
+      "related": "Windows Down",
+      "nr": 27,
+      "status": "gepland",
+      "a": "Aron Veer - Spring Again",
+      "b": "",
+      "file": "reels/voorraad/27-spring-again-first-day.mp4",
+      "label_a": "Aron Veer - Spring Again",
+      "cut_a": [
+        151.5,
+        177.5
+      ],
+      "cuts": [
+        [
+          151.5,
+          160.25
+        ],
+        [
+          160.25,
+          169.0
+        ],
+        [
+          169.0,
+          177.5
+        ]
+      ],
+      "caption": "Nothing big happened. The curtains just opened a bit easier today.\n\nAron Veer - Spring Again\n\n#songstory #springvibes #healing #newmusic #indiepop #novelgrooves",
+      "tiktok_title": "and the bike ride sealed it",
+      "yt_title": "POV: the first day it doesn't hurt anymore",
+      "yt_tags": [
+        "song story",
+        "spring",
+        "healing",
+        "moving on",
+        "feel good music",
+        "alternative pop",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Aron Veer"
+      ],
+      "made": "2026-12-18",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-20T19:20",
+      "planner": {
+        "tiktok_youtube": 476754850,
+        "instagram": 476754861
+      }
+    },
+    {
+      "nr": 28,
+      "status": "gepland",
+      "window": "1-10 jan",
+      "hook": "writing down everything that went wrong, then my roommate's new-me era",
+      "a": "SRHZ - The Shorter List",
+      "b": "Owen Hartley - Fresh Start",
+      "scene": "Woman late twenties writing a long gloomy list in a notebook / her roommate in workout gear with sticky notes of goals drags her up to dance",
+      "related": "Day In My Life",
+      "format": "meme",
+      "songs": [
+        "SRHZ - The Shorter List",
+        "Owen Hartley - Fresh Start"
+      ],
+      "file": "reels/voorraad/28-gloomy-list-roommate.mp4",
+      "label_a": "SRHZ - The Shorter List",
+      "label_b": "Owen Hartley - Fresh Start",
+      "cut_a": [
+        170.0,
+        183.0
+      ],
+      "cut_b": [
+        0.0,
+        17.0
+      ],
+      "bpm_b": 112,
+      "caption": "Page three of last year's damage report. She had other plans for my afternoon.\n\nSRHZ - The Shorter List\nOwen Hartley - Fresh Start\n\n#newyearnewme #roommates #newyearsresolution #relatable #january #novelgrooves",
+      "tiktok_title": "she brought sticky notes. so many sticky notes",
+      "yt_title": "writing down everything that went wrong, then my roommate's new-me era",
+      "yt_tags": [
+        "new year new me",
+        "roommates",
+        "new years resolution",
+        "relatable",
+        "january",
+        "funny",
+        "novelgrooves"
+      ],
+      "artists": [
+        "SRHZ",
+        "Owen Hartley"
+      ],
+      "made": "2026-12-18",
+      "yt_category": "COMEDY",
+      "planned": "2027-01-02T12:20",
+      "planner": {
+        "tiktok_youtube": 476750956,
+        "instagram": 476750968
+      }
+    },
+    {
+      "format": "artiest",
+      "window": "jan",
+      "hook": "meet Nachtspraak: Dutch drill about the things nobody says out loud",
+      "songs": [
+        "Nachtspraak - Repelsteeltje (Duistere Sprookjes, slotrefrein 125-149 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Nachtspraak, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) masked portrait under a streetlight in a Dutch canal street at night / 2) on a bridge looking over dark water",
+      "related": "Een Jaar In Nederland",
+      "nr": 29,
+      "status": "gepland",
+      "a": "Nachtspraak - Repelsteeltje (Duistere Sprookjes, slotrefrein 125-149 s)",
+      "b": "",
+      "file": "reels/voorraad/29-nachtspraak-canal-night.mp4",
+      "label_a": "Nachtspraak - Repelsteeltje",
+      "cut_a": [
+        125.0,
+        149.0
+      ],
+      "caption": "A hood, a streetlight and a canal that keeps every secret. Nachtspraak is a character created by Lars Curfs; the visuals were made with AI.\n\nNachtspraak - Repelsteeltje\n\n#dutchdrill #drill #darkfairytale #nightwalk #newmusic #novelgrooves",
+      "tiktok_title": "some names are better left unsaid",
+      "yt_title": "meet Nachtspraak: Dutch drill about the things nobody says out loud",
+      "yt_tags": [
+        "nachtspraak",
+        "dutch drill",
+        "drill",
+        "dark fairy tale",
+        "rumpelstiltskin",
+        "night",
+        "canal",
+        "artist",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Nachtspraak"
+      ],
+      "made": "2026-12-18",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-06T19:20",
+      "planner": {
+        "tiktok_youtube": 476751733,
+        "instagram": 476752015
+      }
+    },
+    {
+      "format": "drie-stemmingen",
+      "window": "jan, zondag",
+      "hook": "same rainy Sunday, three moods. which one are you?",
+      "songs": [
+        "Lullwick - Rain For Sleeping (164-172,5 s)",
+        "Sadie Harlow - Lake House (slotrefrein 129,5-138 s)",
+        "Cole Brothers - Barbershop Sundays (refrein 38,5-47 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman mid thirties by the same rainy window: 1) asleep under a blanket / 2) looking at old photos / 3) singing into a wooden spoon",
+      "related": "Barbershop Sundays",
+      "nr": 30,
+      "status": "gepland",
+      "a": "Lullwick - Rain For Sleeping",
+      "b": "",
+      "file": "reels/voorraad/30-rainy-sunday-three-moods.mp4",
+      "label_a": "Lullwick - Rain For Sleeping",
+      "labels": [
+        "Lullwick - Rain For Sleeping",
+        "Sadie Harlow - Lake House",
+        "Cole Brothers - Barbershop Sundays"
+      ],
+      "cuts": [
+        [
+          164.0,
+          172.5
+        ],
+        [
+          129.5,
+          138.0
+        ],
+        [
+          38.5,
+          47.0
+        ]
+      ],
+      "bpms": [
+        50,
+        84,
+        100
+      ],
+      "cut_a": [
+        164.0,
+        172.5
+      ],
+      "caption": "Same window, same rain, three ways to spend a Sunday. Which one is yours: 1, 2 or 3?\n\nLullwick - Rain For Sleeping\nSadie Harlow - Lake House\nCole Brothers - Barbershop Sundays\n\n#rainysunday #sundaymood #moodmusic #whichoneareyou #newmusic #novelgrooves",
+      "tiktok_title": "1, 2 or 3, rainy Sunday edition",
+      "yt_title": "same rainy Sunday, three moods. which one are you?",
+      "yt_tags": [
+        "rainy sunday",
+        "sunday mood",
+        "rain sounds",
+        "three moods",
+        "which one are you",
+        "alt country",
+        "vintage soul",
+        "sleep music",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Lullwick",
+        "Sadie Harlow",
+        "Cole Brothers"
+      ],
+      "made": "2026-12-18",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-03T12:20",
+      "planner": {
+        "tiktok_youtube": 476751259,
+        "instagram": 476751271
+      }
+    },
+    {
+      "nr": 31,
+      "status": "gepland",
+      "window": "20 jan-1 feb",
+      "hook": "leg day in January, then my girlfriends drag me to Galentine's",
+      "a": "Cardinal Lowend - I Held The Whole Thing Up (Without an Apology, laatste drop 201,25-214,75 s)",
+      "b": "Mira Collins - Galentine's (0-16 s, 4 dB harder)",
+      "scene": "Woman late twenties grimly deadlifting / in a pink-decorated living room with friends toasting and dancing",
+      "related": "Love Songs for Valentine's Day",
+      "format": "meme",
+      "songs": [
+        "Cardinal Lowend - I Held The Whole Thing Up (Without an Apology, laatste drop 201,25-214,75 s)",
+        "Mira Collins - Galentine's (0-16 s, 4 dB harder)"
+      ],
+      "file": "reels/voorraad/31-leg-day-galentines.mp4",
+      "label_a": "Cardinal Lowend - I Held The Whole Thing Up",
+      "label_b": "Mira Collins - Galentine's",
+      "cut_a": [
+        201.25,
+        214.75
+      ],
+      "cut_b": [
+        0.0,
+        16.0
+      ],
+      "bpm_b": 108,
+      "caption": "Personal record at 6pm, pink balloons at 9. Balance.\n\nCardinal Lowend - I Held The Whole Thing Up\nMira Collins - Galentine's\n\n#galentinesday #legday #gymhumor #besties #relatable #novelgrooves",
+      "tiktok_title": "the girls always win",
+      "yt_title": "leg day in January, then my girlfriends drag me to Galentine's",
+      "yt_tags": [
+        "galentines day",
+        "leg day",
+        "gym humor",
+        "funny",
+        "relatable",
+        "best friends",
+        "drum and bass",
+        "pop",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Cardinal Lowend",
+        "Mira Collins"
+      ],
+      "made": "2026-12-18",
+      "yt_category": "COMEDY",
+      "planned": "2027-01-21T12:20",
+      "planner": {
+        "tiktok_youtube": 476754883,
+        "instagram": 476754893
+      }
+    },
+    {
+      "format": "sfeerscene",
+      "window": "jan",
+      "hook": "music for a rainy evening in an old town",
+      "songs": [
+        "Lullwick - Night Drizzle (Rain & Piano, 70-95 s)"
+      ],
+      "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a narrow cobblestone street in the rain at dusk, glowing shop windows, an umbrella left by a door",
+      "related": "Rainy Evening in an Old Town",
+      "nr": 32,
+      "status": "gepland",
+      "a": "Lullwick - Night Drizzle (Rain & Piano, 70-95 s)",
+      "b": "",
+      "file": "reels/voorraad/32-rainy-old-town.mp4",
+      "label_a": "Lullwick - Night Drizzle",
+      "cut_a": [
+        70.0,
+        95.0
+      ],
+      "caption": "Wet cobblestones, warm windows, an umbrella somebody forgot. Stay a little longer.\n\nLullwick - Night Drizzle\n\n#rainyevening #rainsounds #calmpiano #sleepmusic #moodmusic #novelgrooves",
+      "tiktok_title": "the shops are closing, the rain is not",
+      "yt_title": "music for a rainy evening in an old town",
+      "yt_tags": [
+        "rainy evening",
+        "rain sounds",
+        "calm piano",
+        "sleep music",
+        "relaxing music",
+        "old town",
+        "cozy",
+        "lullwick",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Lullwick"
+      ],
+      "made": "2026-12-18",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-09T12:20",
+      "planner": {
+        "tiktok_youtube": 476752399,
+        "instagram": 476752416
+      }
+    },
+    {
+      "format": "songverhaal",
+      "window": "jan",
+      "hook": "POV: waiting for the call that changes everything",
+      "songs": [
+        "Ty Montrose - Good News Coming (refrein)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man early thirties pacing in a small kitchen holding his phone / 2) answering, frozen / 3) dancing in the kitchen, arms up",
+      "related": "Big Heart Small Town",
+      "nr": 33,
+      "status": "gepland",
+      "a": "Ty Montrose - Good News Coming",
+      "b": "",
+      "file": "reels/voorraad/33-good-news-call.mp4",
+      "label_a": "Ty Montrose - Good News Coming",
+      "cut_a": [
+        141.75,
+        167.75
+      ],
+      "cuts": [
+        [
+          141.75,
+          150.5
+        ],
+        [
+          150.5,
+          159.25
+        ],
+        [
+          159.25,
+          167.75
+        ]
+      ],
+      "caption": "Rent late, phone in hand, pacing the same three tiles of kitchen floor. Then it rings.\n\nTy Montrose - Good News Coming\n\n#songstory #goodnews #soulmusic #feelgood #newmusic #novelgrooves",
+      "tiktok_title": "the kitchen dance says it all",
+      "yt_title": "POV: waiting for the call that changes everything",
+      "yt_tags": [
+        "song story",
+        "good news",
+        "retro soul",
+        "feel good music",
+        "waiting for the call",
+        "new music",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Ty Montrose"
+      ],
+      "made": "2026-12-18",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-19T12:20",
+      "planner": {
+        "tiktok_youtube": 476754620,
+        "instagram": 476754632
+      }
+    },
+    {
+      "nr": 34,
+      "status": "gepland",
+      "window": "jan",
+      "hook": "acting like a pro on my first day snowboarding",
+      "a": "Pip Squad - War Cry (BLOODLINE ANTHEM)",
+      "b": "The Punchliners - Rookie of the Year",
+      "scene": "Man late twenties in snowboard gear posing confidently at the top of a slope / sitting in the snow tangled in the board, laughing",
+      "related": "Funny Christmas Songs",
+      "format": "meme",
+      "songs": [
+        "Pip Squad - War Cry (BLOODLINE ANTHEM, laatste refrein 186,5-199,75 s)",
+        "The Punchliners - Rookie of the Year (0-16,5 s)"
+      ],
+      "file": "reels/voorraad/34-first-day-snowboarding.mp4",
+      "label_a": "Pip Squad - War Cry",
+      "label_b": "The Punchliners - Rookie of the Year",
+      "cut_a": [
+        186.5,
+        199.75
+      ],
+      "cut_b": [
+        0.0,
+        16.5
+      ],
+      "bpm_b": 80.75,
+      "caption": "Bought the full outfit. Skipped the lesson.\n\nPip Squad - War Cry\nThe Punchliners - Rookie of the Year\n\n#snowboarding #skitrip #wintersports #funny #relatable #novelgrooves",
+      "tiktok_title": "the outfit was ready, I was not",
+      "yt_title": "acting like a pro on my first day snowboarding",
+      "yt_tags": [
+        "snowboarding",
+        "first time snowboarding",
+        "ski trip",
+        "winter sports",
+        "funny",
+        "relatable",
+        "hip hop",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Pip Squad",
+        "The Punchliners"
+      ],
+      "made": "2026-12-18",
+      "yt_category": "COMEDY",
+      "planned": "2027-01-12T19:20",
+      "planner": {
+        "tiktok_youtube": 476753076,
+        "instagram": 476753091
+      }
+    },
+    {
+      "format": "artiest",
+      "window": "jan",
+      "hook": "meet Pip Squad: four friends who think every day is a boss level",
+      "songs": [
+        "Pip Squad - Kingdom Out The Mud (Rat King, slotrefrein 128,5-151,5 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Pip Squad, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) the crew posing on a playground climbing frame at dusk / 2) mid-dance in a parking garage",
+      "related": "Latin Hip Hop Mix",
+      "nr": 35,
+      "status": "gepland",
+      "a": "Pip Squad - Kingdom Out The Mud (Rat King)",
+      "b": "",
+      "file": "reels/voorraad/35-meet-pip-squad.mp4",
+      "label_a": "Pip Squad - Kingdom Out The Mud",
+      "cut_a": [
+        128.5,
+        151.5
+      ],
+      "cuts": [
+        [
+          128.5,
+          140.0
+        ],
+        [
+          140.0,
+          151.5
+        ]
+      ],
+      "caption": "Pip Squad treat a playground at dusk like the final level and a parking garage like a stage. A crew created by Lars Curfs, with vocals made with the help of AI.\n\nPip Squad - Kingdom Out The Mud\n\n#hiphop #rap #hiphopcrew #newmusic #rapmusic #novelgrooves",
+      "tiktok_title": "the crew has entered the chat",
+      "yt_title": "meet Pip Squad: four friends who think every day is a boss level",
+      "yt_tags": [
+        "pip squad",
+        "kingdom out the mud",
+        "hip hop",
+        "rap",
+        "hip hop crew",
+        "new music",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Pip Squad"
+      ],
+      "made": "2026-12-18",
+      "yt_category": "MUSIC",
+      "note": "Rat King zelf al gebruikt in item 16; Boss Up valt af (expliciete coupletten), dus Kingdom Out The Mud (schoon refrein, slotrefrein 128,5-151,5 s). Geen photo brief voor Pip Squad: look zelf bepaald (rode puffer met bucket hat, vlechten met groen trainingspak, buzz cut met ronde bril en gele hoodie, krullende high-top met spijkerjack).",
+      "planned": "2027-01-02T19:20",
+      "planner": {
+        "tiktok_youtube": 476750983,
+        "instagram": 476751229
+      }
+    },
+    {
+      "format": "drie-stemmingen",
+      "window": "jan",
+      "hook": "same kitchen, three moods. which one are you?",
+      "songs": [
+        "Jules & The Groove - Sunday Strut (laatste hook 142-150,5 s)",
+        "Zuko Mavi - Sunday In Soweto (refrein 52-60,5 s)",
+        "Cardinal Lowend - COOKIE (104-112,5 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man early thirties cooking in the same kitchen: 1) smooth chef moves / 2) dancing with a pan / 3) chaos with flour everywhere",
+      "related": "Soul and Funk Evening",
+      "nr": 36,
+      "status": "gepland",
+      "a": "Jules & The Groove - Sunday Strut",
+      "b": "",
+      "file": "reels/voorraad/36-sunday-kitchen-three-moods.mp4",
+      "label_a": "Jules & The Groove - Sunday Strut",
+      "labels": [
+        "Jules & The Groove - Sunday Strut",
+        "Zuko Mavi - Sunday In Soweto",
+        "Cardinal Lowend - COOKIE"
+      ],
+      "cuts": [
+        [
+          142.0,
+          150.5
+        ],
+        [
+          52.0,
+          60.5
+        ],
+        [
+          104.0,
+          112.5
+        ]
+      ],
+      "bpms": [
+        94,
+        112,
+        76
+      ],
+      "cut_a": [
+        142.0,
+        150.5
+      ],
+      "caption": "Same apron, same pan, three ways a Sunday lunch can go. Which one are you: 1, 2 or 3?\n\nJules & The Groove - Sunday Strut\nZuko Mavi - Sunday In Soweto\nCardinal Lowend - COOKIE\n\n#sundaycooking #kitchenvibes #moodmusic #whichoneareyou #newmusic #novelgrooves",
+      "tiktok_title": "1, 2 or 3, Sunday kitchen edition",
+      "yt_title": "same kitchen, three moods. which one are you?",
+      "yt_tags": [
+        "sunday cooking",
+        "kitchen vibes",
+        "three moods",
+        "which one are you",
+        "neo soul",
+        "amapiano",
+        "drum and bass",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Jules & The Groove",
+        "Zuko Mavi",
+        "Cardinal Lowend"
+      ],
+      "made": "2026-12-18",
+      "yt_category": "MUSIC",
+      "planned": "2027-01-25T19:20",
+      "planner": {
+        "tiktok_youtube": 476755413,
+        "instagram": 476755416
+      }
+    },
+    {
+      "nr": 37,
+      "status": "gepland",
+      "window": "jan",
+      "hook": "scraping ice off my car at 7am, then the neighbor kids get a snow day",
+      "a": "Cardinal Lowend - The Storm Won't Take Me",
+      "b": "Owen Hartley - Snow Day",
+      "scene": "Man early thirties scraping a frozen windshield in the dark / the neighbor kids pelt him with snowballs, he joins the snowball fight",
+      "related": "Day In My Life",
+      "format": "meme",
+      "songs": [
+        "Cardinal Lowend - The Storm Won't Take Me",
+        "Owen Hartley - Snow Day"
+      ],
+      "file": "reels/voorraad/37-ice-scraper-snow-day.mp4",
+      "label_a": "Cardinal Lowend - The Storm Won't Take Me",
+      "label_b": "Owen Hartley - Snow Day",
+      "cut_a": [
+        140.5,
+        154.0
+      ],
+      "cut_b": [
+        0.0,
+        16.5
+      ],
+      "bpm_b": 112,
+      "caption": "Fifteen minutes of war with a frozen windshield. Lost it to two kids in snowsuits in about four seconds.\n\nCardinal Lowend - The Storm Won't Take Me\nOwen Hartley - Snow Day\n\n#snowday #wintermorning #funnyreels #relatable #newmusic #novelgrooves",
+      "tiktok_title": "the windshield can wait",
+      "yt_title": "scraping ice off my car at 7am, then the neighbor kids get a snow day",
+      "yt_tags": [
+        "snow day",
+        "winter morning",
+        "ice scraper",
+        "snowball fight",
+        "funny",
+        "drum and bass",
+        "acoustic pop",
+        "Cardinal Lowend",
+        "Owen Hartley",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Cardinal Lowend",
+        "Owen Hartley"
+      ],
+      "yt_category": "COMEDY",
+      "made": "2026-12-20",
+      "planned": "2027-01-23T19:20",
+      "planner": {
+        "tiktok_youtube": 476755215,
+        "instagram": 476755227
+      }
+    },
+    {
+      "format": "sfeerscene",
+      "window": "jan",
+      "hook": "music for falling asleep to the sea",
+      "songs": [
+        "Lullwick - Moonlit Bay"
+      ],
+      "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a moonlit bay with calm waves, a small lighthouse, stars above",
+      "related": "Moonlit Bay",
+      "nr": 38,
+      "status": "gepland",
+      "a": "Lullwick - Moonlit Bay",
+      "b": "",
+      "file": "reels/voorraad/38-moonlit-bay.mp4",
+      "label_a": "Lullwick - Moonlit Bay",
+      "cut_a": [
+        74.0,
+        99.0
+      ],
+      "caption": "A lighthouse keeping watch, the tide doing the rest. Close your eyes for a minute.\n\nLullwick - Moonlit Bay\n\n#sleepmusic #oceansounds #calmmusic #moonlight #moodmusic #novelgrooves",
+      "tiktok_title": "the lighthouse is on, you can sleep now",
+      "yt_title": "music for falling asleep to the sea",
+      "yt_tags": [
+        "sleep music",
+        "ocean sounds",
+        "calm music",
+        "moonlit bay",
+        "relaxing music",
+        "ambient",
+        "lullwick",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Lullwick"
+      ],
+      "yt_category": "MUSIC",
+      "made": "2026-12-20",
+      "planned": "2027-01-18T19:20",
+      "planner": {
+        "tiktok_youtube": 476754350,
+        "instagram": 476754358
+      }
+    },
+    {
+      "format": "songverhaal",
+      "window": "jan",
+      "hook": "POV: your mom's voicemail after your first day at the new job",
+      "songs": [
+        "Mira Collins - Proud Of You (refrein)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) woman late twenties tired on a bus after work / 2) listening to a voicemail, eyes welling up / 3) laughing on the phone with her mom walking home",
+      "related": "Family Album",
+      "nr": 39,
+      "status": "gepland",
+      "a": "Mira Collins - Proud Of You",
+      "b": "",
+      "file": "reels/voorraad/39-moms-voicemail.mp4",
+      "label_a": "Mira Collins - Proud Of You",
+      "cut_a": [
+        160.75,
+        185.75
+      ],
+      "cuts": [
+        [
+          160.75,
+          169.25
+        ],
+        [
+          169.25,
+          177.5
+        ],
+        [
+          177.5,
+          185.75
+        ]
+      ],
+      "caption": "New badge, sore feet, forty unread messages. And one voicemail that made the whole day worth it.\n\nMira Collins - Proud Of You\n\n#songstory #firstday #newjob #momlove #newmusic #novelgrooves",
+      "tiktok_title": "call your mom back",
+      "yt_title": "POV: your mom's voicemail after your first day at the new job",
+      "yt_tags": [
+        "song story",
+        "first day",
+        "new job",
+        "mom",
+        "proud of you",
+        "pop ballad",
+        "Mira Collins",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Mira Collins"
+      ],
+      "yt_category": "MUSIC",
+      "made": "2026-12-20",
+      "planned": "2027-01-17T12:20",
+      "planner": {
+        "tiktok_youtube": 476754272,
+        "instagram": 476754289
+      }
+    },
+    {
+      "nr": 40,
+      "status": "gepland",
+      "window": "jan",
+      "hook": "too cool for my mom's birthday, then the slideshow starts",
+      "a": "Pip Squad - Main Character",
+      "b": "Mira Collins - Thank You, Mom",
+      "scene": "Young man mid twenties in sunglasses at a family party / tearing up at a slideshow, hugging his mom",
+      "related": "Family Album",
+      "format": "meme",
+      "songs": [
+        "Pip Squad - Main Character",
+        "Mira Collins - Thank You, Mom"
+      ],
+      "file": "reels/voorraad/40-too-cool-mom-birthday.mp4",
+      "label_a": "Pip Squad - Main Character",
+      "label_b": "Mira Collins - Thank You, Mom",
+      "cut_a": [
+        159.75,
+        173.25
+      ],
+      "cut_b": [
+        0.0,
+        16.5
+      ],
+      "bpm_b": 84,
+      "caption": "Sunglasses indoors, arms crossed, zero interest. Then the baby photos came out.\n\nPip Squad - Main Character\nMira Collins - Thank You, Mom\n\n#momsbirthday #familyparty #funnyreels #relatable #newmusic #novelgrooves",
+      "tiktok_title": "he lasted one slide",
+      "yt_title": "too cool for my mom's birthday, then the slideshow starts",
+      "yt_tags": [
+        "mom birthday",
+        "family party",
+        "slideshow",
+        "too cool",
+        "funny",
+        "trap",
+        "acoustic pop",
+        "Pip Squad",
+        "Mira Collins",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Pip Squad",
+        "Mira Collins"
+      ],
+      "yt_category": "COMEDY",
+      "made": "2026-12-20",
+      "planned": "2027-01-24T19:20",
+      "planner": {
+        "tiktok_youtube": 476755388,
+        "instagram": 476755398
+      }
+    },
+    {
+      "format": "artiest",
+      "window": "jan",
+      "hook": "meet Kael Hope: he writes scores for films that only exist in his head",
+      "songs": [
+        "Kael Hope - Don't Close Your Eyes (Don't Close Your Eyes (Original Motion Picture Score), 157-181 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Kael Hope, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) portrait at a piano in an empty theatre / 2) small figure on a misty hill at dawn, headphones on",
+      "related": "Cinematic Moments",
+      "nr": 41,
+      "status": "klaar",
+      "a": "Kael Hope - Don't Close Your Eyes (Don't Close Your Eyes (Original Motion Picture Score), 157-181 s)",
+      "b": "",
+      "planned": "2027-01-29T12:20",
+      "file": "reels/voorraad/41-meet-kael-hope.mp4",
+      "label_a": "Kael Hope - Don't Close Your Eyes",
+      "cut_a": [
+        157.0,
+        181.0
+      ],
+      "caption": "An empty theatre, one spotlight, a score for a film nobody has seen yet. Kael Hope is a character created by Lars Curfs; the visuals were made with AI.\n\nKael Hope - Don't Close Your Eyes\n\n#filmscore #cinematicmusic #horrorscore #soundtrack #newmusic #novelgrooves",
+      "tiktok_title": "the film is in his head, the score is real",
+      "yt_title": "meet Kael Hope: he writes scores for films that only exist in his head",
+      "yt_tags": [
+        "kael hope",
+        "film score",
+        "cinematic music",
+        "horror score",
+        "soundtrack",
+        "instrumental",
+        "artist",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Kael Hope"
+      ],
+      "made": "2026-12-20",
+      "yt_category": "MUSIC"
+    },
+    {
+      "format": "drie-stemmingen",
+      "window": "jan",
+      "hook": "same gym session, three moods. which one are you?",
+      "songs": [
+        "Cardinal Lowend - Second Wind (Running Pace 174, eerste refrein 55,5-64 s)",
+        "Chi Rho Syndicate - Strength (Gym Worship, refrein 60-68,5 s)",
+        "Kael Hope - Savasana (Breathe, 95-103,5 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman late twenties in the same gym: 1) sprinting on the treadmill / 2) lifting with eyes closed, praising / 3) lying on a mat, totally zen",
+      "related": "Gym Worship",
+      "nr": 42,
+      "status": "klaar",
+      "a": "Cardinal Lowend - Second Wind",
+      "b": "",
+      "planned": "2027-01-31T12:20",
+      "file": "reels/voorraad/42-gym-three-moods.mp4",
+      "label_a": "Cardinal Lowend - Second Wind",
+      "labels": [
+        "Cardinal Lowend - Second Wind",
+        "Chi Rho Syndicate - Strength",
+        "Kael Hope - Savasana"
+      ],
+      "cuts": [
+        [
+          55.5,
+          64.0
+        ],
+        [
+          60.0,
+          68.5
+        ],
+        [
+          95.0,
+          103.5
+        ]
+      ],
+      "bpms": [
+        87,
+        70,
+        50
+      ],
+      "cut_a": [
+        55.5,
+        64.0
+      ],
+      "caption": "Same gym, same session, three very different workouts. Be honest: 1, 2 or 3?\n\nCardinal Lowend - Second Wind\nChi Rho Syndicate - Strength\nKael Hope - Savasana\n\n#gymmood #workoutmusic #gymlife #whichoneareyou #moodmusic #novelgrooves",
+      "tiktok_title": "1, 2 or 3, no lying",
+      "yt_title": "same gym session, three moods. which one are you?",
+      "yt_tags": [
+        "gym",
+        "workout music",
+        "gym mood",
+        "three moods",
+        "which one are you",
+        "drum and bass",
+        "christian hip hop",
+        "ambient",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Cardinal Lowend",
+        "Chi Rho Syndicate",
+        "Kael Hope"
+      ],
+      "made": "2026-12-20",
+      "yt_category": "MUSIC"
+    },
+    {
+      "nr": 43,
+      "status": "klaar",
+      "window": "jan",
+      "hook": "acting tough at my cousin's wedding, then the dance starts",
+      "a": "Nachtspraak - Koude Straten (slotrefrein 140-153,5 s)",
+      "b": "Papi Priem - Bruiloftsdans (0-16,5 s, 4 dB harder)",
+      "scene": "Young man in black suit and sunglasses against the wall at a wedding / dragged onto the dance floor by aunts",
+      "related": "Zomer In Nederland",
+      "format": "meme",
+      "songs": [
+        "Nachtspraak - Koude Straten (slotrefrein 140-153,5 s)",
+        "Papi Priem - Bruiloftsdans (0-16,5 s, 4 dB harder)"
+      ],
+      "planned": "2027-01-29T19:20",
+      "file": "reels/voorraad/43-wedding-tough-guy.mp4",
+      "label_a": "Nachtspraak - Koude Straten",
+      "label_b": "Papi Priem - Bruiloftsdans",
+      "cut_a": [
+        140.0,
+        153.5
+      ],
+      "cut_b": [
+        0.0,
+        16.5
+      ],
+      "bpm_b": 100,
+      "caption": "The sunglasses stayed on. The dignity did not.\n\nNachtspraak - Koude Straten\nPapi Priem - Bruiloftsdans\n\n#wedding #weddingdance #relatable #funny #aunties #novelgrooves",
+      "tiktok_title": "the aunties always win",
+      "yt_title": "acting tough at my cousin's wedding, then the dance starts",
+      "yt_tags": [
+        "wedding",
+        "wedding dance",
+        "aunties",
+        "funny",
+        "relatable",
+        "dutch drill",
+        "reggaeton",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Nachtspraak",
+        "Papi Priem"
+      ],
+      "made": "2026-12-20",
+      "yt_category": "COMEDY"
+    },
+    {
+      "format": "sfeerscene",
+      "window": "jan",
+      "hook": "music for making soup on a cold day",
+      "songs": [
+        "Kael Hope - Simmer (Slow Kitchen, 30-56 s)"
+      ],
+      "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a cozy kitchen with a pot of soup on the stove, steam, bread on a wooden board, snow falling outside",
+      "related": "Slow Kitchen",
+      "nr": 44,
+      "status": "klaar",
+      "a": "Kael Hope - Simmer (Slow Kitchen, 30-56 s)",
+      "b": "",
+      "planned": "2027-01-25T12:20",
+      "file": "reels/voorraad/44-soup-cold-day.mp4",
+      "label_a": "Kael Hope - Simmer",
+      "cut_a": [
+        30.0,
+        56.0
+      ],
+      "caption": "Snow outside, soup on the stove, nowhere to be. Let it simmer.\n\nKael Hope - Simmer\n\n#cozykitchen #souptime #bossanova #cozyvibes #moodmusic #novelgrooves",
+      "tiktok_title": "nothing to do but stir",
+      "yt_title": "music for making soup on a cold day",
+      "yt_tags": [
+        "cozy kitchen",
+        "cooking music",
+        "soup",
+        "winter",
+        "bossa nova",
+        "relaxing music",
+        "kael hope",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Kael Hope"
+      ],
+      "made": "2026-12-20",
+      "yt_category": "MUSIC"
+    },
+    {
+      "format": "songverhaal",
+      "window": "jan, zondag",
+      "hook": "POV: the person who makes Mondays feel like Sundays",
+      "songs": [
+        "Keela James - Love You Like A Sunday (slotrefrein 119-145 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) couple early thirties, she wakes up to him making pancakes / 2) slow dancing in the kitchen in socks / 3) both laughing at the breakfast table with flour on their faces",
+      "related": "Late Night R&B",
+      "nr": 45,
+      "status": "klaar",
+      "a": "Keela James - Love You Like A Sunday",
+      "b": "",
+      "planned": "2027-01-10T19:20",
+      "file": "reels/voorraad/45-love-you-like-a-sunday.mp4",
+      "label_a": "Keela James - Love You Like A Sunday",
+      "cut_a": [
+        119.0,
+        145.0
+      ],
+      "cuts": [
+        [
+          119.0,
+          127.75
+        ],
+        [
+          127.75,
+          136.5
+        ],
+        [
+          136.5,
+          145.0
+        ]
+      ],
+      "caption": "Pancakes, socks on the kitchen floor and nowhere to be. Some love is fireworks, this one is a slow morning.\n\nKeela James - Love You Like A Sunday\n\n#songstory #lovesong #sundaymorning #retrosoul #newmusic #novelgrooves",
+      "tiktok_title": "Monday can wait",
+      "yt_title": "POV: the person who makes Mondays feel like Sundays",
+      "yt_tags": [
+        "song story",
+        "love song",
+        "sunday morning",
+        "retro soul",
+        "couple",
+        "Keela James",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Keela James"
+      ],
+      "made": "2026-12-20",
+      "yt_category": "MUSIC"
+    },
+    {
+      "nr": 46,
+      "status": "klaar",
+      "window": "2-15 jan",
+      "hook": "my bank account after the holidays vs. my sister's shopping bags",
+      "a": "Aron Veer - Depression (slotrefrein 146-159,25 s)",
+      "b": "The Punchliners - Black Friday Fever (Holiday Survival Guide, 0-16,75 s, 4 dB harder)",
+      "scene": "Man early thirties staring at his phone in horror on the sofa / his sister bursts in dancing with shopping bags and an inflatable flamingo",
+      "related": "Windows Down",
+      "format": "meme",
+      "songs": [
+        "Aron Veer - Depression (slotrefrein 146-159,25 s)",
+        "The Punchliners - Black Friday Fever (0-16,75 s, 4 dB harder)"
+      ],
+      "planned": "2027-01-13T19:20",
+      "note": "Fresh Start vervangen door Black Friday Fever: Fresh Start zit al als B in item 28 met bijna dezelfde grap.",
+      "file": "reels/voorraad/46-bank-account-shopping-sister.mp4",
+      "label_a": "Aron Veer - Depression",
+      "label_b": "The Punchliners - Black Friday Fever",
+      "cut_a": [
+        146.0,
+        159.25
+      ],
+      "cut_b": [
+        0.0,
+        16.75
+      ],
+      "bpm_b": 126,
+      "caption": "One of us checked the bank app. The other one bought a flamingo.\n\nAron Veer - Depression\nThe Punchliners - Black Friday Fever\n\n#january #brokeafterchristmas #relatable #siblings #funny #novelgrooves",
+      "tiktok_title": "she said it was on sale",
+      "yt_title": "my bank account after the holidays vs. my sister's shopping bags",
+      "yt_tags": [
+        "january",
+        "broke after christmas",
+        "bank account",
+        "sister",
+        "shopping",
+        "funny",
+        "relatable",
+        "comedy pop",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Aron Veer",
+        "The Punchliners"
+      ],
+      "made": "2026-12-20",
+      "yt_category": "COMEDY"
+    },
+    {
+      "format": "artiest",
+      "window": "jan",
+      "hook": "meet The Velvet Regents: rock royalty still living in 1975",
+      "songs": [
+        "The Velvet Regents - Here We Go (Brand New Game, slotrefrein 89,25-113,25 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona The Velvet Regents, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) band portrait in velvet jackets on a red sofa / 2) on stage with a cape, guitar raised",
+      "related": "Road Trip Rock",
+      "nr": 47,
+      "status": "klaar",
+      "a": "The Velvet Regents - Here We Go (Brand New Game, slotrefrein 89,25-113,25 s)",
+      "b": "",
+      "planned": "2027-01-24T12:20",
+      "file": "reels/voorraad/47-meet-the-velvet-regents.mp4",
+      "label_a": "The Velvet Regents - Here We Go",
+      "cut_a": [
+        89.25,
+        113.25
+      ],
+      "cuts": [
+        [
+          89.25,
+          101.25
+        ],
+        [
+          101.25,
+          113.25
+        ]
+      ],
+      "bpm_b": 129,
+      "caption": "Velvet jackets, a cape and a chorus that treats every night like opening night. The Velvet Regents are characters created by Lars Curfs; the visuals were made with AI.\n\nThe Velvet Regents - Here We Go\n\n#glamrock #arenarock #rockband #70srock #newmusic #novelgrooves",
+      "tiktok_title": "the cape is not optional",
+      "yt_title": "meet The Velvet Regents: rock royalty still living in 1975",
+      "yt_tags": [
+        "the velvet regents",
+        "glam rock",
+        "arena rock",
+        "70s rock",
+        "rock band",
+        "here we go",
+        "novelgrooves"
+      ],
+      "artists": [
+        "The Velvet Regents"
+      ],
+      "made": "2026-12-20",
+      "yt_category": "MUSIC"
+    },
+    {
+      "format": "drie-stemmingen",
+      "window": "jan, werkdag",
+      "hook": "same office desk, three moods. which one are you?",
+      "songs": [
+        "Kael Hope - Study Hall (99-107,5 s)",
+        "SRHZ - Summer Of Us (laatste hook 106-114,5 s)",
+        "Third Flame - Static In My Head (slotrefrein 172-180,5 s)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man mid thirties at the same office desk: 1) deep focus with headphones / 2) daydreaming of a beach / 3) silently screaming at the laptop",
+      "related": "Lofi Study Session",
+      "nr": 48,
+      "status": "klaar",
+      "a": "Kael Hope - Study Hall",
+      "b": "",
+      "planned": "2027-01-14T12:20",
+      "file": "reels/voorraad/48-office-desk-three-moods.mp4",
+      "label_a": "Kael Hope - Study Hall",
+      "labels": [
+        "Kael Hope - Study Hall",
+        "SRHZ - Summer Of Us",
+        "Third Flame - Static In My Head"
+      ],
+      "cuts": [
+        [
+          99.0,
+          107.5
+        ],
+        [
+          106.0,
+          114.5
+        ],
+        [
+          172.0,
+          180.5
+        ]
+      ],
+      "bpms": [
+        76,
+        100,
+        95
+      ],
+      "cut_a": [
+        99.0,
+        107.5
+      ],
+      "caption": "Same desk, same Tuesday, three completely different workdays. Be honest: 1, 2 or 3?\n\nKael Hope - Study Hall\nSRHZ - Summer Of Us\nThird Flame - Static In My Head\n\n#officelife #workmood #whichoneareyou #9to5 #moodmusic #novelgrooves",
+      "tiktok_title": "it's a 3 kind of week",
+      "yt_title": "same office desk, three moods. which one are you?",
+      "yt_tags": [
+        "office life",
+        "work mood",
+        "three moods",
+        "which one are you",
+        "lofi",
+        "melodic hip hop",
+        "nu metal",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Kael Hope",
+        "SRHZ",
+        "Third Flame"
+      ],
+      "made": "2026-12-20",
+      "yt_category": "MUSIC"
+    },
+    {
+      "nr": 49,
+      "status": "todo",
+      "window": "jan",
+      "hook": "acting like a mafia boss at my sister's wedding, then the first dance",
+      "a": "Cardinal Lowend - track uit The Don",
+      "b": "Mira Collins - track uit Wedding Songs",
+      "scene": "Man in dark suit and sunglasses at a wedding table / crying during the first dance, holding a tissue",
+      "related": "Wedding Songs",
+      "format": "meme",
+      "songs": [
+        "Cardinal Lowend - track uit The Don",
+        "Mira Collins - track uit Wedding Songs"
+      ],
+      "planned": "2027-02-01T19:20"
+    },
+    {
+      "format": "sfeerscene",
+      "window": "jan, werkdag",
+      "hook": "music for studying when it's dark at 4pm",
+      "songs": [
+        "Paperleaf - track uit Lofi Study Session"
+      ],
+      "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a student desk under a lamp at 4pm winter darkness, open notebooks, headphones, a mug, rain on the window",
+      "related": "Lofi Study Session",
+      "nr": 50,
+      "status": "todo",
+      "a": "Paperleaf - track uit Lofi Study Session",
+      "b": "",
+      "planned": "2027-01-06T12:20"
+    },
+    {
+      "format": "songverhaal",
+      "window": "jan",
+      "hook": "POV: it's January and you're living on memories of that summer",
+      "songs": [
+        "Cole Brothers - Lemon Tree Porch (refrein)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man early thirties scraping ice off his car / 2) looking at a photo on his phone of a sunny porch with friends / 3) the same porch in summer, laughing with a lemonade (memory)",
+      "related": "Barbershop Sundays",
+      "nr": 51,
+      "status": "todo",
+      "a": "Cole Brothers - Lemon Tree Porch (refrein)",
+      "b": "",
+      "planned": "2027-01-22T12:20"
+    },
+    {
+      "nr": 52,
+      "status": "todo",
+      "window": "jan",
+      "hook": "storm chasing in my car, then I fall asleep in the parking lot",
+      "a": "Cardinal Lowend - Enough",
+      "b": "Lullwick - track uit Thunderstorm Sleep",
+      "scene": "Man early thirties gripping the wheel in a storm / asleep with mouth open in the reclined seat",
+      "related": "Thunderstorm Sleep",
+      "format": "meme",
+      "songs": [
+        "Cardinal Lowend - Enough",
+        "Lullwick - track uit Thunderstorm Sleep"
+      ],
+      "planned": "2027-01-27T19:20"
+    },
+    {
+      "format": "artiest",
+      "window": "jan",
+      "hook": "meet Zuko Mavi: Sunday afternoons in Soweto, all year long",
+      "songs": [
+        "Zuko Mavi - Joburg Nights (refrein)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Zuko Mavi, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) portrait on a rooftop at golden hour over a township / 2) DJ-ing at a small street party",
+      "related": "Amapiano Sunset",
+      "nr": 53,
+      "status": "todo",
+      "a": "Zuko Mavi - Joburg Nights (refrein)",
+      "b": "",
+      "planned": "2027-01-30T12:20"
+    },
+    {
+      "format": "drie-stemmingen",
+      "window": "jan",
+      "hook": "same date night, three moods. which one are you?",
+      "songs": [
+        "Keela James - track uit Late Night R&B (niet Candle Talk)",
+        "Mira Collins - track uit Wedding Songs",
+        "The Velvet Regents - Crown Of Thunder"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: couple early thirties at the same restaurant table: 1) candlelit and smooth / 2) tearful proposal vibes / 3) air guitar with breadsticks",
+      "related": "Wedding Songs",
+      "nr": 54,
+      "status": "todo",
+      "a": "Keela James - track uit Late Night R&B (niet Candle Talk)",
+      "b": "",
+      "planned": "2027-01-27T12:20"
+    },
+    {
+      "nr": 55,
+      "status": "todo",
+      "window": "20 jan-1 feb",
+      "hook": "mysterious costume party entrance vs. 2 minutes later",
+      "a": "Vesper Skyline - Neon Equinox",
+      "b": "The Punchliners - Costume Fail",
+      "scene": "Woman late twenties in a dramatic dark cape and mask entering a party / cape torn, mask crooked, laughing",
+      "related": "Funny Christmas Songs",
+      "format": "meme",
+      "songs": [
+        "Vesper Skyline - Neon Equinox",
+        "The Punchliners - Costume Fail"
+      ],
+      "planned": "2027-01-30T19:20"
+    },
+    {
+      "format": "sfeerscene",
+      "window": "jan",
+      "hook": "music for a quiet morning prayer",
+      "songs": [
+        "Promise Worship - rustigste track uit Every Morning"
+      ],
+      "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: an empty wooden chapel bench by a window with soft winter sunrise, an open book and a candle",
+      "related": "Morning Worship",
+      "nr": 56,
+      "status": "todo",
+      "a": "Promise Worship - rustigste track uit Every Morning",
+      "b": "",
+      "planned": "2027-01-28T19:20"
+    },
+    {
+      "format": "songverhaal",
+      "window": "jan",
+      "hook": "POV: counting the days until the porch is warm again",
+      "songs": [
+        "Jesse Larkfield - Front Porch Summer (refrein)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man mid thirties looking out at a snowed-in porch with an empty rocking chair / 2) brushing snow off the chair / 3) sitting on it in a big coat with a guitar and coffee, grinning",
+      "related": "Windows Down",
+      "nr": 57,
+      "status": "todo",
+      "a": "Jesse Larkfield - Front Porch Summer (refrein)",
+      "b": "",
+      "planned": "2027-01-26T12:20"
+    },
+    {
+      "nr": 58,
+      "status": "todo",
+      "window": "jan",
+      "hook": "heartbroken at the wedding reception, then grandpa asks me to dance",
+      "a": "Sadie Harlow - Thaw",
+      "b": "The Royal Avenue Bigband - ander track uit Wedding Swing",
+      "scene": "Woman late twenties alone at a reception table with mascara tears / grandpa twirls her on the dance floor",
+      "related": "Wedding Swing",
+      "format": "meme",
+      "songs": [
+        "Sadie Harlow - Thaw",
+        "The Royal Avenue Bigband - ander track uit Wedding Swing"
+      ],
+      "planned": "2027-01-26T19:20"
+    },
+    {
+      "format": "artiest",
+      "window": "jan",
+      "hook": "meet Los Marindas: a family band from a seaside promenade",
+      "songs": [
+        "Los Marindas - Noche De Malecón (refrein)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Los Marindas, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) the band portrait on a sea wall at sunset / 2) playing under string lights while couples dance",
+      "related": "Ella Baila Lento",
+      "nr": 59,
+      "status": "todo",
+      "a": "Los Marindas - Noche De Malecón (refrein)",
+      "b": "",
+      "planned": "2027-01-28T12:20"
+    },
+    {
+      "format": "drie-stemmingen",
+      "window": "jan",
+      "hook": "same snow day, three moods. which one are you?",
+      "songs": [
+        "Cardinal Lowend - Frostbite",
+        "Kael Hope - The Water Calls",
+        "Cole Brothers - track uit Autumn In The Neighborhood"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man early thirties in the same snowy front yard: 1) shoveling with rage / 2) quiet with a coffee watching snowfall / 3) snowball fight with neighbours",
+      "related": "Barbershop Sundays",
+      "nr": 60,
+      "status": "todo",
+      "a": "Cardinal Lowend - Frostbite",
+      "b": "",
+      "planned": "2027-02-01T12:20"
+    },
+    {
+      "nr": 61,
+      "status": "todo",
+      "window": "jan",
+      "hook": "marathon training in January, then the group chat cancels",
+      "a": "Cardinal Lowend - track uit Running Pace 174",
+      "b": "The Punchliners - Group Chat Drama",
+      "scene": "Woman early thirties running through icy rain / on the sofa in pajamas with pizza, reading her phone, relieved",
+      "related": "Running Music 174 BPM",
+      "format": "meme",
+      "songs": [
+        "Cardinal Lowend - track uit Running Pace 174",
+        "The Punchliners - Group Chat Drama"
+      ],
+      "planned": "2027-01-31T19:20"
+    },
+    {
+      "format": "sfeerscene",
+      "window": "jan",
+      "hook": "music for a midnight drive through the snow",
+      "songs": [
+        "Vesper Skyline - Northern Lights (laatste volle sectie)"
+      ],
+      "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: neon-lit empty highway at midnight with falling snow, faint green aurora above the city",
+      "related": "Neon Night Drive",
+      "nr": 62,
+      "status": "todo",
+      "a": "Vesper Skyline - Northern Lights (laatste volle sectie)",
+      "b": "",
+      "planned": "2027-01-21T19:20"
+    },
+    {
+      "format": "artiest",
+      "window": "jan, zondag",
+      "hook": "meet Hemelblad: Dutch worship for kitchen-table mornings",
+      "songs": [
+        "Hemelblad - Elke Ochtend Nieuw (refrein)"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Hemelblad, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) group portrait around a kitchen table with coffee and an open Bible / 2) singing together by a window at sunrise",
+      "related": "Morning Worship",
+      "nr": 63,
+      "status": "todo",
+      "a": "Hemelblad - Elke Ochtend Nieuw (refrein)",
+      "b": "",
+      "planned": "2027-01-17T19:20"
+    },
+    {
+      "format": "drie-stemmingen",
+      "window": "2-15 jan",
+      "hook": "same office drinks, three moods. which one are you?",
+      "songs": [
+        "Pip Squad - track uit Solstice EP",
+        "The Royal Avenue Bigband - track uit Swinging New Year",
+        "Kael Hope - Candle Hour"
+      ],
+      "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman early thirties at the same January office drinks: 1) cool in the corner / 2) swing dancing with a colleague / 3) quietly eating all the snacks",
+      "related": "New Year's Eve Jazz",
+      "nr": 64,
+      "status": "todo",
+      "a": "Pip Squad - track uit Solstice EP",
+      "b": "",
+      "planned": "2027-01-05T19:20"
+    }
+  ]
 }
