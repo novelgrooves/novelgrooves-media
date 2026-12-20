@@ -1,9 +1,9 @@
 {
- "uitleg": "Voorraad Shorts voor 1 jan t/m 1 feb 2027 (geen ChatGPT), sinds 15-12-2026 in vijf formats (meme, songverhaal, artiest, sfeerscene, drie-stemmingen; zie claude/socials-automatisering.md onder Variatie in formats). status: todo -> klaar (gerenderd, metadata ingevuld) -> gepost. songs = voorstel per nummer in volgorde van de shots. Zie claude/reel-voorraad.md in het project.",
+ "uitleg": "Voorraad Shorts voor 1 jan t/m 1 feb 2027 (geen ChatGPT), sinds 15-12-2026 in vijf formats (meme, songverhaal, artiest, sfeerscene, drie-stemmingen; zie claude/socials-automatisering.md onder Variatie in formats). status: todo -> klaar (gerenderd, metadata ingevuld) -> gepost. songs = voorstel per nummer in volgorde van de shots. Zie claude/reel-voorraad.md in het project. Sinds 20-12-2026: status gepland = ingepland in Metricool (brand 7481656) op het tijdstip in 'planned', planner = Metricool-ids (tiktok_youtube, instagram). tools/plan_voorraad.py verdeelt alle items over de slots (12:20 en 19:20, 1 jan t/m 1 feb), tools/metricool_voorraad.py maakt de payloads.",
  "items": [
   {
    "nr": 1,
-   "status": "klaar",
+   "status": "gepland",
    "window": "1 jan",
    "hook": "New Year's Eve hype vs. January 1st",
    "a": "Vesper Skyline - Festival Sunrise (laatste drop)",
@@ -47,7 +47,11 @@
    ],
    "made": "2026-12-15",
    "yt_category": "COMEDY",
-   "planned": "2027-01-01T12:20"
+   "planned": "2027-01-01T12:20",
+   "planner": {
+    "tiktok_youtube": 476750489,
+    "instagram": 476750917
+   }
   },
   {
    "format": "sfeerscene",
@@ -59,7 +63,7 @@
    "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a quiet village street under the first fresh snow at dawn, warm windows, one set of footprints",
    "related": "Seasons",
    "nr": 2,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Kael Hope - Snow Light (Seasons, 47-72 s)",
    "b": "",
    "file": "reels/voorraad/02-first-snow.mp4",
@@ -87,7 +91,11 @@
    ],
    "made": "2026-12-15",
    "yt_category": "MUSIC",
-   "planned": "2027-01-01T19:20"
+   "planned": "2027-01-01T19:20",
+   "planner": {
+    "tiktok_youtube": 476750932,
+    "instagram": 476750940
+   }
   },
   {
    "format": "songverhaal",
@@ -99,7 +107,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man early thirties alone in an empty apartment with one cardboard box / 2) carrying it down the stairwell, pausing at the door / 3) loading it into a small car in winter light, a hint of a smile",
    "related": "Windows Down",
    "nr": 3,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Paul Port - Moving On (slotrefrein, 165,5-191,5 s)",
    "b": "",
    "file": "reels/voorraad/03-last-box.mp4",
@@ -127,11 +135,15 @@
    ],
    "made": "2026-12-15",
    "yt_category": "MUSIC",
-   "planned": "2027-01-09T19:20"
+   "planned": "2027-01-09T19:20",
+   "planner": {
+    "tiktok_youtube": 476752698,
+    "instagram": 476752703
+   }
   },
   {
    "nr": 4,
-   "status": "klaar",
+   "status": "gepland",
    "window": "2-6 jan",
    "hook": "first gym session of the year vs. 4 minutes later",
    "a": "Cardinal Lowend - Redline",
@@ -175,7 +187,11 @@
    ],
    "made": "2026-12-15",
    "yt_category": "COMEDY",
-   "planned": "2027-01-05T12:20"
+   "planned": "2027-01-05T12:20",
+   "planner": {
+    "tiktok_youtube": 476751714,
+    "instagram": 476751723
+   }
   },
   {
    "format": "artiest",
@@ -187,7 +203,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Cardinal Lowend, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) portrait in a dark home studio lit by red monitor light / 2) walking alone through an empty city at 3am with headphones",
    "related": "Running Music 174 BPM",
    "nr": 5,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Cardinal Lowend - Driving Through a Storm (Eye of the Storm, laatste drop 160-181,75 s)",
    "b": "",
    "file": "reels/voorraad/05-cardinal-lowend-after-midnight.mp4",
@@ -214,7 +230,11 @@
    ],
    "made": "2026-12-15",
    "yt_category": "MUSIC",
-   "planned": "2027-01-13T12:20"
+   "planned": "2027-01-13T12:20",
+   "planner": {
+    "tiktok_youtube": 476753459,
+    "instagram": 476753491
+   }
   },
   {
    "format": "drie-stemmingen",
@@ -228,7 +248,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman late twenties at the same kitchen counter at 7am: 1) furious focus with energy drink / 2) half asleep hugging her tea / 3) dancing with toast",
    "related": "Day In My Life",
    "nr": 6,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Cardinal Lowend - Uh-Oh",
    "b": "",
    "file": "reels/voorraad/06-monday-three-moods.mp4",
@@ -282,11 +302,15 @@
    ],
    "made": "2026-12-15",
    "yt_category": "MUSIC",
-   "planned": "2027-01-11T12:20"
+   "planned": "2027-01-11T12:20",
+   "planner": {
+    "tiktok_youtube": 476752732,
+    "instagram": 476752741
+   }
   },
   {
    "nr": 7,
-   "status": "klaar",
+   "status": "gepland",
    "window": "2-10 jan",
    "hook": "dry January, day 3, then my aunt opens the bubbles",
    "a": "Third Flame - The Hard Road (slotrefrein 118,5-131,75 s)",
@@ -330,7 +354,11 @@
    ],
    "made": "2026-12-15",
    "yt_category": "COMEDY",
-   "planned": "2027-01-10T12:20"
+   "planned": "2027-01-10T12:20",
+   "planner": {
+    "tiktok_youtube": 476752712,
+    "instagram": 476752720
+   }
   },
   {
    "format": "sfeerscene",
@@ -342,7 +370,7 @@
    "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a steaming coffee mug on a windowsill, frost on the glass, soft morning light, a cat asleep on a blanket",
    "related": "Sunday Morning Coffee",
    "nr": 8,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Kael Hope - Morning Light (Moods & Moments Vol. 2 Sunday Morning Coffee, 57-82 s)",
    "b": "",
    "file": "reels/voorraad/08-slow-sunday-january.mp4",
@@ -370,7 +398,11 @@
    ],
    "made": "2026-12-15",
    "yt_category": "MUSIC",
-   "planned": "2027-01-03T19:20"
+   "planned": "2027-01-03T19:20",
+   "planner": {
+    "tiktok_youtube": 476751280,
+    "instagram": 476751300
+   }
   },
   {
    "format": "songverhaal",
@@ -382,7 +414,7 @@
    "scene": "Photorealistic, vertical 9:16, phone-video stills, same clearly adult man (38) in navy sweater: 1) in a dusty attic opening a shoebox of old travel postcards / 2) cross-legged reading one, smiling with wet eyes / 3) at the kitchen table at night laughing over them with his wife (37)",
    "related": "Windows Down",
    "nr": 9,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Paul Port - Postcards (slotrefrein 107,5-130,5 s)",
    "b": "",
    "file": "reels/voorraad/09-postcards-attic.mp4",
@@ -411,11 +443,15 @@
    "made": "2026-12-15",
    "yt_category": "MUSIC",
    "note_hook": "hook aangepast: het nummer gaat over een gedeeld leven, niet over iemand die nooit terugschrijft",
-   "planned": "2027-01-11T19:20"
+   "planned": "2027-01-11T19:20",
+   "planner": {
+    "tiktok_youtube": 476753020,
+    "instagram": 476753028
+   }
   },
   {
    "nr": 10,
-   "status": "klaar",
+   "status": "gepland",
    "window": "4-8 jan",
    "hook": "first day back at the office after the holidays",
    "a": "Sadie Harlow - The Clock Out Song (slotrefrein 154,5-168,5 s)",
@@ -460,7 +496,11 @@
    ],
    "made": "2026-12-15",
    "yt_category": "COMEDY",
-   "planned": "2027-01-07T12:20"
+   "planned": "2027-01-07T12:20",
+   "planner": {
+    "tiktok_youtube": 476752031,
+    "instagram": 476752042
+   }
   },
   {
    "format": "artiest",
@@ -472,7 +512,7 @@
    "scene": "Photorealistic, vertical 9:16, phone-video stills, fictional four-piece Third Flame (men 28-35: shaved-head tattooed singer, rapper in backwards cap and flannel, long-haired guitarist, bearded drummer): 1) band portrait in a cramped garage full of amps / 2) on a tiny club stage, singer mid-jump, red lights",
    "related": "Road Trip Rock",
    "nr": 11,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Third Flame - Washed Away (The Hard Road, slotrefrein 117-140,75 s)",
    "b": "",
    "file": "reels/voorraad/11-third-flame-garage.mp4",
@@ -499,7 +539,11 @@
    ],
    "made": "2026-12-15",
    "yt_category": "MUSIC",
-   "planned": "2027-01-16T19:20"
+   "planned": "2027-01-16T19:20",
+   "planner": {
+    "tiktok_youtube": 476753998,
+    "instagram": 476754007
+   }
   },
   {
    "format": "drie-stemmingen",
@@ -513,7 +557,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man early thirties on the same snowy park path: 1) stomping angrily / 2) wistful by a frozen pond / 3) strutting with sunglasses",
    "related": "Big Heart Small Town",
    "nr": 12,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Third Flame - Rock 'n' Roll Can Never Die (The Hard Road, refrein 111-119,5 s)",
    "b": "",
    "file": "reels/voorraad/12-winter-walk-three-moods.mp4",
@@ -568,11 +612,15 @@
    "made": "2026-12-15",
    "yt_category": "MUSIC",
    "note_keuze": "Mira Collins - Get Away vervangen door End Of Summer (Get Away is een uptempo dansnummer, past niet bij weemoedig)",
-   "planned": "2027-01-12T12:20"
+   "planned": "2027-01-12T12:20",
+   "planner": {
+    "tiktok_youtube": 476753047,
+    "instagram": 476753058
+   }
   },
   {
    "nr": 13,
-   "status": "klaar",
+   "status": "gepland",
    "window": "2-10 jan",
    "hook": "packing away the Christmas tree, then my toddler finds the snowflakes",
    "a": "Aron Veer - September Song (slotrefrein 163,25-176,75 s)",
@@ -617,7 +665,11 @@
    "made": "2026-12-16",
    "yt_category": "COMEDY",
    "note": "September Song is bitterzoet (zomer voorbij), geen echt somber nummer; past bij het einde van het seizoen. Beeld shot 2 260 px omlaag geschoven met wazige strook zodat de hook het gezicht niet bedekt.",
-   "planned": "2027-01-08T12:20"
+   "planned": "2027-01-08T12:20",
+   "planner": {
+    "tiktok_youtube": 476752330,
+    "instagram": 476752343
+   }
   },
   {
    "format": "sfeerscene",
@@ -629,7 +681,7 @@
    "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a reading nook with a stack of books, a lamp and rain streaking down a tall window, city lights blurred outside",
    "related": "Late Night Library",
    "nr": 14,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Kael Hope - Paperback Rain (Piano For Reading, 17-44 s)",
    "b": "",
    "file": "reels/voorraad/14-reading-rain.mp4",
@@ -657,7 +709,11 @@
    ],
    "made": "2026-12-16",
    "yt_category": "MUSIC",
-   "planned": "2027-01-20T12:20"
+   "planned": "2027-01-20T12:20",
+   "planner": {
+    "tiktok_youtube": 476754662,
+    "instagram": 476754670
+   }
   },
   {
    "format": "songverhaal",
@@ -669,7 +725,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) woman late twenties finds an old paper plane in a book / 2) unfolds it at the window, reading the handwriting / 3) folds it again and throws it from a balcony into the winter sky",
    "related": "Campfire Songs",
    "nr": 15,
-   "status": "klaar",
+   "status": "gepland",
    "a": "River & Ash - Paper Planes (slotrefrein 106,5-128,5 s)",
    "b": "",
    "file": "reels/voorraad/15-paper-plane-letter.mp4",
@@ -697,11 +753,15 @@
    "made": "2026-12-16",
    "yt_category": "MUSIC",
    "note": "Slotrefrein in 3 shots van 7,25/7,25/7,5 s; beeld 3 200 px omlaag geschoven voor de hook.",
-   "planned": "2027-01-16T12:20"
+   "planned": "2027-01-16T12:20",
+   "planner": {
+    "tiktok_youtube": 476753937,
+    "instagram": 476753977
+   }
   },
   {
    "nr": 16,
-   "status": "klaar",
+   "status": "gepland",
    "window": "jan",
    "hook": "acting tough in the barber chair, then the barber starts harmonizing",
    "a": "Pip Squad - Rat King (slotrefrein 123,5-137,5 s)",
@@ -746,7 +806,11 @@
    "made": "2026-12-16",
    "yt_category": "COMEDY",
    "note": "Streetcorner Doo Wop gekozen omdat de grap om zingende kappers draait; beide beelden 280 px omlaag geschoven voor de hook.",
-   "planned": "2027-01-19T19:20"
+   "planned": "2027-01-19T19:20",
+   "planner": {
+    "tiktok_youtube": 476754646,
+    "instagram": 476754653
+   }
   },
   {
    "format": "artiest",
@@ -758,7 +822,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Vesper Skyline, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) silhouette on a rooftop above a neon city / 2) behind a synth on a car hood at night",
    "related": "Neon Night Drive",
    "nr": 17,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Vesper Skyline - Run The Night (laatste build plus drop 179-204,5 s)",
    "b": "",
    "file": "reels/voorraad/17-vesper-skyline-night-drive.mp4",
@@ -786,7 +850,11 @@
    ],
    "made": "2026-12-17",
    "yt_category": "MUSIC",
-   "planned": "2027-01-15T12:20"
+   "planned": "2027-01-15T12:20",
+   "planner": {
+    "tiktok_youtube": 476753562,
+    "instagram": 476753578
+   }
   },
   {
    "format": "drie-stemmingen",
@@ -800,7 +868,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman early thirties in the same living room on Friday night: 1) getting ready under neon light / 2) on the sofa in a blanket with candles / 3) dancing with friends",
    "related": "Soul and Funk Evening",
    "nr": 18,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Vesper Skyline - Afterglow",
    "b": "",
    "file": "reels/voorraad/18-friday-three-moods.mp4",
@@ -854,11 +922,15 @@
    ],
    "made": "2026-12-17",
    "yt_category": "MUSIC",
-   "planned": "2027-01-08T19:20"
+   "planned": "2027-01-08T19:20",
+   "planner": {
+    "tiktok_youtube": 476752364,
+    "instagram": 476752376
+   }
   },
   {
    "nr": 19,
-   "status": "klaar",
+   "status": "gepland",
    "window": "jan",
    "hook": "crying over my ex, then the group chat finds out",
    "a": "Keela James - 2 AM Call",
@@ -903,7 +975,11 @@
    ],
    "made": "2026-12-17",
    "yt_category": "COMEDY",
-   "planned": "2027-01-15T19:20"
+   "planned": "2027-01-15T19:20",
+   "planner": {
+    "tiktok_youtube": 476753863,
+    "instagram": 476753896
+   }
   },
   {
    "format": "sfeerscene",
@@ -915,7 +991,7 @@
    "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a tidy desk by a window at blue hour, notebook, tea, the first light over snowy rooftops",
    "related": "Morning Desk",
    "nr": 20,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Kael Hope - First Coffee (Deep Focus, Vol. 4 Morning Desk, 55-80 s)",
    "b": "",
    "file": "reels/voorraad/20-morning-desk.mp4",
@@ -942,7 +1018,11 @@
    ],
    "made": "2026-12-17",
    "yt_category": "MUSIC",
-   "planned": "2027-01-07T19:20"
+   "planned": "2027-01-07T19:20",
+   "planner": {
+    "tiktok_youtube": 476752062,
+    "instagram": 476752072
+   }
   },
   {
    "format": "songverhaal",
@@ -954,7 +1034,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man mid thirties notices a blue scarf on a coat hook / 2) holds it, sitting on the edge of the bed / 3) wears it walking through a snowy city street",
    "related": "Soul and Funk Evening",
    "nr": 21,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Jules & The Groove - The Blue Scarf",
    "b": "",
    "file": "reels/voorraad/21-blue-scarf.mp4",
@@ -995,11 +1075,15 @@
    ],
    "made": "2026-12-17",
    "yt_category": "MUSIC",
-   "planned": "2027-01-14T19:20"
+   "planned": "2027-01-14T19:20",
+   "planner": {
+    "tiktok_youtube": 476753517,
+    "instagram": 476753543
+   }
   },
   {
    "nr": 22,
-   "status": "klaar",
+   "status": "gepland",
    "window": "4-8 jan",
    "hook": "last day of the holidays vs. the first school run",
    "a": "Third Flame - Blackout",
@@ -1045,7 +1129,11 @@
    ],
    "made": "2026-12-17",
    "yt_category": "COMEDY",
-   "planned": "2027-01-04T12:20"
+   "planned": "2027-01-04T12:20",
+   "planner": {
+    "tiktok_youtube": 476751329,
+    "instagram": 476751615
+   }
   },
   {
    "format": "artiest",
@@ -1057,7 +1145,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Keela James, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) portrait at a vanity mirror with warm bulbs / 2) singing into a vintage microphone in a dim lounge",
    "related": "Late Night R&B",
    "nr": 23,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Keela James - Boss Woman",
    "b": "",
    "file": "reels/voorraad/23-keela-james-boss-woman.mp4",
@@ -1095,7 +1183,11 @@
    "made": "2026-12-17",
    "yt_category": "MUSIC",
    "note": "Geen aparte photo brief voor Keela James gevonden; look zelf bepaald: vrouw van 30, krullen in hoge puff, gouden hoepels, smaragdgroene satijnen blouse.",
-   "planned": "2027-01-04T19:20"
+   "planned": "2027-01-04T19:20",
+   "planner": {
+    "tiktok_youtube": 476751645,
+    "instagram": 476751655
+   }
   },
   {
    "format": "drie-stemmingen",
@@ -1109,7 +1201,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man late twenties behind the wheel of the same car: 1) dreamy at sunset / 2) rapping along / 3) hands raised at a red light",
    "related": "Windows Down",
    "nr": 24,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Aron Veer - Golden Hour Drive",
    "b": "",
    "file": "reels/voorraad/24-car-ride-three-moods.mp4",
@@ -1162,11 +1254,15 @@
    ],
    "made": "2026-12-17",
    "yt_category": "MUSIC",
-   "planned": "2027-01-22T19:20"
+   "planned": "2027-01-22T19:20",
+   "planner": {
+    "tiktok_youtube": 476755162,
+    "instagram": 476755184
+   }
   },
   {
    "nr": 25,
-   "status": "klaar",
+   "status": "gepland",
    "window": "18 jan",
    "hook": "Blue Monday at the gym, then the worship guys take the aux",
    "a": "Aron Veer - January Light",
@@ -1209,7 +1305,11 @@
    "made": "2026-12-18",
    "yt_category": "COMEDY",
    "note_made": "River & Ash - Little Things vervangen door Aron Veer - January Light (Little Things is een liefdesliedje)",
-   "planned": "2027-01-18T12:20"
+   "planned": "2027-01-18T12:20",
+   "planner": {
+    "tiktok_youtube": 476754306,
+    "instagram": 476754317
+   }
   },
   {
    "format": "sfeerscene",
@@ -1221,7 +1321,7 @@
    "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: view from a train window at night, snowy fields and a lit village passing, reflection of a reading lamp in the glass",
    "related": "Night Train",
    "nr": 26,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Kael Hope - Night Train",
    "b": "",
    "file": "reels/voorraad/26-night-train-snow.mp4",
@@ -1248,7 +1348,11 @@
    ],
    "made": "2026-12-18",
    "yt_category": "MUSIC",
-   "planned": "2027-01-23T12:20"
+   "planned": "2027-01-23T12:20",
+   "planner": {
+    "tiktok_youtube": 476755196,
+    "instagram": 476755203
+   }
   },
   {
    "format": "songverhaal",
@@ -1260,7 +1364,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) woman late twenties staring at grey sky from bed / 2) opening the curtains to sudden sunlight / 3) cycling along a canal with her face in the sun",
    "related": "Windows Down",
    "nr": 27,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Aron Veer - Spring Again",
    "b": "",
    "file": "reels/voorraad/27-spring-again-first-day.mp4",
@@ -1300,11 +1404,15 @@
    ],
    "made": "2026-12-18",
    "yt_category": "MUSIC",
-   "planned": "2027-01-20T19:20"
+   "planned": "2027-01-20T19:20",
+   "planner": {
+    "tiktok_youtube": 476754850,
+    "instagram": 476754861
+   }
   },
   {
    "nr": 28,
-   "status": "klaar",
+   "status": "gepland",
    "window": "1-10 jan",
    "hook": "writing down everything that went wrong, then my roommate's new-me era",
    "a": "SRHZ - The Shorter List",
@@ -1346,7 +1454,11 @@
    ],
    "made": "2026-12-18",
    "yt_category": "COMEDY",
-   "planned": "2027-01-02T12:20"
+   "planned": "2027-01-02T12:20",
+   "planner": {
+    "tiktok_youtube": 476750956,
+    "instagram": 476750968
+   }
   },
   {
    "format": "artiest",
@@ -1358,7 +1470,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Nachtspraak, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) masked portrait under a streetlight in a Dutch canal street at night / 2) on a bridge looking over dark water",
    "related": "Een Jaar In Nederland",
    "nr": 29,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Nachtspraak - Repelsteeltje (Duistere Sprookjes, slotrefrein 125-149 s)",
    "b": "",
    "file": "reels/voorraad/29-nachtspraak-canal-night.mp4",
@@ -1386,7 +1498,11 @@
    ],
    "made": "2026-12-18",
    "yt_category": "MUSIC",
-   "planned": "2027-01-06T19:20"
+   "planned": "2027-01-06T19:20",
+   "planner": {
+    "tiktok_youtube": 476751733,
+    "instagram": 476752015
+   }
   },
   {
    "format": "drie-stemmingen",
@@ -1400,7 +1516,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman mid thirties by the same rainy window: 1) asleep under a blanket / 2) looking at old photos / 3) singing into a wooden spoon",
    "related": "Barbershop Sundays",
    "nr": 30,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Lullwick - Rain For Sleeping",
    "b": "",
    "file": "reels/voorraad/30-rainy-sunday-three-moods.mp4",
@@ -1454,11 +1570,15 @@
    ],
    "made": "2026-12-18",
    "yt_category": "MUSIC",
-   "planned": "2027-01-03T12:20"
+   "planned": "2027-01-03T12:20",
+   "planner": {
+    "tiktok_youtube": 476751259,
+    "instagram": 476751271
+   }
   },
   {
    "nr": 31,
-   "status": "klaar",
+   "status": "gepland",
    "window": "20 jan-1 feb",
    "hook": "leg day in January, then my girlfriends drag me to Galentine's",
    "a": "Cardinal Lowend - I Held The Whole Thing Up (Without an Apology, laatste drop 201,25-214,75 s)",
@@ -1502,7 +1622,11 @@
    ],
    "made": "2026-12-18",
    "yt_category": "COMEDY",
-   "planned": "2027-01-21T12:20"
+   "planned": "2027-01-21T12:20",
+   "planner": {
+    "tiktok_youtube": 476754883,
+    "instagram": 476754893
+   }
   },
   {
    "format": "sfeerscene",
@@ -1514,7 +1638,7 @@
    "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a narrow cobblestone street in the rain at dusk, glowing shop windows, an umbrella left by a door",
    "related": "Rainy Evening in an Old Town",
    "nr": 32,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Lullwick - Night Drizzle (Rain & Piano, 70-95 s)",
    "b": "",
    "file": "reels/voorraad/32-rainy-old-town.mp4",
@@ -1542,7 +1666,11 @@
    ],
    "made": "2026-12-18",
    "yt_category": "MUSIC",
-   "planned": "2027-01-09T12:20"
+   "planned": "2027-01-09T12:20",
+   "planner": {
+    "tiktok_youtube": 476752399,
+    "instagram": 476752416
+   }
   },
   {
    "format": "songverhaal",
@@ -1554,7 +1682,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man early thirties pacing in a small kitchen holding his phone / 2) answering, frozen / 3) dancing in the kitchen, arms up",
    "related": "Big Heart Small Town",
    "nr": 33,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Ty Montrose - Good News Coming",
    "b": "",
    "file": "reels/voorraad/33-good-news-call.mp4",
@@ -1594,11 +1722,15 @@
    ],
    "made": "2026-12-18",
    "yt_category": "MUSIC",
-   "planned": "2027-01-19T12:20"
+   "planned": "2027-01-19T12:20",
+   "planner": {
+    "tiktok_youtube": 476754620,
+    "instagram": 476754632
+   }
   },
   {
    "nr": 34,
-   "status": "klaar",
+   "status": "gepland",
    "window": "jan",
    "hook": "acting like a pro on my first day snowboarding",
    "a": "Pip Squad - War Cry (BLOODLINE ANTHEM)",
@@ -1641,7 +1773,11 @@
    ],
    "made": "2026-12-18",
    "yt_category": "COMEDY",
-   "planned": "2027-01-12T19:20"
+   "planned": "2027-01-12T19:20",
+   "planner": {
+    "tiktok_youtube": 476753076,
+    "instagram": 476753091
+   }
   },
   {
    "format": "artiest",
@@ -1653,7 +1789,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Pip Squad, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) the crew posing on a playground climbing frame at dusk / 2) mid-dance in a parking garage",
    "related": "Latin Hip Hop Mix",
    "nr": 35,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Pip Squad - Kingdom Out The Mud (Rat King)",
    "b": "",
    "file": "reels/voorraad/35-meet-pip-squad.mp4",
@@ -1690,7 +1826,11 @@
    "made": "2026-12-18",
    "yt_category": "MUSIC",
    "note": "Rat King zelf al gebruikt in item 16; Boss Up valt af (expliciete coupletten), dus Kingdom Out The Mud (schoon refrein, slotrefrein 128,5-151,5 s). Geen photo brief voor Pip Squad: look zelf bepaald (rode puffer met bucket hat, vlechten met groen trainingspak, buzz cut met ronde bril en gele hoodie, krullende high-top met spijkerjack).",
-   "planned": "2027-01-02T19:20"
+   "planned": "2027-01-02T19:20",
+   "planner": {
+    "tiktok_youtube": 476750983,
+    "instagram": 476751229
+   }
   },
   {
    "format": "drie-stemmingen",
@@ -1704,7 +1844,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man early thirties cooking in the same kitchen: 1) smooth chef moves / 2) dancing with a pan / 3) chaos with flour everywhere",
    "related": "Soul and Funk Evening",
    "nr": 36,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Jules & The Groove - Sunday Strut",
    "b": "",
    "file": "reels/voorraad/36-sunday-kitchen-three-moods.mp4",
@@ -1757,11 +1897,15 @@
    ],
    "made": "2026-12-18",
    "yt_category": "MUSIC",
-   "planned": "2027-01-25T19:20"
+   "planned": "2027-01-25T19:20",
+   "planner": {
+    "tiktok_youtube": 476755413,
+    "instagram": 476755416
+   }
   },
   {
    "nr": 37,
-   "status": "klaar",
+   "status": "gepland",
    "window": "jan",
    "hook": "scraping ice off my car at 7am, then the neighbor kids get a snow day",
    "a": "Cardinal Lowend - The Storm Won't Take Me",
@@ -1806,7 +1950,11 @@
    ],
    "yt_category": "COMEDY",
    "made": "2026-12-20",
-   "planned": "2027-01-23T19:20"
+   "planned": "2027-01-23T19:20",
+   "planner": {
+    "tiktok_youtube": 476755215,
+    "instagram": 476755227
+   }
   },
   {
    "format": "sfeerscene",
@@ -1818,7 +1966,7 @@
    "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a moonlit bay with calm waves, a small lighthouse, stars above",
    "related": "Moonlit Bay",
    "nr": 38,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Lullwick - Moonlit Bay",
    "b": "",
    "file": "reels/voorraad/38-moonlit-bay.mp4",
@@ -1845,7 +1993,11 @@
    ],
    "yt_category": "MUSIC",
    "made": "2026-12-20",
-   "planned": "2027-01-18T19:20"
+   "planned": "2027-01-18T19:20",
+   "planner": {
+    "tiktok_youtube": 476754350,
+    "instagram": 476754358
+   }
   },
   {
    "format": "songverhaal",
@@ -1857,7 +2009,7 @@
    "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) woman late twenties tired on a bus after work / 2) listening to a voicemail, eyes welling up / 3) laughing on the phone with her mom walking home",
    "related": "Family Album",
    "nr": 39,
-   "status": "klaar",
+   "status": "gepland",
    "a": "Mira Collins - Proud Of You",
    "b": "",
    "file": "reels/voorraad/39-moms-voicemail.mp4",
@@ -1898,11 +2050,15 @@
    ],
    "yt_category": "MUSIC",
    "made": "2026-12-20",
-   "planned": "2027-01-17T12:20"
+   "planned": "2027-01-17T12:20",
+   "planner": {
+    "tiktok_youtube": 476754272,
+    "instagram": 476754289
+   }
   },
   {
    "nr": 40,
-   "status": "klaar",
+   "status": "gepland",
    "window": "jan",
    "hook": "too cool for my mom's birthday, then the slideshow starts",
    "a": "Pip Squad - Main Character",
@@ -1947,7 +2103,11 @@
    ],
    "yt_category": "COMEDY",
    "made": "2026-12-20",
-   "planned": "2027-01-24T19:20"
+   "planned": "2027-01-24T19:20",
+   "planner": {
+    "tiktok_youtube": 476755388,
+    "instagram": 476755398
+   }
   },
   {
    "format": "artiest",
