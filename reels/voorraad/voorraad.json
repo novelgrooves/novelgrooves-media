@@ -2865,66 +2865,207 @@
     },
     {
       "nr": 61,
-      "status": "todo",
+      "status": "klaar",
       "window": "jan",
       "hook": "marathon training in January, then the group chat cancels",
-      "a": "Cardinal Lowend - track uit Running Pace 174",
-      "b": "The Punchliners - Group Chat Drama",
-      "scene": "Woman early thirties running through icy rain / on the sofa in pajamas with pizza, reading her phone, relieved",
+      "a": "Cardinal Lowend - Last Kilometre (Running Pace 174, laatste drop 188-201 s)",
+      "b": "The Punchliners - Group Chat Drama (0-16,5 s, 4 dB harder)",
+      "scene": "Woman early thirties running along a canal in icy rain / on the sofa in the same running jacket with pizza, reading her phone, relieved",
       "related": "Running Music 174 BPM",
       "format": "meme",
       "songs": [
-        "Cardinal Lowend - track uit Running Pace 174",
-        "The Punchliners - Group Chat Drama"
+        "Cardinal Lowend - Last Kilometre (Running Pace 174, laatste drop 188-201 s)",
+        "The Punchliners - Group Chat Drama (0-16,5 s, 4 dB harder)"
       ],
-      "planned": "2027-01-31T19:20"
+      "planned": "2027-01-31T19:20",
+      "note": "Group Chat Drama is ook B in item 19; bewust gehouden omdat de grap erom draait.",
+      "file": "reels/voorraad/61-marathon-training-cancelled.mp4",
+      "label_a": "Cardinal Lowend - Last Kilometre",
+      "label_b": "The Punchliners - Group Chat Drama",
+      "cut_a": [
+        188.0,
+        201.0
+      ],
+      "cut_b": [
+        0.0,
+        16.5
+      ],
+      "bpm_b": 124,
+      "caption": "Twelve kilometres in the rain, fully committed. Then one message: run is off, sorry guys.\n\nCardinal Lowend - Last Kilometre\nThe Punchliners - Group Chat Drama\n\n#running #marathontraining #january #relatable #funny #novelgrooves",
+      "tiktok_title": "best news all week",
+      "yt_title": "marathon training in January, then the group chat cancels",
+      "yt_tags": [
+        "running",
+        "marathon training",
+        "january",
+        "group chat",
+        "funny",
+        "relatable",
+        "drum and bass",
+        "comedy pop",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Cardinal Lowend",
+        "The Punchliners"
+      ],
+      "made": "2026-12-21",
+      "yt_category": "COMEDY"
     },
     {
       "format": "sfeerscene",
       "window": "jan",
       "hook": "music for a midnight drive through the snow",
       "songs": [
-        "Vesper Skyline - Northern Lights (laatste volle sectie)"
+        "Vesper Skyline - Northern Lights (laatste drop 165-191 s)"
       ],
       "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: neon-lit empty highway at midnight with falling snow, faint green aurora above the city",
       "related": "Neon Night Drive",
       "nr": 62,
-      "status": "todo",
-      "a": "Vesper Skyline - Northern Lights (laatste volle sectie)",
+      "status": "klaar",
+      "a": "Vesper Skyline - Northern Lights",
       "b": "",
-      "planned": "2027-01-21T19:20"
+      "planned": "2027-01-21T19:20",
+      "file": "reels/voorraad/62-midnight-drive-snow.mp4",
+      "label_a": "Vesper Skyline - Northern Lights",
+      "cut_a": [
+        165.0,
+        191.0
+      ],
+      "caption": "Empty road, falling snow, a little green in the sky. Keep driving.\n\nVesper Skyline - Northern Lights\n\n#nightdrive #northernlights #melodicedm #wintervibes #moodmusic #novelgrooves",
+      "tiktok_title": "one more exit",
+      "yt_title": "music for a midnight drive through the snow",
+      "yt_tags": [
+        "night drive",
+        "northern lights",
+        "melodic edm",
+        "winter",
+        "driving music",
+        "vesper skyline",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Vesper Skyline"
+      ],
+      "made": "2026-12-21",
+      "yt_category": "MUSIC"
     },
     {
       "format": "artiest",
       "window": "jan, zondag",
       "hook": "meet Hemelblad: Dutch worship for kitchen-table mornings",
       "songs": [
-        "Hemelblad - Elke Ochtend Nieuw (refrein)"
+        "Hemelblad - Elke Ochtend Nieuw (slotrefrein 136-160 s)"
       ],
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Hemelblad, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) group portrait around a kitchen table with coffee and an open Bible / 2) singing together by a window at sunrise",
       "related": "Morning Worship",
       "nr": 63,
-      "status": "todo",
-      "a": "Hemelblad - Elke Ochtend Nieuw (refrein)",
+      "status": "klaar",
+      "a": "Hemelblad - Elke Ochtend Nieuw",
       "b": "",
-      "planned": "2027-01-17T19:20"
+      "planned": "2027-01-17T19:20",
+      "file": "reels/voorraad/63-meet-hemelblad.mp4",
+      "label_a": "Hemelblad - Elke Ochtend Nieuw",
+      "cut_a": [
+        136.0,
+        160.0
+      ],
+      "cuts": [
+        [
+          136.0,
+          148.0
+        ],
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "bpm_b": 84,
+      "note": "Geen photo brief voor Hemelblad: look zelf bepaald (vier vrienden rond de dertig, keukentafel, gitaar).",
+      "caption": "Coffee, a kitchen table and a song about mercy that is new every morning. Hemelblad are characters created by Lars Curfs; the visuals were made with AI.\n\nHemelblad - Elke Ochtend Nieuw\n\n#worship #dutchworship #morningworship #christianmusic #newmusic #novelgrooves",
+      "tiktok_title": "coffee first, then the harmonies",
+      "yt_title": "meet Hemelblad: Dutch worship for kitchen-table mornings",
+      "yt_tags": [
+        "hemelblad",
+        "dutch worship",
+        "worship",
+        "christian music",
+        "morning worship",
+        "acoustic",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Hemelblad"
+      ],
+      "made": "2026-12-21",
+      "yt_category": "MUSIC"
     },
     {
       "format": "drie-stemmingen",
       "window": "2-15 jan",
       "hook": "same office drinks, three moods. which one are you?",
       "songs": [
-        "Pip Squad - track uit Solstice EP",
-        "The Royal Avenue Bigband - track uit Swinging New Year",
-        "Kael Hope - Candle Hour"
+        "Pip Squad - Hibernation (Solstice EP, openingsrefrein 0,5-9 s)",
+        "The Royal Avenue Bigband - Countdown Swing (Swinging New Year, 60-68,5 s)",
+        "Kael Hope - Candle Hour (140-148,5 s)"
       ],
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman early thirties at the same January office drinks: 1) cool in the corner / 2) swing dancing with a colleague / 3) quietly eating all the snacks",
       "related": "New Year's Eve Jazz",
       "nr": 64,
-      "status": "todo",
-      "a": "Pip Squad - track uit Solstice EP",
+      "status": "klaar",
+      "a": "Pip Squad - Hibernation",
       "b": "",
-      "planned": "2027-01-05T19:20"
+      "planned": "2027-01-05T19:20",
+      "file": "reels/voorraad/64-office-drinks-three-moods.mp4",
+      "label_a": "Pip Squad - Hibernation",
+      "labels": [
+        "Pip Squad - Hibernation",
+        "The Royal Avenue Bigband - Countdown Swing",
+        "Kael Hope - Candle Hour"
+      ],
+      "cuts": [
+        [
+          0.5,
+          9.0
+        ],
+        [
+          60.0,
+          68.5
+        ],
+        [
+          140.0,
+          148.5
+        ]
+      ],
+      "bpms": [
+        80,
+        164,
+        68
+      ],
+      "cut_a": [
+        0.5,
+        9.0
+      ],
+      "caption": "Same office drinks, same blazer, three completely different nights. Be honest: 1, 2 or 3?\n\nPip Squad - Hibernation\nThe Royal Avenue Bigband - Countdown Swing\nKael Hope - Candle Hour\n\n#officeparty #worklife #whichoneareyou #newyear #moodmusic #novelgrooves",
+      "tiktok_title": "3, always 3",
+      "yt_title": "same office drinks, three moods. which one are you?",
+      "yt_tags": [
+        "office party",
+        "work drinks",
+        "three moods",
+        "which one are you",
+        "swing",
+        "hip hop",
+        "piano",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Pip Squad",
+        "The Royal Avenue Bigband",
+        "Kael Hope"
+      ],
+      "made": "2026-12-21",
+      "yt_category": "MUSIC"
     }
   ]
 }
