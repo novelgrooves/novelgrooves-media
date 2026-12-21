@@ -2747,31 +2747,115 @@
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Zuko Mavi, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) portrait on a rooftop at golden hour over a township / 2) DJ-ing at a small street party",
       "related": "Amapiano Sunset",
       "nr": 53,
-      "status": "todo",
-      "a": "Zuko Mavi - Joburg Nights (refrein)",
+      "status": "klaar",
+      "a": "Zuko Mavi - Joburg Nights (145-169,75 s)",
       "b": "",
-      "planned": "2027-01-30T12:20"
+      "planned": "2027-01-30T12:20",
+      "file": "reels/voorraad/53-meet-zuko-mavi.mp4",
+      "label_a": "Zuko Mavi - Joburg Nights",
+      "cut_a": [
+        145.0,
+        169.75
+      ],
+      "cuts": [
+        [
+          145.0,
+          157.25
+        ],
+        [
+          157.25,
+          169.75
+        ]
+      ],
+      "bpm_b": 113,
+      "caption": "Golden hour on the roof, log drums in the street by dark. Zuko Mavi is a character created by Lars Curfs; the visuals were made with AI.\n\nZuko Mavi - Joburg Nights\n\n#amapiano #southafricanmusic #afrohouse #logdrum #newmusic #novelgrooves",
+      "tiktok_title": "rooftop at sunset, street party by dark",
+      "yt_title": "meet Zuko Mavi: Sunday afternoons in Soweto, all year long",
+      "yt_tags": [
+        "zuko mavi",
+        "amapiano",
+        "south african music",
+        "afro house",
+        "log drum",
+        "joburg nights",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Zuko Mavi"
+      ],
+      "made": "2026-12-21",
+      "yt_category": "MUSIC"
     },
     {
       "format": "drie-stemmingen",
       "window": "jan",
       "hook": "same date night, three moods. which one are you?",
       "songs": [
-        "Keela James - track uit Late Night R&B (niet Candle Talk)",
-        "Mira Collins - track uit Wedding Songs",
-        "The Velvet Regents - Crown Of Thunder"
+        "Keela James - Slow Burn (Late Night R&B, 132-140,5 s)",
+        "Mira Collins - I Do (Wedding Songs, 113-121,5 s)",
+        "The Velvet Regents - Crown Of Thunder (slotrefrein 199-207,5 s)"
       ],
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: couple early thirties at the same restaurant table: 1) candlelit and smooth / 2) tearful proposal vibes / 3) air guitar with breadsticks",
       "related": "Wedding Songs",
       "nr": 54,
-      "status": "todo",
-      "a": "Keela James - track uit Late Night R&B (niet Candle Talk)",
+      "status": "klaar",
+      "a": "Keela James - Slow Burn",
       "b": "",
-      "planned": "2027-01-27T12:20"
+      "planned": "2027-01-27T12:20",
+      "file": "reels/voorraad/54-date-night-three-moods.mp4",
+      "label_a": "Keela James - Slow Burn",
+      "labels": [
+        "Keela James - Slow Burn",
+        "Mira Collins - I Do",
+        "The Velvet Regents - Crown Of Thunder"
+      ],
+      "cuts": [
+        [
+          132.0,
+          140.5
+        ],
+        [
+          113.0,
+          121.5
+        ],
+        [
+          199.0,
+          207.5
+        ]
+      ],
+      "bpms": [
+        68,
+        76,
+        140
+      ],
+      "cut_a": [
+        132.0,
+        140.5
+      ],
+      "caption": "Same table, same breadsticks, three very different evenings. Be honest: 1, 2 or 3?\n\nKeela James - Slow Burn\nMira Collins - I Do\nThe Velvet Regents - Crown Of Thunder\n\n#datenight #whichoneareyou #moodmusic #proposal #rnb #novelgrooves",
+      "tiktok_title": "the breadstick solo was not planned",
+      "yt_title": "same date night, three moods. which one are you?",
+      "yt_tags": [
+        "date night",
+        "three moods",
+        "which one are you",
+        "proposal",
+        "r&b",
+        "love songs",
+        "rock",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Keela James",
+        "Mira Collins",
+        "The Velvet Regents"
+      ],
+      "made": "2026-12-21",
+      "yt_category": "MUSIC"
     },
     {
       "nr": 55,
-      "status": "todo",
+      "status": "klaar",
       "window": "20 jan-1 feb",
       "hook": "mysterious costume party entrance vs. 2 minutes later",
       "a": "Vesper Skyline - Neon Equinox",
@@ -2783,22 +2867,75 @@
         "Vesper Skyline - Neon Equinox",
         "The Punchliners - Costume Fail"
       ],
-      "planned": "2027-01-30T19:20"
+      "planned": "2027-01-30T19:20",
+      "file": "reels/voorraad/55-costume-party-entrance.mp4",
+      "label_a": "Vesper Skyline - Neon Equinox",
+      "label_b": "The Punchliners - Costume Fail",
+      "cut_a": [
+        185.25,
+        199.5
+      ],
+      "cut_b": [
+        0.0,
+        16.5
+      ],
+      "bpm_b": 122,
+      "caption": "Walked in like the main villain. Left like a cautionary tale.\n\nVesper Skyline - Neon Equinox\nThe Punchliners - Costume Fail\n\n#costumeparty #costumefail #partyfail #relatable #funny #novelgrooves",
+      "tiktok_title": "the cape had other plans",
+      "yt_title": "mysterious costume party entrance vs. 2 minutes later",
+      "yt_tags": [
+        "costume party",
+        "costume fail",
+        "party fail",
+        "funny",
+        "synthwave",
+        "comedy song",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Vesper Skyline",
+        "The Punchliners"
+      ],
+      "made": "2026-12-21",
+      "yt_category": "COMEDY"
     },
     {
       "format": "sfeerscene",
       "window": "jan",
       "hook": "music for a quiet morning prayer",
       "songs": [
-        "Promise Worship - rustigste track uit Every Morning"
+        "Promise Worship - Here In Your Presence (Every Morning, 4,5-28,75 s)"
       ],
       "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: an empty wooden chapel bench by a window with soft winter sunrise, an open book and a candle",
       "related": "Morning Worship",
       "nr": 56,
-      "status": "todo",
-      "a": "Promise Worship - rustigste track uit Every Morning",
+      "status": "klaar",
+      "a": "Promise Worship - Here In Your Presence (Every Morning, 4,5-28,75 s)",
       "b": "",
-      "planned": "2027-01-28T19:20"
+      "planned": "2027-01-28T19:20",
+      "file": "reels/voorraad/56-quiet-morning-prayer.mp4",
+      "label_a": "Promise Worship - Here In Your Presence",
+      "cut_a": [
+        4.5,
+        28.75
+      ],
+      "caption": "An empty bench, a candle and the first light of the day. Quiet my heart.\n\nPromise Worship - Here In Your Presence\n\n#worshipmusic #morningprayer #quiettime #christianmusic #moodmusic #novelgrooves",
+      "tiktok_title": "before the house wakes up",
+      "yt_title": "music for a quiet morning prayer",
+      "yt_tags": [
+        "worship music",
+        "morning prayer",
+        "quiet time",
+        "christian music",
+        "promise worship",
+        "devotional",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Promise Worship"
+      ],
+      "made": "2026-12-21",
+      "yt_category": "MUSIC"
     },
     {
       "format": "songverhaal",
