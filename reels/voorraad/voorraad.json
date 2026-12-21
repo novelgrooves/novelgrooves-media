@@ -2521,65 +2521,189 @@
     },
     {
       "nr": 49,
-      "status": "todo",
+      "status": "klaar",
       "window": "jan",
       "hook": "acting like a mafia boss at my sister's wedding, then the first dance",
-      "a": "Cardinal Lowend - track uit The Don",
-      "b": "Mira Collins - track uit Wedding Songs",
+      "a": "Cardinal Lowend - The Don",
+      "b": "Mira Collins - First Dance (Wedding Songs)",
       "scene": "Man in dark suit and sunglasses at a wedding table / crying during the first dance, holding a tissue",
       "related": "Wedding Songs",
       "format": "meme",
       "songs": [
-        "Cardinal Lowend - track uit The Don",
-        "Mira Collins - track uit Wedding Songs"
+        "Cardinal Lowend - The Don (120,5-134 s)",
+        "Mira Collins - First Dance (Wedding Songs, 0-16,5 s, 4 dB harder)"
       ],
-      "planned": "2027-02-01T19:20"
+      "planned": "2027-02-01T19:20",
+      "file": "reels/voorraad/49-mafia-boss-first-dance.mp4",
+      "label_a": "Cardinal Lowend - The Don",
+      "label_b": "Mira Collins - First Dance",
+      "cut_a": [
+        120.5,
+        134.0
+      ],
+      "cut_b": [
+        0.0,
+        16.5
+      ],
+      "bpm_b": 84,
+      "caption": "Sunglasses on, espresso in hand, untouchable. Then the lights went low and my little sister took the floor.\n\nCardinal Lowend - The Don\nMira Collins - First Dance\n\n#weddingday #firstdance #bigbrother #relatable #funnyreels #novelgrooves",
+      "tiktok_title": "the don has a soft spot",
+      "yt_title": "acting like a mafia boss at my sister's wedding, then the first dance",
+      "yt_tags": [
+        "wedding",
+        "first dance",
+        "big brother",
+        "funny",
+        "relatable",
+        "meme",
+        "Cardinal Lowend",
+        "Mira Collins",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Cardinal Lowend",
+        "Mira Collins"
+      ],
+      "made": "2026-12-21",
+      "yt_category": "COMEDY"
     },
     {
       "format": "sfeerscene",
       "window": "jan, werkdag",
       "hook": "music for studying when it's dark at 4pm",
       "songs": [
-        "Paperleaf - track uit Lofi Study Session"
+        "Paperleaf - Desk Lamp (Lofi Study Session, 25-51 s)"
       ],
       "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a student desk under a lamp at 4pm winter darkness, open notebooks, headphones, a mug, rain on the window",
       "related": "Lofi Study Session",
       "nr": 50,
-      "status": "todo",
-      "a": "Paperleaf - track uit Lofi Study Session",
+      "status": "klaar",
+      "a": "Paperleaf - Desk Lamp (Lofi Study Session, 25-51 s)",
       "b": "",
-      "planned": "2027-01-06T12:20"
+      "planned": "2027-01-06T12:20",
+      "file": "reels/voorraad/50-study-dark-4pm.mp4",
+      "label_a": "Paperleaf - Desk Lamp",
+      "cut_a": [
+        25.0,
+        51.0
+      ],
+      "caption": "The sun gave up at four. The desk lamp didn't.\n\nPaperleaf - Desk Lamp\n\n#lofi #studymusic #studywithme #winterevening #moodmusic #novelgrooves",
+      "tiktok_title": "one more chapter before dinner",
+      "yt_title": "music for studying when it's dark at 4pm",
+      "yt_tags": [
+        "lofi",
+        "study music",
+        "lofi hip hop",
+        "winter",
+        "focus music",
+        "Paperleaf",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Paperleaf"
+      ],
+      "made": "2026-12-21",
+      "yt_category": "MUSIC"
     },
     {
       "format": "songverhaal",
       "window": "jan",
       "hook": "POV: it's January and you're living on memories of that summer",
       "songs": [
-        "Cole Brothers - Lemon Tree Porch (refrein)"
+        "Cole Brothers - Lemon Tree Porch (slotrefrein 141,5-167,5 s)"
       ],
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man early thirties scraping ice off his car / 2) looking at a photo on his phone of a sunny porch with friends / 3) the same porch in summer, laughing with a lemonade (memory)",
       "related": "Barbershop Sundays",
       "nr": 51,
-      "status": "todo",
-      "a": "Cole Brothers - Lemon Tree Porch (refrein)",
+      "status": "klaar",
+      "a": "Cole Brothers - Lemon Tree Porch",
       "b": "",
-      "planned": "2027-01-22T12:20"
+      "planned": "2027-01-22T12:20",
+      "file": "reels/voorraad/51-lemon-tree-porch-january.mp4",
+      "label_a": "Cole Brothers - Lemon Tree Porch",
+      "cut_a": [
+        141.5,
+        167.5
+      ],
+      "cuts": [
+        [
+          141.5,
+          150.25
+        ],
+        [
+          150.25,
+          159.0
+        ],
+        [
+          159.0,
+          167.5
+        ]
+      ],
+      "caption": "Ice on the windscreen, lemonade in the camera roll. Six more months.\n\nCole Brothers - Lemon Tree Porch\n\n#songstory #summermemories #january #vintagesoul #newmusic #novelgrooves",
+      "tiktok_title": "scraping ice, thinking about lemonade",
+      "yt_title": "POV: it's January and you're living on memories of that summer",
+      "yt_tags": [
+        "song story",
+        "summer memories",
+        "january",
+        "vintage soul",
+        "close harmony",
+        "Cole Brothers",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Cole Brothers"
+      ],
+      "made": "2026-12-21",
+      "yt_category": "MUSIC"
     },
     {
       "nr": 52,
-      "status": "todo",
+      "status": "klaar",
       "window": "jan",
       "hook": "storm chasing in my car, then I fall asleep in the parking lot",
       "a": "Cardinal Lowend - Enough",
-      "b": "Lullwick - track uit Thunderstorm Sleep",
+      "b": "Lullwick - Heavy Rain Window (Thunderstorm Sleep)",
       "scene": "Man early thirties gripping the wheel in a storm / asleep with mouth open in the reclined seat",
       "related": "Thunderstorm Sleep",
       "format": "meme",
       "songs": [
-        "Cardinal Lowend - Enough",
-        "Lullwick - track uit Thunderstorm Sleep"
+        "Cardinal Lowend - Enough (laatste drop 256-269,5 s tot de harde stop)",
+        "Lullwick - Heavy Rain Window (Thunderstorm Sleep, 0-15 s, 4 dB harder)"
       ],
-      "planned": "2027-01-27T19:20"
+      "planned": "2027-01-27T19:20",
+      "file": "reels/voorraad/52-storm-chaser-asleep.mp4",
+      "label_a": "Cardinal Lowend - Enough",
+      "label_b": "Lullwick - Heavy Rain Window",
+      "cut_a": [
+        256.0,
+        269.5
+      ],
+      "cut_b": [
+        0.0,
+        15.0
+      ],
+      "bpm_b": 50,
+      "caption": "Chased the storm for forty minutes. The storm won, but only because the rain on the windshield was so relaxing.\n\nCardinal Lowend - Enough\nLullwick - Heavy Rain Window\n\n#stormchasing #thunderstorm #rainsounds #relatable #funnyreels #novelgrooves",
+      "tiktok_title": "the storm chased me to sleep",
+      "yt_title": "storm chasing in my car, then I fall asleep in the parking lot",
+      "yt_tags": [
+        "storm chasing",
+        "thunderstorm",
+        "rain sounds",
+        "sleep",
+        "funny",
+        "meme",
+        "Cardinal Lowend",
+        "Lullwick",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Cardinal Lowend",
+        "Lullwick"
+      ],
+      "made": "2026-12-21",
+      "yt_category": "COMEDY"
     },
     {
       "format": "artiest",
