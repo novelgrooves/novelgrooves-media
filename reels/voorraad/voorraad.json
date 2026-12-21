@@ -2942,63 +2942,218 @@
       "window": "jan",
       "hook": "POV: counting the days until the porch is warm again",
       "songs": [
-        "Jesse Larkfield - Front Porch Summer (refrein)"
+        "Jesse Larkfield - Front Porch Summer (slotrefrein 130-156 s)"
       ],
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man mid thirties looking out at a snowed-in porch with an empty rocking chair / 2) brushing snow off the chair / 3) sitting on it in a big coat with a guitar and coffee, grinning",
       "related": "Windows Down",
       "nr": 57,
-      "status": "todo",
-      "a": "Jesse Larkfield - Front Porch Summer (refrein)",
+      "status": "klaar",
+      "a": "Jesse Larkfield - Front Porch Summer",
       "b": "",
-      "planned": "2027-01-26T12:20"
+      "planned": "2027-01-26T12:20",
+      "file": "reels/voorraad/57-front-porch-in-january.mp4",
+      "label_a": "Jesse Larkfield - Front Porch Summer",
+      "cut_a": [
+        130.0,
+        156.0
+      ],
+      "cuts": [
+        [
+          130.0,
+          138.75
+        ],
+        [
+          138.75,
+          147.5
+        ],
+        [
+          147.5,
+          156.0
+        ]
+      ],
+      "caption": "The chair was buried, the coffee was hot and summer was still months away. He sat down anyway.\n\nJesse Larkfield - Front Porch Summer\n\n#songstory #country #frontporch #winter #newmusic #novelgrooves",
+      "tiktok_title": "porch season starts when I say so",
+      "yt_title": "POV: counting the days until the porch is warm again",
+      "yt_tags": [
+        "song story",
+        "country music",
+        "front porch",
+        "winter",
+        "rocking chair",
+        "jesse larkfield",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Jesse Larkfield"
+      ],
+      "made": "2026-12-21",
+      "yt_category": "MUSIC"
     },
     {
       "nr": 58,
-      "status": "todo",
+      "status": "klaar",
       "window": "jan",
       "hook": "heartbroken at the wedding reception, then grandpa asks me to dance",
-      "a": "Sadie Harlow - Thaw",
-      "b": "The Royal Avenue Bigband - ander track uit Wedding Swing",
+      "a": "Sadie Harlow - Thaw (slotrefrein 167-180 s)",
+      "b": "The Royal Avenue Bigband - Just Married Jive (Wedding Swing, 0-16,5 s, 4 dB harder)",
       "scene": "Woman late twenties alone at a reception table with mascara tears / grandpa twirls her on the dance floor",
       "related": "Wedding Swing",
       "format": "meme",
       "songs": [
-        "Sadie Harlow - Thaw",
-        "The Royal Avenue Bigband - ander track uit Wedding Swing"
+        "Sadie Harlow - Thaw (slotrefrein 167-180 s)",
+        "The Royal Avenue Bigband - Just Married Jive (Wedding Swing, 0-16,5 s, 4 dB harder)"
       ],
-      "planned": "2027-01-26T19:20"
+      "planned": "2027-01-26T19:20",
+      "file": "reels/voorraad/58-wedding-grandpa-dance.mp4",
+      "label_a": "Sadie Harlow - Thaw",
+      "label_b": "The Royal Avenue Bigband - Just Married Jive",
+      "cut_a": [
+        167.0,
+        180.0
+      ],
+      "cut_b": [
+        0.0,
+        16.5
+      ],
+      "bpm_b": 168,
+      "caption": "Mascara everywhere, plans to leave early. Grandpa had other plans.\n\nSadie Harlow - Thaw\nThe Royal Avenue Bigband - Just Married Jive\n\n#wedding #weddingguest #grandpa #relatable #funny #novelgrooves",
+      "tiktok_title": "grandpa fixed it",
+      "yt_title": "heartbroken at the wedding reception, then grandpa asks me to dance",
+      "yt_tags": [
+        "wedding",
+        "wedding reception",
+        "grandpa",
+        "dance",
+        "heartbroken",
+        "funny",
+        "big band",
+        "jive",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Sadie Harlow",
+        "The Royal Avenue Bigband"
+      ],
+      "made": "2026-12-21",
+      "yt_category": "COMEDY"
     },
     {
       "format": "artiest",
       "window": "jan",
       "hook": "meet Los Marindas: a family band from a seaside promenade",
       "songs": [
-        "Los Marindas - Noche De Malecón (refrein)"
+        "Los Marindas - Noche De Malecón (slotrefrein 131-155 s)"
       ],
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Los Marindas, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) the band portrait on a sea wall at sunset / 2) playing under string lights while couples dance",
       "related": "Ella Baila Lento",
       "nr": 59,
-      "status": "todo",
-      "a": "Los Marindas - Noche De Malecón (refrein)",
+      "status": "klaar",
+      "a": "Los Marindas - Noche De Malecón",
       "b": "",
-      "planned": "2027-01-28T12:20"
+      "planned": "2027-01-28T12:20",
+      "note": "Geen photo brief voor Los Marindas: look zelf bepaald (Cubaanse familieband van vier: opa met tres, zoon met trompet, vrouw met maracas, jonge man met bongo).",
+      "file": "reels/voorraad/59-meet-los-marindas.mp4",
+      "label_a": "Los Marindas - Noche De Malecón",
+      "cut_a": [
+        131.0,
+        155.0
+      ],
+      "cuts": [
+        [
+          131.0,
+          143.0
+        ],
+        [
+          143.0,
+          155.0
+        ]
+      ],
+      "bpm_b": 98,
+      "caption": "Three generations, one sea wall and a son that sounds like the waves. Los Marindas are characters created by Lars Curfs; the visuals were made with AI.\n\nLos Marindas - Noche De Malecón\n\n#cubanmusic #son #bolero #latinmusic #newmusic #novelgrooves",
+      "tiktok_title": "grandpa never misses a note",
+      "yt_title": "meet Los Marindas: a family band from a seaside promenade",
+      "yt_tags": [
+        "los marindas",
+        "cuban music",
+        "son cubano",
+        "bolero",
+        "latin music",
+        "family band",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Los Marindas"
+      ],
+      "made": "2026-12-21",
+      "yt_category": "MUSIC"
     },
     {
       "format": "drie-stemmingen",
       "window": "jan",
       "hook": "same snow day, three moods. which one are you?",
       "songs": [
-        "Cardinal Lowend - Frostbite",
-        "Kael Hope - The Water Calls",
-        "Cole Brothers - track uit Autumn In The Neighborhood"
+        "Cardinal Lowend - Frostbite (drop 138,5-147 s)",
+        "Cole Brothers - First Frost (Autumn In The Neighborhood, 120-128,5 s)",
+        "Cole Brothers - Friday Night Lights (Autumn In The Neighborhood, slotrefrein 140-148,5 s)"
       ],
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man early thirties in the same snowy front yard: 1) shoveling with rage / 2) quiet with a coffee watching snowfall / 3) snowball fight with neighbours",
       "related": "Barbershop Sundays",
       "nr": 60,
-      "status": "todo",
+      "status": "klaar",
       "a": "Cardinal Lowend - Frostbite",
       "b": "",
-      "planned": "2027-02-01T12:20"
+      "planned": "2027-02-01T12:20",
+      "note": "Kael Hope - The Water Calls (spookachtig koorambient) en een willekeurige Cole Brothers-track vervangen door First Frost (rustige ballad over de eerste vorst) en Friday Night Lights (uptempo).",
+      "file": "reels/voorraad/60-snow-day-three-moods.mp4",
+      "label_a": "Cardinal Lowend - Frostbite",
+      "labels": [
+        "Cardinal Lowend - Frostbite",
+        "Cole Brothers - First Frost",
+        "Cole Brothers - Friday Night Lights"
+      ],
+      "cuts": [
+        [
+          138.5,
+          147.0
+        ],
+        [
+          120.0,
+          128.5
+        ],
+        [
+          140.0,
+          148.5
+        ]
+      ],
+      "bpms": [
+        87,
+        80,
+        116
+      ],
+      "cut_a": [
+        138.5,
+        147.0
+      ],
+      "caption": "Same driveway, same snow, three completely different mornings. Be honest: 1, 2 or 3?\n\nCardinal Lowend - Frostbite\nCole Brothers - First Frost\nCole Brothers - Friday Night Lights\n\n#snowday #winter #whichoneareyou #snowballfight #moodmusic #novelgrooves",
+      "tiktok_title": "started at 1, ended at 3",
+      "yt_title": "same snow day, three moods. which one are you?",
+      "yt_tags": [
+        "snow day",
+        "winter",
+        "shoveling snow",
+        "snowball fight",
+        "three moods",
+        "which one are you",
+        "drum and bass",
+        "vintage soul",
+        "novelgrooves"
+      ],
+      "artists": [
+        "Cardinal Lowend",
+        "Cole Brothers"
+      ],
+      "made": "2026-12-21",
+      "yt_category": "MUSIC"
     },
     {
       "nr": 61,
