@@ -2119,7 +2119,7 @@
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Kael Hope, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) portrait at a piano in an empty theatre / 2) small figure on a misty hill at dawn, headphones on",
       "related": "Cinematic Moments",
       "nr": 41,
-      "status": "klaar",
+      "status": "gepland",
       "a": "Kael Hope - Don't Close Your Eyes (Don't Close Your Eyes (Original Motion Picture Score), 157-181 s)",
       "b": "",
       "planned": "2027-01-29T12:20",
@@ -2146,7 +2146,11 @@
         "Kael Hope"
       ],
       "made": "2026-12-20",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478189495,
+        "instagram": 478189514
+      }
     },
     {
       "format": "drie-stemmingen",
@@ -2160,7 +2164,7 @@
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman late twenties in the same gym: 1) sprinting on the treadmill / 2) lifting with eyes closed, praising / 3) lying on a mat, totally zen",
       "related": "Gym Worship",
       "nr": 42,
-      "status": "klaar",
+      "status": "gepland",
       "a": "Cardinal Lowend - Second Wind",
       "b": "",
       "planned": "2027-01-31T12:20",
@@ -2214,11 +2218,15 @@
         "Kael Hope"
       ],
       "made": "2026-12-20",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478189599,
+        "instagram": 478189630
+      }
     },
     {
       "nr": 43,
-      "status": "klaar",
+      "status": "gepland",
       "window": "jan",
       "hook": "acting tough at my cousin's wedding, then the dance starts",
       "a": "Nachtspraak - Koude Straten (slotrefrein 140-153,5 s)",
@@ -2261,7 +2269,11 @@
         "Papi Priem"
       ],
       "made": "2026-12-20",
-      "yt_category": "COMEDY"
+      "yt_category": "COMEDY",
+      "planner": {
+        "tiktok_youtube": 478189557,
+        "instagram": 478189570
+      }
     },
     {
       "format": "sfeerscene",
@@ -2273,7 +2285,7 @@
       "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a cozy kitchen with a pot of soup on the stove, steam, bread on a wooden board, snow falling outside",
       "related": "Slow Kitchen",
       "nr": 44,
-      "status": "klaar",
+      "status": "gepland",
       "a": "Kael Hope - Simmer (Slow Kitchen, 30-56 s)",
       "b": "",
       "planned": "2027-01-25T12:20",
@@ -2300,7 +2312,11 @@
         "Kael Hope"
       ],
       "made": "2026-12-20",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478188924,
+        "instagram": 478188945
+      }
     },
     {
       "format": "songverhaal",
@@ -2312,7 +2328,7 @@
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) couple early thirties, she wakes up to him making pancakes / 2) slow dancing in the kitchen in socks / 3) both laughing at the breakfast table with flour on their faces",
       "related": "Late Night R&B",
       "nr": 45,
-      "status": "klaar",
+      "status": "gepland",
       "a": "Keela James - Love You Like A Sunday",
       "b": "",
       "planned": "2027-01-10T19:20",
@@ -2352,11 +2368,15 @@
         "Keela James"
       ],
       "made": "2026-12-20",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478188158,
+        "instagram": 478188184
+      }
     },
     {
       "nr": 46,
-      "status": "klaar",
+      "status": "gepland",
       "window": "2-15 jan",
       "hook": "my bank account after the holidays vs. my sister's shopping bags",
       "a": "Aron Veer - Depression (slotrefrein 146-159,25 s)",
@@ -2401,7 +2421,11 @@
         "The Punchliners"
       ],
       "made": "2026-12-20",
-      "yt_category": "COMEDY"
+      "yt_category": "COMEDY",
+      "planner": {
+        "tiktok_youtube": 478188216,
+        "instagram": 478188241
+      }
     },
     {
       "format": "artiest",
@@ -2413,7 +2437,7 @@
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona The Velvet Regents, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) band portrait in velvet jackets on a red sofa / 2) on stage with a cape, guitar raised",
       "related": "Road Trip Rock",
       "nr": 47,
-      "status": "klaar",
+      "status": "gepland",
       "a": "The Velvet Regents - Here We Go (Brand New Game, slotrefrein 89,25-113,25 s)",
       "b": "",
       "planned": "2027-01-24T12:20",
@@ -2450,7 +2474,11 @@
         "The Velvet Regents"
       ],
       "made": "2026-12-20",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478188864,
+        "instagram": 478188886
+      }
     },
     {
       "format": "drie-stemmingen",
@@ -2464,7 +2492,7 @@
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man mid thirties at the same office desk: 1) deep focus with headphones / 2) daydreaming of a beach / 3) silently screaming at the laptop",
       "related": "Lofi Study Session",
       "nr": 48,
-      "status": "klaar",
+      "status": "gepland",
       "a": "Kael Hope - Study Hall",
       "b": "",
       "planned": "2027-01-14T12:20",
@@ -2517,7 +2545,11 @@
         "Third Flame"
       ],
       "made": "2026-12-20",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478188790,
+        "instagram": 478188816
+      }
     },
     {
       "nr": 49,
