@@ -2553,7 +2553,7 @@
     },
     {
       "nr": 49,
-      "status": "klaar",
+      "status": "gepland",
       "window": "jan",
       "hook": "acting like a mafia boss at my sister's wedding, then the first dance",
       "a": "Cardinal Lowend - The Don",
@@ -2597,7 +2597,11 @@
         "Mira Collins"
       ],
       "made": "2026-12-21",
-      "yt_category": "COMEDY"
+      "yt_category": "COMEDY",
+      "planner": {
+        "tiktok_youtube": 478232477,
+        "instagram": 478232506
+      }
     },
     {
       "format": "sfeerscene",
@@ -2609,7 +2613,7 @@
       "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: a student desk under a lamp at 4pm winter darkness, open notebooks, headphones, a mug, rain on the window",
       "related": "Lofi Study Session",
       "nr": 50,
-      "status": "klaar",
+      "status": "gepland",
       "a": "Paperleaf - Desk Lamp (Lofi Study Session, 25-51 s)",
       "b": "",
       "planned": "2027-01-06T12:20",
@@ -2635,7 +2639,11 @@
         "Paperleaf"
       ],
       "made": "2026-12-21",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478229343,
+        "instagram": 478229379
+      }
     },
     {
       "format": "songverhaal",
@@ -2647,7 +2655,7 @@
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man early thirties scraping ice off his car / 2) looking at a photo on his phone of a sunny porch with friends / 3) the same porch in summer, laughing with a lemonade (memory)",
       "related": "Barbershop Sundays",
       "nr": 51,
-      "status": "klaar",
+      "status": "gepland",
       "a": "Cole Brothers - Lemon Tree Porch",
       "b": "",
       "planned": "2027-01-22T12:20",
@@ -2687,11 +2695,15 @@
         "Cole Brothers"
       ],
       "made": "2026-12-21",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478230284,
+        "instagram": 478230313
+      }
     },
     {
       "nr": 52,
-      "status": "klaar",
+      "status": "gepland",
       "window": "jan",
       "hook": "storm chasing in my car, then I fall asleep in the parking lot",
       "a": "Cardinal Lowend - Enough",
@@ -2735,7 +2747,11 @@
         "Lullwick"
       ],
       "made": "2026-12-21",
-      "yt_category": "COMEDY"
+      "yt_category": "COMEDY",
+      "planner": {
+        "tiktok_youtube": 478231338,
+        "instagram": 478231367
+      }
     },
     {
       "format": "artiest",
@@ -2747,7 +2763,7 @@
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Zuko Mavi, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) portrait on a rooftop at golden hour over a township / 2) DJ-ing at a small street party",
       "related": "Amapiano Sunset",
       "nr": 53,
-      "status": "klaar",
+      "status": "gepland",
       "a": "Zuko Mavi - Joburg Nights (145-169,75 s)",
       "b": "",
       "planned": "2027-01-30T12:20",
@@ -2784,7 +2800,11 @@
         "Zuko Mavi"
       ],
       "made": "2026-12-21",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478231509,
+        "instagram": 478231541
+      }
     },
     {
       "format": "drie-stemmingen",
@@ -2798,7 +2818,7 @@
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: couple early thirties at the same restaurant table: 1) candlelit and smooth / 2) tearful proposal vibes / 3) air guitar with breadsticks",
       "related": "Wedding Songs",
       "nr": 54,
-      "status": "klaar",
+      "status": "gepland",
       "a": "Keela James - Slow Burn",
       "b": "",
       "planned": "2027-01-27T12:20",
@@ -2851,11 +2871,15 @@
         "The Velvet Regents"
       ],
       "made": "2026-12-21",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478230495,
+        "instagram": 478230522
+      }
     },
     {
       "nr": 55,
-      "status": "klaar",
+      "status": "gepland",
       "window": "20 jan-1 feb",
       "hook": "mysterious costume party entrance vs. 2 minutes later",
       "a": "Vesper Skyline - Neon Equinox",
@@ -2897,7 +2921,11 @@
         "The Punchliners"
       ],
       "made": "2026-12-21",
-      "yt_category": "COMEDY"
+      "yt_category": "COMEDY",
+      "planner": {
+        "tiktok_youtube": 478232326,
+        "instagram": 478232356
+      }
     },
     {
       "format": "sfeerscene",
@@ -2909,7 +2937,7 @@
       "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: an empty wooden chapel bench by a window with soft winter sunrise, an open book and a candle",
       "related": "Morning Worship",
       "nr": 56,
-      "status": "klaar",
+      "status": "gepland",
       "a": "Promise Worship - Here In Your Presence (Every Morning, 4,5-28,75 s)",
       "b": "",
       "planned": "2027-01-28T19:20",
@@ -2935,7 +2963,11 @@
         "Promise Worship"
       ],
       "made": "2026-12-21",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478231460,
+        "instagram": 478231481
+      }
     },
     {
       "format": "songverhaal",
@@ -2947,7 +2979,7 @@
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. 1) man mid thirties looking out at a snowed-in porch with an empty rocking chair / 2) brushing snow off the chair / 3) sitting on it in a big coat with a guitar and coffee, grinning",
       "related": "Windows Down",
       "nr": 57,
-      "status": "klaar",
+      "status": "gepland",
       "a": "Jesse Larkfield - Front Porch Summer",
       "b": "",
       "planned": "2027-01-26T12:20",
@@ -2987,11 +3019,15 @@
         "Jesse Larkfield"
       ],
       "made": "2026-12-21",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478230358,
+        "instagram": 478230385
+      }
     },
     {
       "nr": 58,
-      "status": "klaar",
+      "status": "gepland",
       "window": "jan",
       "hook": "heartbroken at the wedding reception, then grandpa asks me to dance",
       "a": "Sadie Harlow - Thaw (slotrefrein 167-180 s)",
@@ -3035,7 +3071,11 @@
         "The Royal Avenue Bigband"
       ],
       "made": "2026-12-21",
-      "yt_category": "COMEDY"
+      "yt_category": "COMEDY",
+      "planner": {
+        "tiktok_youtube": 478230424,
+        "instagram": 478230454
+      }
     },
     {
       "format": "artiest",
@@ -3047,7 +3087,7 @@
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Los Marindas, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) the band portrait on a sea wall at sunset / 2) playing under string lights while couples dance",
       "related": "Ella Baila Lento",
       "nr": 59,
-      "status": "klaar",
+      "status": "gepland",
       "a": "Los Marindas - Noche De Malecón",
       "b": "",
       "planned": "2027-01-28T12:20",
@@ -3069,7 +3109,7 @@
         ]
       ],
       "bpm_b": 98,
-      "caption": "Three generations, one sea wall and a son that sounds like the waves. Los Marindas are characters created by Lars Curfs; the visuals were made with AI.\n\nLos Marindas - Noche De Malecón\n\n#cubanmusic #son #bolero #latinmusic #newmusic #novelgrooves",
+      "caption": "Three generations, one sea wall and a Cuban son that sounds like the waves. Los Marindas are characters created by Lars Curfs; the visuals were made with AI.\n\nLos Marindas - Noche De Malecón\n\n#cubanmusic #son #bolero #latinmusic #newmusic #novelgrooves",
       "tiktok_title": "grandpa never misses a note",
       "yt_title": "meet Los Marindas: a family band from a seaside promenade",
       "yt_tags": [
@@ -3085,7 +3125,11 @@
         "Los Marindas"
       ],
       "made": "2026-12-21",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478231405,
+        "instagram": 478231429
+      }
     },
     {
       "format": "drie-stemmingen",
@@ -3099,7 +3143,7 @@
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: man early thirties in the same snowy front yard: 1) shoveling with rage / 2) quiet with a coffee watching snowfall / 3) snowball fight with neighbours",
       "related": "Barbershop Sundays",
       "nr": 60,
-      "status": "klaar",
+      "status": "gepland",
       "a": "Cardinal Lowend - Frostbite",
       "b": "",
       "planned": "2027-02-01T12:20",
@@ -3153,11 +3197,15 @@
         "Cole Brothers"
       ],
       "made": "2026-12-21",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478232425,
+        "instagram": 478232445
+      }
     },
     {
       "nr": 61,
-      "status": "klaar",
+      "status": "gepland",
       "window": "jan",
       "hook": "marathon training in January, then the group chat cancels",
       "a": "Cardinal Lowend - Last Kilometre (Running Pace 174, laatste drop 188-201 s)",
@@ -3202,7 +3250,11 @@
         "The Punchliners"
       ],
       "made": "2026-12-21",
-      "yt_category": "COMEDY"
+      "yt_category": "COMEDY",
+      "planner": {
+        "tiktok_youtube": 478232382,
+        "instagram": 478232400
+      }
     },
     {
       "format": "sfeerscene",
@@ -3214,7 +3266,7 @@
       "scene": "Storybook gouache and watercolour illustration, 9:16, no people (or one tiny figure seen from behind), no text, slow zoom: neon-lit empty highway at midnight with falling snow, faint green aurora above the city",
       "related": "Neon Night Drive",
       "nr": 62,
-      "status": "klaar",
+      "status": "gepland",
       "a": "Vesper Skyline - Northern Lights",
       "b": "",
       "planned": "2027-01-21T19:20",
@@ -3240,7 +3292,11 @@
         "Vesper Skyline"
       ],
       "made": "2026-12-21",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478229465,
+        "instagram": 478229493
+      }
     },
     {
       "format": "artiest",
@@ -3252,7 +3308,7 @@
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, the persona Hemelblad, clearly adult. Look and world: see claude/photo-briefs-alter-egos.md and the bio. 1) group portrait around a kitchen table with coffee and an open Bible / 2) singing together by a window at sunrise",
       "related": "Morning Worship",
       "nr": 63,
-      "status": "klaar",
+      "status": "gepland",
       "a": "Hemelblad - Elke Ochtend Nieuw",
       "b": "",
       "planned": "2027-01-17T19:20",
@@ -3290,7 +3346,11 @@
         "Hemelblad"
       ],
       "made": "2026-12-21",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478229408,
+        "instagram": 478229432
+      }
     },
     {
       "format": "drie-stemmingen",
@@ -3304,7 +3364,7 @@
       "scene": "Photorealistic, vertical 9:16, like frames from a phone video, same clearly adult character (25+) in every still. Same person, same place, three moods: woman early thirties at the same January office drinks: 1) cool in the corner / 2) swing dancing with a colleague / 3) quietly eating all the snacks",
       "related": "New Year's Eve Jazz",
       "nr": 64,
-      "status": "klaar",
+      "status": "gepland",
       "a": "Pip Squad - Hibernation",
       "b": "",
       "planned": "2027-01-05T19:20",
@@ -3357,7 +3417,11 @@
         "Kael Hope"
       ],
       "made": "2026-12-21",
-      "yt_category": "MUSIC"
+      "yt_category": "MUSIC",
+      "planner": {
+        "tiktok_youtube": 478229281,
+        "instagram": 478229309
+      }
     }
   ]
 }
