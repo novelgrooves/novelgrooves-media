@@ -3,7 +3,7 @@
   "items": [
     {
       "nr": 1,
-      "status": "gepland",
+      "status": "gepost",
       "window": "1 jan",
       "hook": "New Year's Eve hype vs. January 1st",
       "a": "Vesper Skyline - Festival Sunrise (laatste drop)",
@@ -51,7 +51,12 @@
       "planner": {
         "tiktok_youtube": 476750489,
         "instagram": 476750917
-      }
+      },
+      "posted": "2027-01-01T12:20",
+      "yt_id": "BylByUc7Sc4",
+      "related_linked": "Neon Night Drive | Electronic Music for Driving, Gaming and Late Night Focus",
+      "tiktok_url": "https://www.tiktok.com/@novelgrooves/video/7725797598560341281",
+      "instagram_url": "https://www.instagram.com/reel/DhprldHug22/"
     },
     {
       "format": "sfeerscene",
